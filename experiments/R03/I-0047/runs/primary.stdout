@@ -1,0 +1,14 @@
+{"budget_bytes": 131072, "python": "3.14.7"}
+{"request": "bytes=89847409-89847430"}
+{"content_range": "bytes 89847409-89847430/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 22, "sha256": "3e5799d08b02868d65e768dae5b44310420b9bde1898322c4ac1159d1c261bf9"}
+{"request": "bytes=89845981-89847408"}
+{"content_range": "bytes 89845981-89847408/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 1428, "sha256": "3a47ab1aab227402ae326e7796c56471bcad3a27a28908cf711a1428da4771dc"}
+{"request": "bytes=89840958-89840987"}
+{"content_range": "bytes 89840958-89840987/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 30, "sha256": "2dd0183fe7b9ed955352e2d67b55d7bbcf55235bc014d953ffb17484a329757a"}
+{"request": "bytes=89840988-89845980"}
+{"content_range": "bytes 89840988-89845980/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 4993, "sha256": "e53b8774e0a3198fc232ba27ca2f8414a7fb843c795d0e7ef34533fd53a49bc0"}
+{"decoded_bytes": 20568, "keyword_lines": [12, 38, 40, 42, 44, 46, 48, 50, 52, 69, 70, 71, 72, 73, 74, 75, 85, 89, 93, 97, 101, 105, 109, 111, 113, 115, 117, 121, 125, 135, 137, 155, 160, 163, 165, 167, 172, 174, 189, 209, 228, 229, 230, 233, 235, 237, 240, 241, 242, 245, 251, 255, 256, 258, 259, 261, 267, 269, 276, 277, 293, 295, 296, 298, 300, 301, 303, 304, 306, 310, 312, 314, 316, 317, 319, 320, 322, 329, 333, 335, 339, 348, 385, 389, 390, 392, 393, 395, 403, 419, 426, 427, 432, 433, 435, 436, 438, 439, 441, 444, 445, 447, 449, 450, 452, 454, 455, 457, 463, 464, 469, 470, 472, 473, 475, 476, 478, 481, 482, 484, 486, 487, 489, 491, 492], "lines": 496, "path": "RW_Skewed_High_Room_Temp_DataSet_2Post/README_RW_SkewedHigh_RT.Rmd", "sha256": "62672fe6bd33e279514b6d86c6a153d1ca2ccc090d3a48035922b3631e2b2ca8"}

@@ -1,0 +1,9 @@
+{"numpy": "2.5.4", "scipy": "1.18.1"}
+{"budget_bytes": 33554432, "python": "3.14.7"}
+{"request": "bytes=89847409-89847430"}
+{"content_range": "bytes 89847409-89847430/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 22, "sha256": "3e5799d08b02868d65e768dae5b44310420b9bde1898322c4ac1159d1c261bf9"}
+{"request": "bytes=89845981-89847408"}
+{"content_range": "bytes 89845981-89847408/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 1428, "sha256": "3a47ab1aab227402ae326e7796c56471bcad3a27a28908cf711a1428da4771dc"}
+{"request": "bytes=155-184"}

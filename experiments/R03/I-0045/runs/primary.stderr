@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0045\nasa_directory.py", line 86, in <module>
+    main()
+    ~~~~^^
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0045\nasa_directory.py", line 66, in main
+    tail = fetch(start, TOTAL - 1, BUDGET, emit)
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0045\nasa_directory.py", line 54, in fetch
+    raise ValueError(f"Archive transport failed: {type(exc).__name__}") from None
+ValueError: Archive transport failed: URLError

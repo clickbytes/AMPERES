@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0048\check_trace.py", line 121, in <module>
+    main()
+    ~~~~^^
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0048\check_trace.py", line 114, in main
+    prepared()
+    ~~~~~~~~^^
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0047\read_instructions.py", line 48, in main
+    header = get(first, first + local.size - 1)
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0047\read_instructions.py", line 28, in get
+    data = nasa["fetch"](first, end, remaining, emit)
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0045\nasa_directory.py", line 54, in fetch
+    raise ValueError(f"Archive transport failed: {type(exc).__name__}") from None
+ValueError: Archive transport failed: URLError

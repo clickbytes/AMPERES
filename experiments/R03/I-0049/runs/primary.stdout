@@ -1,0 +1,17 @@
+{"numpy": "2.5.4", "python": "3.14.7", "scipy": "1.18.1"}
+{"request": "bytes=89847409-89847430"}
+{"content_range": "bytes 89847409-89847430/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 22, "sha256": "3e5799d08b02868d65e768dae5b44310420b9bde1898322c4ac1159d1c261bf9"}
+{"request": "bytes=89845981-89847408"}
+{"content_range": "bytes 89845981-89847408/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 1428, "sha256": "3a47ab1aab227402ae326e7796c56471bcad3a27a28908cf711a1428da4771dc"}
+{"request": "bytes=155-184"}
+{"content_range": "bytes 155-184/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 30, "sha256": "c6da6517ddf4a71f0fe836cafa799a6a9cfdfd97649d00e9dd56c13b93c0d8d8"}
+{"request": "bytes=185-16569922"}
+{"content_range": "bytes 185-16569922/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 16569738, "sha256": "feefe949e153733cc6f54d05bfc7e86bd94d252f45a41887ffe09e64e5873841"}
+{"decoded_bytes": 16860138, "member": "RW_Skewed_High_Room_Temp_DataSet_2Post/data/Matlab/RW17.mat", "sha256": "964403b85f04cbe1f790a21b0a9f4be7dd2cbd04d4b00fd1e3fcb46559f88cce"}
+{"steps": 30912, "matching_steps": 29}
+{"step": 7, "rows": 770, "duplicate_edges": 0, "decreasing_edges": 0}
+{"current_A": [3.864, 4.687], "duration_s": 1537.02, "endpoint_voltage_V": 3.2, "integral_difference_J": -0.0007631700027559418, "integral_linear_product_J": 23054.41679703, "integral_trap_J": 23054.416033859998, "max_gap_s": 2.0000000000000284, "peak_deviation_W": 0.00620400000000032, "power_W": [14.993796, 14.999474500000002, 15.004194], "prediction_pass": true, "step": 7, "temperature_C": [25.45838, 49.99219], "temperature_rows": 770, "time_s": [0.04, 1537.06], "trap_Wh": 6.404004453849999, "voltage_V": [3.2, 3.883]}
