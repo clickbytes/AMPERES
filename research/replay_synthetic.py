@@ -9,6 +9,12 @@ ROOT = Path(__file__).resolve().parents[1]
 R02 = ("I-0008", "I-0015", "I-0016", "I-0017", "I-0019")
 R03 = ("I-0010", "I-0011", "I-0013", "I-0014", "I-0023", "I-0025", "I-0026")
 FAILED = {"I-0010", "I-0015"}
+DIRECT = {
+    "I-0039": "check_branch.py",
+    "I-0041": "overheads.py",
+    "I-0042": "continuous_bound.py",
+    "I-0043": "duty_limit.py",
+}
 
 
 def published(path):
@@ -48,8 +54,32 @@ def replay(stage, iteration, scratch):
     print(f"{iteration} reproduced (exit {expected})")
 
 
+def replay_direct(scratch):
+    root = Path("experiments/R02")
+    for iteration, filename in DIRECT.items():
+        path = root / iteration / filename
+        local = scratch / path
+        local.parent.mkdir(parents=True, exist_ok=True)
+        local.write_bytes(published(path))
+    for iteration, filename in DIRECT.items():
+        source = root / iteration
+        run = subprocess.run(
+            [sys.executable, "-B", str(scratch / source / filename)],
+            cwd=scratch, capture_output=True, timeout=30,
+        )
+        expected = json.loads(published(source / "runs/exit.json"))["exit"]
+        if run.returncode != expected:
+            raise RuntimeError(f"{iteration} expected exit {expected}, got {run.returncode}: {run.stderr!r}")
+        for extension, actual in (("stdout", run.stdout), ("stderr", run.stderr)):
+            name = f"primary.{extension}"
+            if actual != published(source / "runs" / name):
+                raise ValueError(f"Replayed stream differs: {iteration}/{name}")
+        print(f"{iteration} reproduced (exit {expected})")
+
+
 if __name__ == "__main__":
     with TemporaryDirectory(prefix="amperes_replay_") as folder:
         for group, iterations in (("R02", R02), ("R03", R03)):
             for item in iterations:
                 replay(group, item, Path(folder))
+        replay_direct(Path(folder))
