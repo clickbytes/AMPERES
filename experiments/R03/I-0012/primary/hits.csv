@@ -1,0 +1,10 @@
+utc,source_id,role,url,access
+2026-12-12T11:00:46Z,S-0177,discovery anchor,https://lemonergy.com/data/ageing/uconn-reil-2025/,web HTML extract
+2026-12-12T11:00:46Z,S-0178,manufacturer sheet anchor,https://a123batteries.com/product_images/uploaded_images/APR18650M1B.pdf,web inaccessible
+2026-12-12T11:00:54Z,S-0178,retry,https://a123batteries.com/product_images/uploaded_images/APR18650M1B.pdf,web inaccessible
+2026-12-12T11:00:54Z,S-0179,original release via S-0177,https://digitalcommons.lib.uconn.edu/reil_datasets/1/,web HTML extract
+2026-12-12T11:00:54Z,S-0180,derivative manifest via S-0177,https://lemonergy.com/data/ageing/uconn-reil-2025/manifest.json,web JSON extract
+2026-12-12T11:01:01Z,S-0179,README.txt,https://digitalcommons.lib.uconn.edu/cgi/viewcontent.cgi?article=1000&context=reil_datasets&filename=0&type=additional,web inaccessible
+2026-12-12T11:01:01Z,S-0179,CyclingParameters.csv,https://digitalcommons.lib.uconn.edu/cgi/viewcontent.cgi?article=1000&context=reil_datasets&filename=2&type=additional,web inaccessible
+2026-12-12T11:01:11Z,S-0179,README.txt retry,https://digitalcommons.lib.uconn.edu/cgi/viewcontent.cgi?article=1000&context=reil_datasets&filename=0&type=additional,direct HTTP 403
+2026-12-12T11:01:11Z,S-0179,CyclingParameters.csv retry,https://digitalcommons.lib.uconn.edu/cgi/viewcontent.cgi?article=1000&context=reil_datasets&filename=2&type=additional,direct HTTP 403
