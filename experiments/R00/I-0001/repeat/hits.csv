@@ -1,0 +1,31 @@
+query,utc,rank,title,url,disposition,source_id
+A1,2026-12-12T09:45:17Z,1,Electrochemically Triggered Energy Release from an Azothiophene‐Based Molecular Solar Thermal System,https://pmc.ncbi.nlm.nih.gov/articles/PMC9796447/,contrast optical charging and electrochemical trigger,X01
+A1,2026-12-12T09:45:17Z,2,Status and challenges for molecular solar thermal energy storage system based devices,https://pubs.rsc.org/en/content/articlehtml/2022/cs/d1cs00890k,contrast review already scoped S-0003,X02
+A1,2026-12-12T09:45:17Z,3,Electron Storage System Based on a Two-Way Inversion of Redox Potentials,https://pubs.acs.org/doi/full/10.1021/jacs.9b12762,include molecular bond switching,X03
+A1,2026-12-12T09:45:17Z,4,Electrochemically Triggered Energy Release from an Azothiophene-Based Molecular Solar Thermal System,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cssc.202200958,duplicate A1 rank 1 by DOI,X01
+A1,2026-12-12T09:45:17Z,5,A rechargeable molecular solar thermal system below 0 °C,https://research.chalmers.se/publication/530753/file/530753_Fulltext.pdf#page=2,contrast optical charging with thermal output,X04
+A2,2026-12-12T09:45:21Z,1,Redox-Mediated Reversible C–C Bond Cleavage in Aqueous Electrochemical Systems,https://pubs.acs.org/apcach/article/doi/10.1021/acsphyschemau.6c00053/5256014/Redox-Mediated-Reversible-C-C-Bond-Cleavage-in,include mediated bond recovery in a working flow cell,X05
+A2,2026-12-12T09:45:21Z,2,Redox-Mediated Reversible C–C Bond Cleavage in Aqueous Electrochemical Systems,https://pubs.acs.org/apcach/article/doi/10.1021/acsphyschemau.6c00053/5256014/Redox-Mediated-Reversible-C-C-Bond-Cleavage-in?searchresult=1,duplicate A2 rank 1 by DOI,X05
+A2,2026-12-12T09:45:21Z,3,Organic chemistry at anodes and photoanodes,https://pubs.rsc.org/en/content/articlehtml/2018/se/c8se00175h,exclude electrosynthesis without storage or recovery in screened passage,
+A2,2026-12-12T09:45:21Z,4,Atomic Resolution Imaging of Molecular Photoswitches and Their Application in Solar Energy,https://s3.amazonaws.com/na-st01.ext.exlibrisgroup.com/01BRAND_INST/storage/alma/E9/6C/6F/BD/46/CC/13/64/EE/07/1B/81/05/AA/3C/8B/MikeGerkmansPhDthesis-Final.pdf#page=74,contrast reported switch input with no load evidence,X06
+A2,2026-12-12T09:45:21Z,5,Multiple hetero-redox centers in a phenazine-ketone scaffold for high-energy-density aqueous flow batteries toward durable energy storage,https://academic.oup.com/nsr/article/13/16/nwag423/8738136,contrast suppression of isomerization,X07
+A3,2026-12-12T09:45:23Z,1,Transition-Metal-Mediated Discharge Intermediates Set Anionic-Redox Potentials and Voltage Hysteresis in Li-Rich Cathodes,https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c17652/5473831/Transition-Metal-Mediated-Discharge-Intermediates,include competing metastable dissipation,X08
+A3,2026-12-12T09:45:23Z,2,Kinetic Regulation of Anionic Redox Reaction Voltage by Metastable Over-Lithiated Surface Shells Formation for High-Energy-Density Batteries.,https://pubmed.ncbi.nlm.nih.gov/42345520/,include kinetic regulation and voltage,X09
+A3,2026-12-12T09:45:23Z,3,Metastable state regulation and lattice modulation in layered cathodes for aluminum batteries,https://pmc.ncbi.nlm.nih.gov/articles/PMC13669673/,contrast review of layered cathodes,X10
+A3,2026-12-12T09:45:23Z,4,Metastability and Reversibility of Anionic Redox-Based Cathode for High-Energy Rechargeable Batteries,https://www.nist.gov/publications/metastability-and-reversibility-anionic-redox-based-cathode-high-energy-rechargeable,contrast thermal intervention,X11
+A3,2026-12-12T09:45:23Z,5,Metastability and Reversibility of Anionic Redox-Based Cathode for High-Energy Rechargeable Batteries.,https://pubmed.ncbi.nlm.nih.gov/33655226/,duplicate A3 rank 4 by normalized work,X11
+B1,2026-12-12T09:45:24Z,1,Electrochemical energy storage devices,https://patents.google.com/patent/US9728814B2/en,contrast intermetallic interface,X12
+B1,2026-12-12T09:45:24Z,2,Electrochemical energy storage devices,https://patents.google.com/patent/US9312522B2/en,contrast related priority chain X12,X13
+B1,2026-12-12T09:45:24Z,3,Electrochemical energy storage devices,https://patents.google.com/patent/US20200076006A1/en,contrast shared priorities X12 and X13,X14
+B1,2026-12-12T09:45:24Z,4,Process for reducing unwanted specific electro chemical conversion in rechargeable batteries,https://patents.google.com/patent/US5436087A/en,contrast standby control,X15
+B1,2026-12-12T09:45:24Z,5,Electrical regeneration of electrolytes,https://patents.google.com/patent/US20240136561A1/en,include electrical reset of degradation product,X16
+B2,2026-12-12T09:45:26Z,1,Power supply device,https://patents.google.com/patent/RU2768263C1/en,exclude parallel power supply switching,
+B2,2026-12-12T09:45:26Z,2,Battery with electrochemical cell,https://patents.google.com/patent/US20250030016A1/en,contrast oxygen and replacement reservoirs,X17
+B2,2026-12-12T09:45:26Z,3,"Electrically restorable rechargeable battery, and methods of manufacture and methods of operating the battery",https://patents.google.com/patent/US10700386B2/en,exclude circuit shunt switching,
+B2,2026-12-12T09:45:26Z,4,Battery with electrochemical cell,https://patents.google.com/patent/CA3238659A1/en,duplicate B2 rank 2 by family with different national claims,X17
+B2,2026-12-12T09:45:26Z,5,Battery with electrochemical cell,https://patents.google.com/patent/EP4434102A1/en,duplicate B2 rank 2 by family with different regional claims,X17
+B3,2026-12-12T09:45:28Z,1,Flow battery that includes redox mediator,https://patents.google.com/patent/US20190020043A1/en,include circulating mediator,X18
+B3,2026-12-12T09:45:28Z,2,Flow battery that includes redox mediator,https://patents.google.com/patent/US20190020031A1/en,include separate priority from B3 rank 1,X19
+B3,2026-12-12T09:45:28Z,3,Redox flow battery,https://patents.google.com/patent/US20240363880A1/en,include potential alignment for mediation,X20
+B3,2026-12-12T09:45:28Z,4,Redox flow battery,https://patents.google.com/patent/JP2024061286A/en,include polymer mediator and separator,X21
+B3,2026-12-12T09:45:28Z,5,Redox flow cell,https://patents.google.com/patent/JP7915953B2/en,duplicate B3 rank 4 by family with grant changes,X21

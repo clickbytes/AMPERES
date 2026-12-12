@@ -1,0 +1,16 @@
+lane,database,query_id,exact_query,date,filters,count,reviewed_ids,ranked_hits
+A,web.run,A1,electrochemically rechargeable molecular isomer energy storage electrical discharge,2026-12-12,"medium, no recency filter, first five URL hits",5,S-0017 S-0018 S-0003 S-0019,A/hits.csv
+A,web.run,A2,redox mediated isomerization electrical work recovery,2026-12-12,"medium, no recency filter, first five URL hits",5,S-0020 S-0021 S-0022,A/hits.csv
+A,web.run,A3,metastable battery redox switching,2026-12-12,"medium, no recency filter, first five URL hits",5,S-0023 S-0024 S-0025 S-0026,A/hits.csv
+B,web.run,B1,site:patents.google.com electrochemical isomerization electrical energy storage battery discharge,2026-12-12,"medium, no recency filter, first five URL hits",5,S-0037 S-0038 S-0039 S-0040 S-0041,B/hits.csv
+B,web.run,B2,site:patents.google.com molecular switch rechargeable battery redox energy storage,2026-12-12,"medium, no recency filter, first five URL hits",5,S-0042 S-0043 S-0044 S-0045,B/hits.csv
+B,web.run,B3,site:patents.google.com redox targeting flow battery mediator energy storage,2026-12-12,"medium, no recency filter, first five URL hits",5,S-0046 S-0047 S-0048 S-0049,B/hits.csv
+C,web.run,C1,energy storage cycle synthesis thermodynamic graph optimization,2026-12-12,"medium, no recency filter, first five URL hits",5,S-0057 S-0058 S-0059 S-0060 S-0061,C/hits.csv
+C,web.run,C2,inverse battery design feasible property bounds,2026-12-12,"medium, no recency filter, first five URL hits",5,S-0062,C/hits.csv
+C,web.run,C3,fixed volume cross technology energy storage technoeconomic comparison,2026-12-12,"medium, no recency filter, first five URL hits",5,S-0063 S-0064 S-0065 S-0066,C/hits.csv
+repeat,web.run,A1,electrochemically rechargeable molecular isomer energy storage electrical discharge,2026-12-12,"medium, no recency filter, first five URL hits",5,X01 X02 X03 X04,repeat/hits.csv
+repeat,web.run,A2,redox mediated isomerization electrical work recovery,2026-12-12,"medium, no recency filter, first five URL hits",5,X05 X06 X07,repeat/hits.csv
+repeat,web.run,A3,metastable battery redox switching,2026-12-12,"medium, no recency filter, first five URL hits",5,X08 X09 X10 X11,repeat/hits.csv
+repeat,web.run,B1,site:patents.google.com electrochemical isomerization electrical energy storage battery discharge,2026-12-12,"medium, no recency filter, first five URL hits",5,X12 X13 X14 X15 X16,repeat/hits.csv
+repeat,web.run,B2,site:patents.google.com molecular switch rechargeable battery redox energy storage,2026-12-12,"medium, no recency filter, first five URL hits",5,X17,repeat/hits.csv
+repeat,web.run,B3,site:patents.google.com redox targeting flow battery mediator energy storage,2026-12-12,"medium, no recency filter, first five URL hits",5,X18 X19 X20 X21,repeat/hits.csv

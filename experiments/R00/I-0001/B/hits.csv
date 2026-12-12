@@ -1,0 +1,16 @@
+query,utc,rank,title,url,disposition,source_id
+B1,2026-12-12T09:45:11Z,1,Electrochemical energy storage devices,https://patents.google.com/patent/US9728814B2/en,include contrast,S-0037
+B1,2026-12-12T09:45:11Z,2,Electrochemical energy storage devices,https://patents.google.com/patent/US9312522B2/en,include contrast,S-0038
+B1,2026-12-12T09:45:11Z,3,Electrochemical energy storage devices,https://patents.google.com/patent/US20200076006A1/en,include contrast,S-0039
+B1,2026-12-12T09:45:11Z,4,Process for reducing unwanted specific electro chemical conversion in rechargeable batteries,https://patents.google.com/patent/US5436087A/en,include contrast,S-0040
+B1,2026-12-12T09:45:11Z,5,Electrical regeneration of electrolytes,https://patents.google.com/patent/US20240136561A1/en,include mechanism,S-0041
+B2,2026-12-12T09:45:16Z,1,"Electrically restorable rechargeable battery, and methods of manufacture and methods of operating the battery",https://patents.google.com/patent/EP3577707A1/en,include contrast,S-0042
+B2,2026-12-12T09:45:16Z,2,"Electrically restorable rechargeable battery, and methods of manufacture and methods of operating the battery",https://patents.google.com/patent/US10700386B2/en,include contrast,S-0043
+B2,2026-12-12T09:45:16Z,3,Power supply device,https://patents.google.com/patent/RU2768263C1/en,include contrast,S-0044
+B2,2026-12-12T09:45:16Z,4,Battery with electrochemical cell,https://patents.google.com/patent/US20250030016A1/en,include contrast,S-0045
+B2,2026-12-12T09:45:16Z,5,Battery with electrochemical cell,https://patents.google.com/patent/CA3238659A1/en,"duplicate family, separate claim version",S-0045
+B3,2026-12-12T09:45:17Z,1,Flow battery that includes redox mediator,https://patents.google.com/patent/US20190020043A1/en,include mechanism,S-0046
+B3,2026-12-12T09:45:17Z,2,Flow battery that includes redox mediator,https://patents.google.com/patent/US20190020031A1/en,include mechanism,S-0047
+B3,2026-12-12T09:45:17Z,3,Redox flow battery,https://patents.google.com/patent/US20240363880A1/en,include mechanism,S-0048
+B3,2026-12-12T09:45:17Z,4,Redox flow battery,https://patents.google.com/patent/JP2024061286A/en,include mechanism,S-0049
+B3,2026-12-12T09:45:17Z,5,Redox flow cell,https://patents.google.com/patent/JP7915953B2/en,"duplicate family, separate claim version",S-0049

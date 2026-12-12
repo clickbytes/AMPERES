@@ -1,0 +1,22 @@
+repeat_id,source_id,relationship
+X01,S-0018,same work
+X02,S-0003,same work
+X03,S-0019,same work
+X04,,additional thermal contrast
+X05,S-0020,same work
+X06,S-0021,same work
+X07,S-0022,same work
+X08,S-0023,same work
+X09,S-0024,same work
+X10,S-0025,same work
+X11,S-0026,same work
+X12,S-0037,same patent family
+X13,S-0038,same patent family
+X14,S-0039,same patent family
+X15,S-0040,same patent family
+X16,S-0041,same patent family
+X17,S-0045,same family and additional EP publication
+X18,S-0046,same patent family
+X19,S-0047,same patent family
+X20,S-0048,same patent family
+X21,S-0049,same patent family

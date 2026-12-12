@@ -44,6 +44,8 @@ Chemical looping with pumped thermal storage. Models distinguish charging and di
 
 ## S-0062 — Target-driven inverse design of battery cathodes via constraint-prioritised cross-entropy search
 
+Locator detail. [Indexed PDF, page 9](https://iopscience.iop.org/article/10.1088/2632-2153/ae97d7/pdf#page=9), immediately preceding section 2.5. The required charge lies between the lower and upper redox bounds. The displayed squared hinge loss tests violations. No equation number visible in the extract. Fig. 6 uses different evaluation budgets to estimate random-search efficiency. Do not treat that figure as an equal-budget AMPERES experiment.
+
 URL: https://iopscience.iop.org/article/10.1088/2632-2153/ae97d7
 
 Reading level: extract. Badakhshan et al. (2026), Mach. Learn. Sci. Technol. 7 045066, PDF charge feasibility equations, Fig. 6 and concluding limitations.
@@ -84,6 +86,8 @@ Long-duration storage and flexible generation in renewable grids. Comparison by 
 
 ## S-0067 — SolidPAC
 
+[Publisher summary and highlights](https://www.sciencedirect.com/science/article/pii/S2666386422000236), Cell Reports Physical Science 3 (2022), 100756, DOI 10.1016/j.xcrp.2022.100756. During review the institutional page was not consistently accessible. The indexed publisher summary explicitly relates energy density targets to input choices.
+
 URL: https://www.ornl.gov/content/solidpac
 
 Reading level: extract. ORNL project description and publisher summary, PII S2666386422000236. Cell energy density and costs are related to component fractions, loading and thickness for solid-state batteries. Inverse mapping from a cell target to material parameters already has a precedent. The extract does not establish a minimum-distance certificate across different cycles and matched loads.
@@ -99,3 +103,9 @@ Reading level: indexed extract, secondary review. Discussion of inverse design a
 URL: https://doepeerreview.sandia.gov/app/uploads/sites/82/2026/05/Shon_Jonghwa_Flowbattery_FIXED.pdf
 
 Reading level: extract. Introduction, normalized-capacity comparison and mechanism panel. The authors attribute the capacity in the uncharged-mediator addition comparison to previously charged DHFL. This challenges an explanation based solely on extra stored charge in that first comparison. It does not account for all auxiliary work or establish equal inventories over repeated cycles. Related to S-0020, no independent replication counted.
+
+## S-0070 — Optimisation of Solid-State Batteries: A Modelling Approach to Battery Design
+
+URL: https://www.mdpi.com/2313-0105/11/4/153
+
+Reading level: extract. Batteries 11 (2025), 153. Discussion of SolidPAC and Tables 6–7. The authors reverse-engineer proposed cell configurations against reported targets, with different designs compatible with incomplete information. This is a precedent for conditional reconstruction. It does not show that inferred internal designs are uniquely determined or that any model certifies exclusion across mechanisms. Added in follow-up CS6 after the initial C review.
