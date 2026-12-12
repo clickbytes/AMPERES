@@ -1,0 +1,7 @@
+source_id,utc,url,method,attempt,result
+Y1,2026-12-12T11:38:40Z,https://doi.org/10.1016/j.jpowsour.2024.235813,web.run,1,inaccessible
+Y2,2026-12-12T11:38:40Z,https://www.master-instruments.com.au/file/61900/1/A123-APR18650M1A.pdf#page=2,web.run,1,PDF extract
+Y3,2026-12-12T11:38:40Z,https://www.akku500.de/media/ff/60/f9/1759783838/APR18650M1_Datenblatt.pdf?ts=1759783838#page=2,web.run,1,PDF extract
+Y1,2026-12-12T11:38:52Z,https://doi.org/10.1016/j.jpowsour.2024.235813,HTTPS,2,302 to Elsevier then 200 HTML redirect only
+Y4,2026-12-12T11:38:58Z,https://www.sciencedirect.com/science/article/pii/S0378775324017658?via%3Dihub,web.run,1,inaccessible
+Y4,2026-12-12T11:39:06Z,https://www.sciencedirect.com/science/article/pii/S0378775324017658?via%3Dihub,HTTPS,2,403

@@ -1,0 +1,9 @@
+source_id,utc,url,method,outcome,body_bytes,sha256
+S-0207,2026-12-12T11:38:33Z,https://doi.org/10.1016/j.jpowsour.2024.235813,HTTPS,302 Location S-0210,,
+S-0208,2026-12-12T11:38:33Z,https://www.master-instruments.com.au/file/61900/1/A123-APR18650M1A.pdf#page=2,HTTPS,403,,
+S-0209,2026-12-12T11:38:34Z,https://www.akku500.de/media/ff/60/f9/1759783838/APR18650M1_Datenblatt.pdf?ts=1759783838#page=2,HTTPS,200 PDF,547414,d6a1f8b121bfa9f76ca5baeeb6886faf3502218a3eb39691c221122eb0e0a6d4
+S-0208,2026-12-12T11:38:38Z,https://www.master-instruments.com.au/file/61900/1/A123-APR18650M1A.pdf#page=2,web retry,PDF text extract,,
+S-0210,2026-12-12T11:38:38Z,https://linkinghub.elsevier.com/retrieve/pii/S0378775324017658,web,inaccessible,,
+S-0210,2026-12-12T11:38:48Z,https://linkinghub.elsevier.com/retrieve/pii/S0378775324017658,HTTPS retry,200 HTML redirect,2714,6367734546968c17a33f9076847398235fa7a6c5732ef0de668f87d57d10c7ad
+S-0211,2026-12-12T11:38:52Z,https://www.sciencedirect.com/science/article/pii/S0378775324017658?via%3Dihub,web,inaccessible,,
+S-0211,2026-12-12T11:39:01Z,https://www.sciencedirect.com/science/article/pii/S0378775324017658?via%3Dihub,HTTPS retry,403,,
