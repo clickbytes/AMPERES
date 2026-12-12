@@ -112,6 +112,10 @@
   ],
   "branches": [
     {
+      "id": "H0",
+      "title": "Known conventional and alternative mechanisms are sufficient"
+    },
+    {
       "id": "H1",
       "title": "Redox-coupled configurational cycle"
     },
@@ -133,7 +137,7 @@
     },
     {
       "id": "H6",
-      "title": "Conventional or nonchemical controls"
+      "title": "Method: constraint-aware inverse search versus matched baseline"
     }
   ],
   "rules": {

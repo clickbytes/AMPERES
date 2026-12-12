@@ -1,0 +1,54 @@
+{
+  "schema": "amperes-candidate-draft/1",
+  "id": "EXAMPLE-001",
+  "evidence_status": "hypothetical schema example; not a material or design",
+  "family": "configurational",
+  "reference_id": "REF-01",
+  "service_profile": "S1-draft",
+  "external_ports": [
+    "electrical input",
+    "electrical output",
+    "heat exchange (metered)"
+  ],
+  "states": [
+    {
+      "id": "A",
+      "composition": null,
+      "free_energy_J": null,
+      "missingness_reason": "abstract state"
+    },
+    {
+      "id": "B",
+      "composition": null,
+      "free_energy_J": null,
+      "missingness_reason": "abstract metastable state"
+    }
+  ],
+  "transitions": [
+    {
+      "from": "A",
+      "to": "B",
+      "kind": "charge",
+      "stoichiometry": null,
+      "work_J": null,
+      "rate_law": null
+    },
+    {
+      "from": "B",
+      "to": "A",
+      "kind": "discharge",
+      "stoichiometry": null,
+      "work_J": null,
+      "rate_law": null
+    }
+  ],
+  "inventory_closure": "unknown",
+  "target_nominal_Wh": 16.2,
+  "delivered_Wh": null,
+  "bom": null,
+  "device_volume_cm3": null,
+  "cost": null,
+  "safety_status": "unqualified",
+  "qualification": "not eligible for performance ranking",
+  "source_ids": []
+}

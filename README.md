@@ -46,6 +46,7 @@ Every necessary internal component occupies volume and mass. External heat, ligh
 | [Physics and state graph](docs/PHYSICS.md) | Conservation, energy, kinetics and cycle accounting |
 | [Fixed geometry benchmark](docs/BENCHMARK.md) | Measurement, normalization and controls |
 | [Materials and economics](docs/MATERIALS_ECONOMICS.md) | Production graph, availability, cost, environment |
+| [Parameter and data contract](docs/DATA_MODEL.md) | 24 measurable descriptors, evidence schema and comparison rules |
 | [Safety](docs/SAFETY.md) | Hard gates and evidence requirements |
 | [Prior art](docs/PRIOR_ART.md) | Search queue and candidate gaps |
 | [Dependencies](docs/DEPENDENCIES.md) | Reuse and scope of sibling projects |
