@@ -24,6 +24,10 @@ None of these profiles qualifies under the current R03 matched-service criteria.
 
 The [NASA RW17 and RW18 audit](../experiments/R03/I-0050/RESULT.md) provides separate constant-power electrical controls at 15 W. The RW18 temperature channel is unusable, and neither trace measures the specified 2.16 W service. The [research iteration review](ITERATION_REVIEW_2026-12-12.md) links the necessary qualifications and model comparisons.
 
+The [UConn–MathWorks second-life record](https://digitalcommons.lib.uconn.edu/reil_datasets/3/) describes a separate cohort of 108 commercial LithiumWerks 18650 LFP/graphite cells and states CC BY 4.0. Its first-life discharge programme uses constant current at 2C–4C. Its reported second-life cycling uses 0.5C, and the RPT uses constant-current and pulse steps. The public entry does not resolve the exact model suffix or a matched constant-power run. Keep this cohort separate from the 64-cell Nowacki archive. Metadata only, no archive download.
+
+The public [RPT note link](https://digitalcommons.lib.uconn.edu/cgi/viewcontent.cgi?article=1002&context=reil_datasets&filename=0&type=additional) was inaccessible through the indexed browser view and returned HTTP 403 to a direct bounded request. A follow-up search using the named cohort and APR18650M1B did not confirm the exact part suffix or ambient setpoint. These items remain unknown for the 108-cell cohort. No archive or data-holder request was sent.
+
 ## Draft message for the anchor
 
 Hello,

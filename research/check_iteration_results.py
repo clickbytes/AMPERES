@@ -1,4 +1,4 @@
-"""Reconcile selected I-0030 through I-0050 results against their local captures."""
+"""Reconcile selected I-0030 through I-0056 results against their local captures."""
 
 import json
 import math
@@ -98,7 +98,26 @@ def main():
             and math.isclose(second["trap_Wh"], second["integral_trap_J"] / 3600, abs_tol=1e-12)
             and second["temperature_rows"] == 722 and max(second["temperature_C"]) < -273.15,
             "I-0050 second electrical trace with invalid temperature channel")
-    print("Selected I-0030 through I-0050 captures agree with the reported outcomes, including the archived failures.")
+    rows, error = captured("R03", "I-0051", failed=True)
+    require("URLError" in error and all("stage" not in row for row in rows), "I-0051 failed transport")
+    rows, _ = captured("R03", "I-0052")
+    prospective, result = [r for r in rows if r.get("cell") == "RW19" and r["stage"] != "prior_capacity"]
+    require(prospective["stage"] == "prediction_before_power_analysis"
+            and result["stage"] == "assessment" and result["gain_s"] < 0
+            and not result["forecast_prediction_pass"], "I-0052 failed time forecast")
+    rows, _ = captured("R03", "I-0053")
+    require(rows[-1]["forecast_prediction_pass"] and rows[-1]["gain_s"] >= 10,
+            "I-0053 voltage-map holdout")
+    rows, _ = captured("R03", "I-0054")
+    require(rows[-1]["stage"] == "aggregate" and rows[-1]["mean_absolute_errors_s"][2] < 35,
+            "I-0054 common-set comparison")
+    rows, _ = captured("R03", "I-0055")
+    require(rows[-1]["completed"] == 3 and min(rows[-1]["gains_s"]) >= 5 and rows[-1]["prediction_pass"],
+            "I-0055 later-cycle forecast")
+    rows, _ = captured("R03", "I-0056")
+    require(rows[-1]["completed"] == 3 and max(rows[-1]["gains_s"]) < 0 and not rows[-1]["prediction_pass"],
+            "I-0056 sequential recalibration failed")
+    print("Selected I-0030 through I-0056 captures agree with the reported outcomes, including the archived failures.")
 
 
 if __name__ == "__main__":
