@@ -9,18 +9,20 @@ The [R03 gate](../ROADMAP.md) requires matched measured traces. The [trace draft
 | Alternative Lithium Werks M1B | Is there a direct condition-to-run map for the cited specimen files with ambient, test mode and access through the original release? | [UConn lineage](../experiments/R03/I-0012/RESULT.md) |
 | Alternative LG MJ1 HYDRA | What numeric nominal energy and time convention define 0.25P for MJ1-028? Which settings map to step type 8 and step 31, what terminates that step, and what temperature does the recorder channel measure? | [Sample decode](../experiments/R03/I-0021/RESULT.md) and [programme definition](../experiments/R03/I-0022/RESULT.md) |
 
-For any available data, request the immutable file or release, matching model/revision, specimen and lot IDs, ambient setpoint, conditioning and state of health, start and stop definitions, terminal boundary, timestamps and power or synchronized voltage/current, instrument uncertainty or repeats, and reuse permission. Keep the two existing alternatives as sourcing leads. Existing recorded nonmatching profiles can assist with method checks in a separately frozen study.
+For any available data, request the immutable file or release, matching model/revision, specimen and lot IDs, ambient setpoint, conditioning and state of health, start and stop definitions, terminal boundary, timestamps and power or synchronized voltage/current, instrument uncertainty or repeats, and reuse permission. Keep the two existing alternatives as sourcing leads. Existing recorded nonmatching profiles can assist with method checks in a separately frozen study. The [method review](REFERENCE_METHOD_LEADS.md) tracks which model comparisons have already used those records.
 
 ## What can be scored today
 
 | Candidate | Observed profile and access | Geometry evidence | Qualification blocker |
 |---|---|---|---|
-| P30B | Manufacturer constant-current curves at 23 °C and a separate 100 W cycle summary. No qualifying timestamped trace or corresponding reuse grant. | Bare-cell maxima 18.6 × 65.2 mm. The bounding cylinder is 17.7159 cm³. | Complete matched time series and thermal condition |
+| P30B | Manufacturer constant-current curves at 23 °C and a separate 100 W cycle summary. The [Lemonergy record](../experiments/R03/I-0029/CATALOGUE_FOLLOWUP.md) digitizes the same datasheet. No qualifying timestamped trace or corresponding reuse grant surfaced. | Bare-cell maxima 18.6 × 65.2 mm. The bounding cylinder is 17.7159 cm³. | Complete matched time series and thermal condition |
 | M35A | NASA test #06T05 shows a 25 °C discharge at 0.35 A versus capacity. Public presentation only. | Bare maxima at the same limits. Confirm trace-to-revision link before applying them to measured specimens. | Raw time series under the matched power, linked to revision and preparation |
 | M1B | UConn catalogue names 64 specimens and CC BY 4.0. Two candidate archive member paths located. | Two [sheet editions](../experiments/R03/I-0027/RESULT.md) fit as bare cells. The cohort-to-revision link is unverified. | Accessible raw runs and verified programme, ambient, cutoff and revision |
 | HYDRA-MJ1 | Two bounded shallow-cycle intervals from one specimen near −3.19 W. Original release CC BY 4.0. Recorded power and energy are internally consistent. | Manufacturer maxima for the corresponding revision unverified. | Exact programmed watts, step termination, ambient and matching full-duty trace |
 
 None of these profiles qualifies under the current R03 matched-service criteria. A bare maximum at the prescribed envelope leaves no guaranteed extra radial or axial clearance. It supplies neither an internal free-volume measurement nor fit for a converter-equipped package. Set the common electrical boundary before selecting traces and keep cell-only and regulated-device measurements separate. Measured reference Wh and dependent indices remain undefined.
+
+The [NASA RW17 and RW18 audit](../experiments/R03/I-0050/RESULT.md) provides separate constant-power electrical controls at 15 W. The RW18 temperature channel is unusable, and neither trace measures the specified 2.16 W service. The [research iteration review](ITERATION_REVIEW_2026-12-12.md) links the necessary qualifications and model comparisons.
 
 ## Draft message for the anchor
 
