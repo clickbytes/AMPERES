@@ -49,7 +49,7 @@ def render(nodes):
         "A stop or missing input does not advance later stages.",
         "",
         "See the [methods and worked deduction](../docs/SIMULATION.md) and",
-        "[dependency choices](../docs/DEPENDENCIES.md). Only the R00 review is next.",
+        "[dependency choices](../docs/DEPENDENCIES.md). Check [current status](../STATUS.md) for the next gate.",
         "",
         "```mermaid",
         "flowchart TD",
