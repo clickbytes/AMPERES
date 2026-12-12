@@ -1,0 +1,182 @@
+[
+  {
+    "id": "F01",
+    "initial": {"A":1,"B":0,"M":1,"N":0,"R":1,"S":0,"G":1,"H":0},
+    "steps": [
+      {"phase":"charge","consume":{"A":1,"M":1,"R":1},"produce":{"B":1,"N":1,"S":1},"flows":[["terminal","config",5],["terminal","mediator",5]]},
+      {"phase":"hold","consume":{"G":1},"produce":{"H":1},"flows":[]},
+      {"phase":"discharge","consume":{"B":1,"N":1},"produce":{"A":1,"M":1},"flows":[["config","terminal",5],["mediator","heat",5]]},
+      {"phase":"reset","consume":{"S":1,"H":1},"produce":{"R":1,"G":1},"flows":[]}
+    ]
+  },
+  {
+    "id": "F02",
+    "initial": {"A":1,"B":0,"M":1,"N":0,"R":1,"S":0,"G":1,"H":0},
+    "steps": [
+      {"phase":"charge","consume":{"A":1,"M":1,"R":1},"produce":{"B":1,"N":1,"S":1},"flows":[["terminal","config",5],["terminal","mediator",5]]},
+      {"phase":"hold","consume":{"G":1},"produce":{"H":1},"flows":[]},
+      {"phase":"discharge","consume":{"B":1,"N":1},"produce":{"A":1,"M":1},"flows":[["mediator","terminal",5],["config","heat",5]]},
+      {"phase":"reset","consume":{"S":1,"H":1},"produce":{"R":1,"G":1},"flows":[]}
+    ]
+  },
+  {
+    "id": "F03",
+    "initial": {"A":1,"B":0,"M":1,"N":0,"R":1,"S":0,"G":1,"H":0},
+    "steps": [
+      {"phase":"charge","consume":{"A":1,"R":1},"produce":{"B":1,"S":1},"flows":[["terminal","config",7]]},
+      {"phase":"hold","consume":{},"produce":{},"flows":[]},
+      {"phase":"discharge","consume":{"B":1},"produce":{"A":1},"flows":[["config","heat",7]]},
+      {"phase":"reset","consume":{"S":1},"produce":{"R":1},"flows":[]}
+    ]
+  },
+  {
+    "id": "F04",
+    "initial": {"A":1,"B":0,"M":1,"N":0,"R":1,"S":0,"G":1,"H":0},
+    "steps": [
+      {"phase":"charge","consume":{"A":1},"produce":{"B":1},"flows":[["light","config",8]]},
+      {"phase":"hold","consume":{},"produce":{},"flows":[["config","heat",1]]},
+      {"phase":"discharge","consume":{"B":1},"produce":{"A":1},"flows":[["config","terminal",2],["config","heat",5]]},
+      {"phase":"reset","consume":{},"produce":{},"flows":[]}
+    ]
+  },
+  {
+    "id": "F05",
+    "initial": {"A":1,"B":0,"M":1,"N":0,"R":1,"S":0,"G":1,"H":0},
+    "steps": [
+      {"phase":"charge","consume":{"M":1,"R":1},"produce":{"N":1,"S":1},"flows":[["mechanical","mediator",4],["terminal","mediator",1]]},
+      {"phase":"hold","consume":{},"produce":{},"flows":[]},
+      {"phase":"discharge","consume":{"N":1},"produce":{"M":1},"flows":[["mediator","terminal",3],["mediator","heat",2]]},
+      {"phase":"reset","consume":{"S":1},"produce":{"R":1},"flows":[]}
+    ]
+  },
+  {
+    "id": "F06",
+    "initial": {"A":1,"B":0,"M":1,"N":0,"R":1,"S":0,"G":1,"H":0},
+    "steps": [
+      {"phase":"charge","consume":{"A":1},"produce":{"B":1},"flows":[["heat","config",9]]},
+      {"phase":"hold","consume":{},"produce":{},"flows":[]},
+      {"phase":"discharge","consume":{"B":1},"produce":{"A":1},"flows":[["config","heat",7],["config","terminal",2]]},
+      {"phase":"reset","consume":{},"produce":{},"flows":[]}
+    ]
+  },
+  {
+    "id": "F07",
+    "initial": {"A":2,"B":0,"M":1,"N":0,"R":2,"S":0,"G":1,"H":0},
+    "steps": [
+      {"phase":"charge","consume":{"A":2,"M":1,"R":2},"produce":{"B":2,"N":1,"S":2},"flows":[["terminal","config",9],["terminal","mediator",3]]},
+      {"phase":"hold","consume":{},"produce":{},"flows":[["config","heat",2]]},
+      {"phase":"discharge","consume":{"B":2,"N":1},"produce":{"A":2,"M":1},"flows":[["mediator","terminal",2],["config","terminal",7],["mediator","heat",1]]},
+      {"phase":"reset","consume":{"S":2},"produce":{"R":2},"flows":[]}
+    ]
+  },
+  {
+    "id": "F08",
+    "initial": {"A":1,"B":0,"M":1,"N":0,"R":1,"S":0,"G":1,"H":0},
+    "steps": [
+      {"phase":"charge","consume":{},"produce":{},"flows":[]},
+      {"phase":"hold","consume":{},"produce":{},"flows":[]},
+      {"phase":"discharge","consume":{},"produce":{},"flows":[]},
+      {"phase":"reset","consume":{},"produce":{},"flows":[]}
+    ]
+  },
+  {
+    "id": "F09",
+    "initial": {"A":1,"B":0,"M":1,"N":0,"R":1,"S":0,"G":1,"H":0},
+    "steps": [
+      {"phase":"charge","consume":{},"produce":{},"flows":[]},
+      {"phase":"hold","consume":{},"produce":{},"flows":null},
+      {"phase":"discharge","consume":{},"produce":{},"flows":[]},
+      {"phase":"reset","consume":{},"produce":{},"flows":[]}
+    ]
+  },
+  {
+    "id": "F10",
+    "initial": {"A":1,"B":0,"M":1,"N":0,"R":1,"S":0,"G":1,"H":0},
+    "steps": [
+      {"phase":"charge","consume":{"A":1,"M":1,"R":1},"produce":{"B":1,"N":1,"S":1},"flows":[["terminal","config",5],["terminal","mediator",5]]},
+      {"phase":"hold","consume":{"G":1},"produce":{"H":1},"flows":[]},
+      {"phase":"discharge","consume":{"B":1,"N":1},"produce":{"A":1,"M":1},"flows":[["config","terminal",5],["mediator","heat",5]]},
+      {"phase":"reset","consume":{"H":1},"produce":{"G":1},"flows":[]}
+    ]
+  },
+  {
+    "id": "F11",
+    "initial": {"A":1,"B":0,"M":1,"N":0,"R":1,"S":0,"G":1,"H":0},
+    "steps": [
+      {"phase":"charge","consume":{"A":1,"M":1,"R":1},"produce":{"B":1,"N":1,"S":1},"flows":[["terminal","config",5],["terminal","mediator",5]]},
+      {"phase":"hold","consume":{"G":1},"produce":{"H":1},"flows":[]},
+      {"phase":"discharge","consume":{"B":1,"N":1},"produce":{"A":1,"M":1},"flows":[["config","terminal",5],["mediator","heat",5]]},
+      {"phase":"reset","consume":{"S":1},"produce":{"R":1},"flows":[]}
+    ]
+  },
+  {
+    "id": "F12",
+    "initial": {"A":1,"B":0,"M":1,"N":0,"R":1,"S":0,"G":1,"H":0},
+    "steps": [
+      {"phase":"charge","consume":{"B":1},"produce":{"A":1},"flows":[]},
+      {"phase":"hold","consume":{"A":1},"produce":{"B":1},"flows":[]},
+      {"phase":"discharge","consume":{},"produce":{},"flows":[]},
+      {"phase":"reset","consume":{},"produce":{},"flows":[]}
+    ]
+  },
+  {
+    "id": "F13",
+    "initial": {"A":1,"B":0,"M":1,"N":0,"R":1,"S":0,"G":1,"H":0},
+    "steps": [
+      {"phase":"charge","consume":{"A":1,"R":1},"produce":{"B":1,"S":1},"flows":[["terminal","config",4]]},
+      {"phase":"hold","consume":{},"produce":{},"flows":[]},
+      {"phase":"discharge","consume":{"B":1},"produce":{"A":1},"flows":[["mediator","terminal",4],["config","mediator",4]]},
+      {"phase":"reset","consume":{"S":1},"produce":{"R":1},"flows":[]}
+    ]
+  },
+  {
+    "id": "F14",
+    "initial": {"A":1,"B":0,"M":1,"N":0,"R":1,"S":0,"G":1,"H":0},
+    "steps": [
+      {"phase":"charge","consume":{"A":1},"produce":{"N":1},"flows":[]},
+      {"phase":"hold","consume":{},"produce":{},"flows":[]},
+      {"phase":"discharge","consume":{"N":1},"produce":{"A":1},"flows":[]},
+      {"phase":"reset","consume":{},"produce":{},"flows":[]}
+    ]
+  },
+  {
+    "id": "F15",
+    "initial": {"A":1,"B":0,"M":1,"N":0,"R":1,"S":0,"G":1,"H":0},
+    "steps": [
+      {"phase":"charge","consume":{"A":1,"R":1},"produce":{"B":1,"S":1},"flows":[["terminal","config",7]]},
+      {"phase":"hold","consume":{},"produce":{},"flows":[]},
+      {"phase":"discharge","consume":{"B":1},"produce":{"A":1},"flows":[["config","heat",6]]},
+      {"phase":"reset","consume":{"S":1},"produce":{"R":1},"flows":[]}
+    ]
+  },
+  {
+    "id": "F16",
+    "initial": {"A":1,"B":0,"M":1,"N":0,"R":1,"S":0,"G":1,"H":0},
+    "steps": [
+      {"phase":"charge","consume":{"A":1,"R":1},"produce":{"B":1,"S":1},"flows":[["terminal","config",4]]},
+      {"phase":"hold","consume":{},"produce":{},"flows":[]},
+      {"phase":"discharge","consume":{"B":1},"produce":{"A":1},"flows":[["config","mediator",4],["mediator","terminal",4]]},
+      {"phase":"reset","consume":{"S":1},"produce":{"R":1},"flows":[]}
+    ]
+  },
+  {
+    "id": "F17",
+    "initial": {"A":1,"B":0,"M":1,"N":0,"R":1,"S":0,"G":1,"H":0},
+    "steps": [
+      {"phase":"charge","consume":{"A":1,"R":1},"produce":{"B":1,"S":1},"flows":[["terminal","config",6]]},
+      {"phase":"hold","consume":{"G":1},"produce":{"H":1},"flows":[["config","mediator",1]]},
+      {"phase":"discharge","consume":{"B":1},"produce":{"A":1},"flows":[["config","terminal",2],["config","terminal",3]]},
+      {"phase":"reset","consume":{"S":1,"H":1},"produce":{"R":1,"G":1},"flows":[["terminal","mediator",1],["mediator","heat",2]]}
+    ]
+  },
+  {
+    "id": "F18",
+    "initial": {"A":1,"B":0,"M":1,"N":0,"R":1,"S":0,"G":1,"H":0},
+    "steps": [
+      {"phase":"charge","consume":{},"produce":{},"flows":[["terminal","config",0]]},
+      {"phase":"hold","consume":{},"produce":{},"flows":[]},
+      {"phase":"discharge","consume":{},"produce":{},"flows":[]},
+      {"phase":"reset","consume":{},"produce":{},"flows":[]}
+    ]
+  }
+]

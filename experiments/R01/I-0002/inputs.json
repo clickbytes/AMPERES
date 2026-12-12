@@ -1,0 +1,8 @@
+{
+  "PROTOCOL.md": "d2874663d00a56307254a9ef6777379a1bc3b24c1661fbceb8fdb31a756f3ea9",
+  "atlas.json": "7e3281ca423c3454796c997dddad0325328be974aa42978c8e2cbb7423a27fbb",
+  "fixtures.json": "9ee4bcdc547879de4ebd5395788a0fac0e7f73b6e7722d5347179a2e9abbc8b4",
+  "expected.json": "edb797086d073527718a555206925d839b51be40dacff5aeeefee9f465c35871",
+  "check.py": "6ee5d25657ee6edea9df037ec0ed47b7a8e342b3695be20a8eb5b01af346f58e",
+  "capture.py": "4eefa4371f237c8ede3478d07cf36fbcbd67213d6cf0cce45f8da658c0617ff6"
+}

@@ -1,0 +1,185 @@
+{
+  "schema": "amperes-atlas/1",
+  "source_revision": "a9e9c59ca6e9ab56d350a0547ea6cbba4b603bbb",
+  "scope": "Four literature abstractions. Excluded from synthetic metrics and performance ranking.",
+  "sign_convention": "At the named device boundary, +1 is inward and -1 is outward. A sign specifies orientation, not a measured amount.",
+  "examples": [
+    {
+      "id": "R01-LI",
+      "family": "li_ion",
+      "source_id": "S-0001",
+      "reading_level": "extract",
+      "source_locator": "sources/S-0001.md, Scope. docs/BENCHMARK.md, Anchor, REF-01.",
+      "scale": "Single commercial cell",
+      "boundary": "Molicel INR-18650-P30B including casing and terminals, excluding an external charger and load",
+      "conditions": {
+        "context": "Manufacturer ratings recorded for REF-01, without a matched duty trace",
+        "nominal_capacity": 3.0,
+        "nominal_voltage": 3.6,
+        "maximum_diameter": 18.6,
+        "maximum_height": 65.2
+      },
+      "units": {
+        "nominal_capacity": "Ah",
+        "nominal_voltage": "V",
+        "maximum_diameter": "mm",
+        "maximum_height": "mm",
+        "port_energy": "J",
+        "time": "s"
+      },
+      "states": [
+        {"id": "li_start", "name": "Before charge"},
+        {"id": "li_charged", "name": "After charge"},
+        {"id": "li_end", "name": "After delivery"}
+      ],
+      "transitions": [
+        {"from": "li_start", "to": "li_charged", "name": "Charge via terminals", "ports": ["charge"], "basis": "Reference service abstraction"},
+        {"from": "li_charged", "to": "li_end", "name": "Discharge to load", "ports": ["delivery"], "basis": "Reference service abstraction"}
+      ],
+      "reservoirs": [
+        {"name": "Coupled electrode inventories", "location": "internal", "status": "Lumped chemical storage"},
+        {"name": "Charger", "location": "external", "status": "Service input"},
+        {"name": "Load", "location": "external", "status": "Service output"}
+      ],
+      "ports": [
+        {"name": "charge", "kind": "electrical", "direction": "in", "sign": 1, "unit": "J", "amount": null, "reason": "No matched charging integral"},
+        {"name": "delivery", "kind": "electrical", "direction": "out", "sign": -1, "unit": "J", "amount": null, "reason": "Nominal Ah and V do not specify the loaded voltage trajectory"}
+      ],
+      "counter_reaction_status": "Paired electrode reactions unresolved in the rating extract",
+      "unknowns": [
+        {"field": "hold_time", "unit": "s", "value": null, "reason": "No matched rest interval supplied"},
+        {"field": "inventory_after_reset", "value": null, "reason": "No species or state-of-health comparison before and after cycling"},
+        {"field": "net_heat_exchange", "unit": "J", "value": null, "reason": "No thermal record for a matched service"}
+      ],
+      "limitations": "The nodes define service endpoints. No measured path, complete reset, efficiency or reference dominance follows from the rating."
+    },
+    {
+      "id": "R01-MECH",
+      "family": "mechanical",
+      "source_id": "S-0005",
+      "reading_level": "abstract",
+      "source_locator": "sources/S-0005.md, Scope, mechanical-to-electrochemical power cell (2012)",
+      "scale": "Coupled converter and storage cell",
+      "boundary": "Mechanical conversion and chemical storage inside the device, mechanical source outside",
+      "conditions": {"context": "External mechanical work supplies a chemical storage process. No matched electrical service is specified in the pinned abstract record."},
+      "units": {"port_energy": "J", "time": "s"},
+      "states": [
+        {"id": "mech_start", "name": "Before mechanical input"},
+        {"id": "mech_store", "name": "After conversion into chemical storage"}
+      ],
+      "transitions": [
+        {"from": "mech_start", "to": "mech_store", "name": "Transduce mechanical work into stored chemical energy", "ports": ["drive"], "basis": "Reported process at abstract level"}
+      ],
+      "reservoirs": [
+        {"name": "Mechanical source", "location": "external", "status": "Required input"},
+        {"name": "Electrochemical inventory", "location": "internal", "status": "Storage destination"}
+      ],
+      "ports": [
+        {"name": "drive", "kind": "mechanical", "direction": "in", "sign": 1, "unit": "J", "amount": null, "reason": "No integrated mechanical work in the pinned record"},
+        {"name": "delivery", "kind": "electrical", "direction": "out", "sign": -1, "unit": "J", "amount": null, "reason": "Required comparison port only. The record does not quantify load recovery."}
+      ],
+      "counter_reaction_status": "Electrochemical counterpart and stoichiometry absent from the source record",
+      "unknowns": [
+        {"field": "hold_time", "unit": "s", "value": null, "reason": "No retained-energy observation interval supplied"},
+        {"field": "reset_work", "unit": "J", "value": null, "reason": "Restoration of converter and chemical inventory is not characterized"},
+        {"field": "conversion_losses", "unit": "J", "value": null, "reason": "No independent input and stored-energy ledger"}
+      ],
+      "limitations": "External work belongs in the resource budget. The graph stops at chemical storage because this record alone does not establish a matched electrical discharge."
+    },
+    {
+      "id": "R01-MED",
+      "family": "mediated",
+      "source_id": "S-0020",
+      "reading_level": "extract",
+      "source_locator": "experiments/R00/I-0001/A/sources.md, S-0020, post-charge addition control (Fig. 2d), cycling discussion (Figs. 3 and 5)",
+      "scale": "Aqueous flow cell and electrolyte inventories",
+      "boundary": "Both electrochemical sides and their circulating inventory. The separately added mediator begins outside this boundary.",
+      "conditions": {
+        "context": "Fig. 2d only for the path. DHFL charged without mediator to nominal one-electron capacity, followed by addition of 27S4CFL.",
+        "reported_discharge_voltage_approx": 1.1,
+        "estimated_pinacol_fraction_range_percent": [80, 90]
+      },
+      "units": {
+        "reported_discharge_voltage_approx": "V",
+        "estimated_pinacol_fraction_range_percent": "%",
+        "port_energy": "J",
+        "mediator_amount": "mol",
+        "time": "s"
+      },
+      "states": [
+        {"id": "med_start", "name": "DHFL without mediator before charging"},
+        {"id": "med_charged", "name": "Charged DHFL mixture containing pinacol dimer"},
+        {"id": "med_added", "name": "Inventory enlarged by addition of 27S4CFL"},
+        {"id": "med_end", "name": "After mediated discharge with changed inventory"}
+      ],
+      "transitions": [
+        {"from": "med_start", "to": "med_charged", "name": "Electrical charging without mediator", "ports": ["charge"], "basis": "Fig. 2d control"},
+        {"from": "med_charged", "to": "med_added", "name": "Introduce mediator after charging", "ports": ["addition"], "basis": "Fig. 2d control"},
+        {"from": "med_added", "to": "med_end", "name": "Electrical discharge after addition", "ports": ["delivery"], "basis": "Fig. 2d discharge. The molecular transfer sequence is proposed."}
+      ],
+      "reservoirs": [
+        {"name": "DHFL and its products", "location": "internal", "status": "Includes charged dimer and other species"},
+        {"name": "27S4CFL stock", "location": "external", "status": "Supplied after charging in this control"},
+        {"name": "27S4CFL and its derivatives", "location": "internal", "status": "Present after addition. Electroactive in separate mixed cycling."},
+        {"name": "Ferrocyanide and ferricyanide", "location": "internal", "status": "Counter inventory identified at mechanism level"}
+      ],
+      "ports": [
+        {"name": "charge", "kind": "electrical", "direction": "in", "sign": 1, "unit": "J", "amount": null, "reason": "Nominal electron capacity does not give charging work"},
+        {"name": "addition", "kind": "matter", "direction": "in", "sign": 1, "unit": "mol", "amount": null, "reason": "No addition amount for this control in the pinned record"},
+        {"name": "delivery", "kind": "electrical", "direction": "out", "sign": -1, "unit": "J", "amount": null, "reason": "Discharge voltage alone does not quantify work"},
+        {"name": "auxiliaries", "kind": "work", "direction": "in", "sign": 1, "unit": "J", "amount": null, "reason": "Circulation and control costs unresolved"}
+      ],
+      "counter_reaction_status": "Ferro/ferricyanide identified. A balanced transfer and independent counter inventory closure are unresolved.",
+      "unknowns": [
+        {"field": "matched_hold_time", "unit": "s", "value": null, "reason": "The separate chemical half-life observation cannot supply the hold time or electrical retention of this path"},
+        {"field": "mediator_transfer_energy", "unit": "J", "value": null, "reason": "Material transfer requires a separate energetic reference and inventory balance"},
+        {"field": "reset_work", "unit": "J", "value": null, "reason": "Returning the added mediator and restoring both sides has no measured work ledger here"},
+        {"field": "source_resolved_output", "unit": "J", "value": null, "reason": "Composition and terminal voltage cannot allocate work among reacting species"}
+      ],
+      "limitations": "The addition path is open in matter. The separate Fig. 3 cycling data include contributions from both active species. A dimer changes bonding and molecular count."
+    },
+    {
+      "id": "R01-PT",
+      "family": "photo_thermal",
+      "source_id": "S-0033",
+      "reading_level": "abstract",
+      "source_locator": "experiments/R00/I-0001/A/sources.md, S-0033, AS29 summary and highlights, boundary and metric",
+      "scale": "Molecular solar thermal store coupled to a chip-scale generator",
+      "boundary": "Store and thermoelectric transducer together, incident light and thermal sink outside",
+      "conditions": {
+        "context": "Optical charging with heat-mediated electrical generation",
+        "reported_power_up_to": 0.1
+      },
+      "units": {"reported_power_up_to": "nW", "port_energy": "J", "time": "s", "temperature": "K"},
+      "states": [
+        {"id": "pt_start", "name": "Before illumination"},
+        {"id": "pt_store", "name": "Photochemically stored energy"},
+        {"id": "pt_heat", "name": "Released heat available to transducer"},
+        {"id": "pt_output", "name": "Electrical generation with heat rejection"}
+      ],
+      "transitions": [
+        {"from": "pt_start", "to": "pt_store", "name": "Optical charging", "ports": ["light"], "basis": "Reported conversion path"},
+        {"from": "pt_store", "to": "pt_heat", "name": "Internal heat release", "ports": [], "basis": "Internal transfer between store and transducer"},
+        {"from": "pt_heat", "to": "pt_output", "name": "Thermoelectric conversion", "ports": ["delivery", "rejection"], "basis": "Reported power and required sink boundary"}
+      ],
+      "reservoirs": [
+        {"name": "Optical source", "location": "external", "status": "Charging resource"},
+        {"name": "Molecular store", "location": "internal", "status": "Stores energy before release"},
+        {"name": "Hot side of transducer", "location": "internal", "status": "Receives released heat"},
+        {"name": "Thermal sink", "location": "external", "status": "Receives rejected heat"}
+      ],
+      "ports": [
+        {"name": "light", "kind": "optical", "direction": "in", "sign": 1, "unit": "J", "amount": null, "reason": "No incident energy integral in the pinned record"},
+        {"name": "delivery", "kind": "electrical", "direction": "out", "sign": -1, "unit": "J", "amount": null, "reason": "Power maximum has no accompanying load history or duration here"},
+        {"name": "rejection", "kind": "heat", "direction": "out", "sign": -1, "unit": "J", "amount": null, "reason": "No integrated sink heat available"}
+      ],
+      "counter_reaction_status": "No electrochemical counter-reaction identified in this thermal conversion path. The sink is a separate thermal reservoir.",
+      "unknowns": [
+        {"field": "hold_time", "unit": "s", "value": null, "reason": "Storage duration for the reported output is unavailable here"},
+        {"field": "temperature_history", "unit": "K", "value": null, "reason": "Source and sink temperature histories are absent from the pinned summary"},
+        {"field": "reset_work", "unit": "J", "value": null, "reason": "Regeneration and control requirements are unresolved"}
+      ],
+      "limitations": "Reported power is indirect electrical recovery from stored sunlight. No matched terminal energy or electrical recharge is established."
+    }
+  ]
+}
