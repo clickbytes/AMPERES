@@ -11,6 +11,8 @@ Stan przeglądu odpowiada etapowi 3/12. R03 czeka na pomiary porównawcze. Poni�
 
 [Przegląd literatury R00](../experiments/R00/I-0001/A/sources.md) · [Recenzja DHFL](../experiments/R00/I-0001/primary-check.md) · [Syntetyczny przypadek mieszany](../experiments/R02/I-0019/RESULT.md)
 
+[Dostęp do materiałów DHFL i wymagania dla bilansu pracy](DHFL_SUPPLEMENT_LEAD.md) · [Projekt modelu skupionego napięcia pod obciążeniem](DYNAMIC_REFERENCE_MODEL_DRAFT.md)
+
 ## Granice dla dwóch modułów
 
 Pierwsze sprawdzenie urządzenia powinno rozliczyć energię i moc na tej samej granicy. Dla usługi o stałej mocy na wyjściu $P$ w czasie $T$, zasobu obu modułów po przechowaniu $E_{\mathrm{hold}}$ oraz wspólnego toru konwersji o sprawności co najwyżej $\eta_{\max}$ warunkiem koniecznym jest $E_{\mathrm{hold}} \ge PT/\eta_{\max}$. W tym zapisie $E_{\mathrm{hold}}$ to dostępna praca elektryczna przed wspólną konwersją w J, $P$ jest w W, a $T$ w s. Jeżeli koszty pomocnicze są pobierane z tego samego zasobu, ale poza torem konwersji, do prawej strony dodać ich energię. Zasoby o innej granicy pomiaru wymagają przeliczenia przed użyciem nierówności.
