@@ -37,3 +37,8 @@ These leads inform the [draft simulation plan](../docs/SIMULATION.md). Formal R0
 - [NCR18650GA](../experiments/R03/I-0004/REF-02/sources.md) — S-0106 through S-0108.
 - [APR18650M1-A and model variants](../experiments/R03/I-0004/REF-03/sources.md) — S-0121 through S-0129.
 - [M35A](../experiments/R03/I-0005/primary/sources.md) — S-0136 through S-0141 with [independent repeat](../experiments/R03/I-0005/repeat/sources.md).
+
+## Post-Atlas review
+
+- [S-0222](S-0222.md) · Shon supplement and S-0020 article extracts, including trial boundaries.
+- [S-0223](S-0223.md) · S-0033 figure review, patent extracts and targeted searches.

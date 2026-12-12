@@ -1,0 +1,412 @@
+'use strict';
+// Hand-curated evidence digest. Facts in different studies can have different boundaries.
+// Each observation links to its own publication. A question remains open until its closure test is met.
+window.EVIDENCE = {
+  revision: '2026-12-12',
+  studies: {
+    microsoft: {
+      title: 'Microsoft · Software-defined batteries',
+      year: 2015,
+      level: 'Paper extract',
+      url: 'https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/multibattery_sosp2015.pdf',
+    },
+    molicel: {
+      title: 'Molicel · INR-18650-P30B',
+      level: 'Manufacturer specifications',
+      url: 'https://www.molicel.com/inr-18650-p30b/',
+    },
+    sizing: {
+      title: 'Multi-layer optimisation of hybrid energy storage systems',
+      year: 2024,
+      level: 'Preprint abstract',
+      url: 'https://arxiv.org/abs/2408.16507',
+    },
+    mpc: {
+      title: 'Predictive control with converter losses',
+      year: 2025,
+      level: 'Paper extracts',
+      url: 'https://www.mdpi.com/1996-1073/18/20/5462',
+    },
+    qlearn: {
+      title: 'Adaptive dual battery energy management',
+      year: 2026,
+      level: 'Abstract',
+      url: 'https://link.springer.com/article/10.1007/s42452-026-09755-y',
+    },
+    robustness: {
+      title: 'AMPERES I-0057 · Joint loss limits',
+      year: 2026,
+      level: 'Archived synthetic result',
+      url: '../experiments/R02/I-0057/RESULT.md',
+    },
+    fluorenone: {
+      title: 'Reversible ketone hydrogenation and dehydrogenation',
+      year: 2021,
+      level: 'Abstract',
+      url: 'https://pubmed.ncbi.nlm.nih.gov/34016776/',
+    },
+    shon: {
+      title: 'Shon et al. · Redox-mediated reversible C–C bond cleavage',
+      year: 2026,
+      level: 'Article extracts · PMC version 1',
+      url: 'https://doi.org/10.1021/acsphyschemau.6c00053',
+    },
+    shonSupplement: {
+      title: 'Shon et al. · Supporting information',
+      year: 2026,
+      level: 'Same study · pp. 5 and 14–18',
+      url: 'https://pmc-oa-opendata.s3.amazonaws.com/PMC13614088.1/pg6c00053_si_001.pdf#page=16',
+    },
+    wang: {
+      title: 'Wang et al. · Chip-scale solar thermal electrical power generation',
+      year: 2022,
+      level: 'Fig. 5 and article pp. 8–9',
+      url: 'https://research.chalmers.se/publication/530679/file/530679_Fulltext.pdf#page=10',
+    },
+    gosset: {
+      title: 'Gosset et al. · Two-way inversion of redox potentials',
+      year: 2020,
+      level: 'Abstract',
+      url: 'https://pubmed.ncbi.nlm.nih.gov/32101420/',
+    },
+    brummel: {
+      title: 'Brummel et al. · Energy storage in strained organic molecules',
+      year: 2016,
+      level: 'Abstract and extracts',
+      url: 'https://doi.org/10.1002/cssc.201600127',
+    },
+    waidhas: {
+      title: 'Waidhas et al. · Electrochemically controlled energy release',
+      year: 2020,
+      level: 'Abstract',
+      url: 'https://cris.fau.de/publications/242211178/',
+    },
+    review: {
+      title: 'NBD/QC surface science review',
+      year: 2024,
+      level: 'Review abstract',
+      url: 'https://pubmed.ncbi.nlm.nih.gov/38375756/',
+    },
+    fau: {
+      title: 'FAU · Molecule as supplier and energy storage solution',
+      year: 2024,
+      level: 'Institutional account',
+      url: 'https://www.fau.eu/2024/04/news/research/molecule-as-supplier-and-energy-storage-solution-for-solar-energy/',
+    },
+  },
+  gaps: {
+    load: {
+      name: 'Useful electricity',
+      unit: 'Wh',
+      question: 'How much electricity reaches the load before cutoff?',
+      close:
+        'A complete time, voltage and current trace at the common output. Record interruptions, temperature and cutoff. A solar device also needs its light input recorded separately.',
+    },
+    size: {
+      name: 'Space & mass',
+      unit: 'cm³, g',
+      question: 'Will all of the hardware fit?',
+      close:
+        'A measured or bounded bill of materials with dimensions, mass and usable volume for the complete device, including packaging, converters, tanks and controls as applicable.',
+    },
+    reset: {
+      name: 'Reset cost',
+      unit: 'Wh per cycle',
+      question: 'What does it cost to get back to the start?',
+      close:
+        'Measure charging, external supplies and auxiliary work with consistent boundaries. Verify that every chemical inventory and starting state is restored.',
+    },
+    hold: {
+      name: 'Retention',
+      unit: 'Wh after rest',
+      question: 'What is left after waiting?',
+      close:
+        'Compare electrical work delivered after a declared storage time against an immediate discharge from matched initial states. Molecular survival alone is insufficient.',
+    },
+    share: {
+      name: 'Power sharing',
+      unit: 'W over time',
+      question: 'When is the second module worth carrying?',
+      close:
+        'Measure both power limits against remaining energy and conversion losses at the same operating points. Compare passive sharing, a preset schedule and an informed controller.',
+    },
+    species: {
+      name: 'Charge attribution',
+      unit: 'mol, Ah',
+      question: 'Which substance actually provides the charge?',
+      close:
+        'Match initial and final inventories for both half-cells. Separate the active compound, mediator and counter-reaction contributions with independent controls.',
+    },
+    light: {
+      name: 'Light & heat',
+      unit: 'Wh by input type',
+      question: 'Does stored sunlight deliver net electricity in the dark?',
+      close:
+        'Measure incident light energy, any electrical trigger input, heat release and terminal electricity separately over a complete cycle.',
+    },
+  },
+  paths: [
+    {
+      id: 'hybrid',
+      name: 'Hybrid battery',
+      kind: 'Device',
+      service: 'S1 study',
+      mechanism: 'Share the load',
+      analogy:
+        'A large tank holds more water. A second tank with a wider pipe helps only if the first cannot keep up.',
+      model:
+        'Estimate how much each module can supply as it empties. Account for electronics before comparing the split with one battery.',
+      next: 'Compare a preset schedule with the best possible controller. That puts a ceiling on what extra sensors could buy.',
+      gaps: ['share', 'load', 'size', 'hold', 'reset'],
+      observations: [
+        {
+          id: 'bench',
+          study: 'microsoft',
+          type: 'Bench measurement',
+          boundary: 'Sharing circuit · Section 4.2',
+          metric: 'Circuit power loss at 10 W',
+          value: 1.6,
+          unit: '%',
+          detail:
+            'The authors measured losses and current sharing on a prototype circuit powered by a laboratory supply.',
+          limit:
+            'The test isolates circuit behavior. It cannot provide complete battery runtime or losses at the Atlas service point.',
+        },
+        {
+          id: 'keyboard',
+          study: 'microsoft',
+          type: 'Prototype + model',
+          boundary: 'Detachable keyboard',
+          metric: 'Effective capacity gain',
+          value: 22,
+          unit: '%',
+          qualifier: 'up to',
+          detail: 'Avoiding losses as one battery charged the other helped in this design.',
+          limit: 'A single well-designed pack may already avoid those losses.',
+        },
+        {
+          id: 'p30b',
+          study: 'molicel',
+          type: 'Nominal',
+          boundary: 'Bare reference cell',
+          metric: 'Typical energy',
+          value: 10.8,
+          unit: 'Wh',
+          detail: 'The manufacturer lists 3.0 Ah and 3.6 V nominal. P30B is the power-cell reference.',
+          limit: 'Actual regulated runtime at 2.16 W is unknown. A second cell has yet to be selected.',
+        },
+        {
+          id: 'joint',
+          study: 'robustness',
+          type: 'Synthetic',
+          boundary: 'Normalized two-module model',
+          metric: 'Guaranteed duty',
+          value: 0.413016,
+          unit: 'normalized',
+          detail:
+            'At a 75% low-power fraction, linked loss assumptions cleared a 0.410 target. Independent ranges gave 0.404717.',
+          limit: 'This model knows realized capability. Its numbers have no measured device units.',
+        },
+        {
+          id: 'control',
+          study: 'qlearn',
+          type: 'Simulation',
+          boundary: 'Agricultural vehicle',
+          metric: 'Required energy served',
+          value: 730,
+          unit: 'Wh',
+          detail:
+            'Three strategies met the same demand across 243 simulation runs. Q-learning improved balance.',
+          limit: 'Meeting a fixed demand leaves maximum runtime untested.',
+        },
+        {
+          id: 'sizing',
+          study: 'sizing',
+          type: 'Simulation',
+          boundary: 'Vehicle drive cycle',
+          detail: 'Joint sizing and scheduling favored the NCA–NMC combination in the modeled case.',
+          limit: 'A vehicle cycle is different from constant output.',
+        },
+        {
+          id: 'converter',
+          study: 'mpc',
+          type: 'Model',
+          boundary: 'Controller',
+          detail: 'Predictive control includes charge estimation and conversion losses.',
+          limit: 'Loss measurements at our output power remain necessary.',
+        },
+      ],
+    },
+    {
+      id: 'dhfl',
+      name: 'DHFL + 27S4CFL',
+      kind: 'Flow cell',
+      service: 'Mechanism study',
+      mechanism: 'Move electrons',
+      analogy:
+        'A helper unlocks a storeroom but also brings its own supplies. We need to count both contributions.',
+      model:
+        'Track charge through the two chemicals, the opposite electrode and each reset step. Account for pumping separately.',
+      next: 'Compare timed and continuous access with the same inventory and charging budget. Check both substances separately. The published high-rate setup is too large for this cylinder.',
+      gaps: ['species', 'reset', 'load', 'size', 'hold'],
+      observations: [
+        {
+          id: 'addition',
+          study: 'shon',
+          type: 'Reported test',
+          boundary: 'Mediator added after charge · Fig. 2d',
+          metric: 'Discharge voltage rise',
+          value: 0.7,
+          unit: 'V',
+          qualifier: 'about',
+          detail: 'Adding the mediator after charging raised the observed discharge voltage to about 1.1 V.',
+          limit:
+            'Adding material changed the inventory. This test leaves the cost of restoring the starting state open.',
+        },
+        {
+          id: 'efficiency',
+          study: 'shon',
+          type: 'Reported test',
+          boundary: 'Mixture · Fig. 3 discussion',
+          metric: 'Reported energy efficiency',
+          value: 80,
+          unit: '%',
+          qualifier: 'about',
+          detail:
+            'The authors report a rise from below 40% after adding the mediator. Voltage efficiency is a separate quantity.',
+          limit: 'The mediator also stores charge. This number cannot be attributed to DHFL alone.',
+        },
+        {
+          id: 'cycling',
+          study: 'shon',
+          type: 'Reported test',
+          boundary: 'Combined capacity · Fig. 3c',
+          metric: 'Cycling record',
+          value: 200,
+          unit: 'cycles',
+          detail:
+            'No significant fade was reported for the combined capacity. Current density changed after cycle 100.',
+          limit: 'Room temperature also varied (Fig. S12). The individual contributions remain uncertain.',
+        },
+        {
+          id: 'fluids',
+          study: 'shonSupplement',
+          type: 'Volume check',
+          boundary: 'High-rate trial only · S11b–c',
+          metric: 'Two liquid inventories',
+          value: 45,
+          unit: 'mL',
+          detail: 'The two sides use 9 and 36 mL. Their sum already exceeds the entire 17.72 mL cylinder.',
+          limit: 'This rules out fitting that setup as reported. Other trials and redesigned cells need separate checks.',
+        },
+        {
+          id: 'timing',
+          study: 'shonSupplement',
+          type: 'Different mediator',
+          boundary: 'Rest comparison · S10',
+          detail: 'The 1 and 30 minute comparison uses a different mediator, labeled 4C7SFL in the caption.',
+          limit: 'It cannot establish a timing benefit for 27S4CFL.',
+        },
+        {
+          id: 'related',
+          study: 'fluorenone',
+          type: 'Related chemistry',
+          boundary: 'Different ketone reaction',
+          detail: 'A related fluorenone family showed reversible hydrogenation and dehydrogenation.',
+          limit: 'Its cycling results cannot be assigned to this mediator pair.',
+        },
+      ],
+    },
+    {
+      id: 'gosset',
+      name: 'Gosset reservoir',
+      kind: 'Molecule',
+      service: 'Mechanism study',
+      mechanism: 'Change a bond',
+      analogy: 'A latch closes around a pair of electrons. It takes a different push to open it again.',
+      model:
+        'Draw the alternative routes for forming and breaking the bond. Estimate losses only once both electrode potentials and charge are known.',
+      next: 'Look for a complete cell with both reactions, usable concentration and voltage under load.',
+      gaps: ['species', 'hold', 'reset', 'load', 'size'],
+      observations: [
+        {
+          id: 'bond',
+          study: 'gosset',
+          type: 'Reported mechanism',
+          boundary: 'Molecular reaction · compound 2',
+          metric: 'Electrons in reduction',
+          value: 2,
+          unit: 'electrons',
+          detail:
+            'The authors describe bond formation and cleavage with chemical reversibility and different potentials on the return path.',
+          limit: 'The pair count alone cannot determine how much energy a complete device can deliver.',
+        },
+      ],
+    },
+    {
+      id: 'solar',
+      name: 'NBD / QC',
+      kind: 'Solar molecule',
+      service: 'S3 · light input',
+      mechanism: 'Store sunlight',
+      analogy: 'Sunlight winds a spring. The hard part is making it turn a generator when it unwinds.',
+      model:
+        'Keep separate accounts for light absorbed, energy stored, electrical triggering, heat and useful electricity.',
+      next: 'Separate direct electrical extraction from heat conversion. Look for measured load power after a defined dark hold, including the cost of moving fluid.',
+      gaps: ['light', 'load', 'hold', 'reset', 'size'],
+      observations: [
+        {
+          id: 'switching',
+          study: 'waidhas',
+          type: 'Reported test',
+          boundary: 'Substituted molecular pair on graphite',
+          metric: 'Molecular reversibility',
+          value: 99.8,
+          unit: '%',
+          qualifier: 'above',
+          detail:
+            'The study reports 1,000 cycles of light-driven switching and electrochemically triggered return.',
+          limit:
+            'This measures chemical switching. Neither electrical efficiency nor remaining device capacity follows from it.',
+        },
+        {
+          id: 'thermal',
+          study: 'wang',
+          type: 'Measured voltage',
+          boundary: 'NBD derivative · thermoelectric chip · Fig. 5C',
+          metric: 'Thermoelectric voltage',
+          value: 0.18,
+          qualifier: 'up to',
+          unit: 'mV',
+          detail: 'The reactor released heat. The authors estimated about 0.1 nW maximum power from voltage and chip characterization.',
+          limit: 'This separate solar system does not establish direct electrical extraction or net work after auxiliaries.',
+        },
+        {
+          id: 'electrode',
+          study: 'brummel',
+          type: 'Proposal',
+          boundary: 'Norbornadiene and quadricyclane',
+          detail:
+            'The authors studied switching and proposed coupling the reactions to electrodes to recover electricity.',
+          limit: 'The proposed extraction route leaves actual terminal energy open.',
+        },
+        {
+          id: 'surface',
+          study: 'review',
+          type: 'Review',
+          boundary: 'Molecular interfaces',
+          detail: 'Work on surfaces examines how the switching molecules interact with their surroundings.',
+          limit: 'Surface characterization does not close an electrical work balance.',
+        },
+        {
+          id: 'future',
+          study: 'fau',
+          type: 'Research goal',
+          boundary: 'Light input',
+          detail: 'Researchers describe a longer-term goal of combining solar conversion with storage.',
+          limit: 'Light must be counted separately from electrical charging.',
+        },
+      ],
+    },
+  ],
+};

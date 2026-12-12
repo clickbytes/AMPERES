@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AMPERES · Storage Atlas</title>
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <script src="startup.js"></script>
+    <link rel="stylesheet" href="atlas.css" />
+    <script defer src="data/quinones/catalog.js"></script>
+    <script defer src="model.js"></script>
+    <script defer src="geometry.js"></script>
+    <script defer src="glossary.js"></script>
+    <script defer src="profiles.js"></script>
+    <script defer src="coverage.js"></script>
+    <script defer src="explore.js"></script>
+    <script defer src="data/evidence.js"></script>
+    <script defer src="data/comparison.js"></script>
+    <script defer src="evidence.js"></script>
+    <script defer src="design-model.js"></script>
+    <script defer src="design.js"></script>
+    <script defer src="data/replays.js"></script>
+    <script defer src="replay.js"></script>
+    <script defer src="data/rest/curves.js"></script>
+    <script defer src="rest.js"></script>
+    <script defer src="trace-model.js"></script>
+    <script defer src="data/example-trace.js"></script>
+    <script defer src="trace.js"></script>
+    <script defer src="navigation.js"></script>
+  </head>
+  <body>
+    <a href="#main" class="skip">Skip to content</a>
+    <header>
+      <a href="#explore" class="brand" aria-label="AMPERES Atlas home"
+        ><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true">
+          <path
+            d="M3 30 18 4l15 26M9 19h18M12 30l6-10 6 10"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.5"
+          />
+          <circle cx="18" cy="5" r="4" fill="currentColor" />
+          <circle cx="9" cy="19" r="3" fill="currentColor" />
+          <circle cx="27" cy="19" r="3" fill="currentColor" /></svg
+        >AMPERES <span>Atlas</span></a
+      >
+      <nav aria-label="Workspace">
+        <a href="#explore" aria-current="page">Explore</a><a href="#evidence">Evidence map</a
+        ><a href="#design">Design lab</a><a href="#replay">Model checks</a><a href="#rest">Rest curves</a
+        ><a href="#trace">Inspect CSV</a><a href="#guide">Guide</a>
+      </nav>
+      <select aria-label="Workspace page" id="mobileNav"></select>
+      <span class="status">Local dataset</span>
+    </header>
+    <main id="main" tabindex="-1">
+      <div role="alert" id="loadProblem" class="notice" hidden></div>
+      <noscript>Enable JavaScript to explore the local dataset.</noscript>
+      <section id="explore">
+        <div class="intro">
+          <div>
+            <div class="overline">01 / Molecular library</div>
+            <h1>Quinone landscape</h1>
+            <p>Explore how molecular structure relates to calculated redox potential.</p>
+          </div>
+          <a class="source" href="https://doi.org/10.3390/ma16206687" target="_blank" rel="noopener"
+            >Kichev et al. · 2023 ↗</a
+          >
+        </div>
+        <div class="workspace">
+          <article class="panel map">
+            <div class="panel-title">
+              <h2>Property map</h2>
+              <span id="visible" aria-live="polite"></span>
+            </div>
+            <div class="segment mode">
+              <button aria-pressed="true" id="dots">Molecules</button
+              ><button aria-pressed="false" id="tiles">Coverage</button>
+            </div>
+            <button id="mapOptions" aria-controls="mapSettings" aria-expanded="false">
+              Axes and filters
+            </button>
+            <div id="mobileKey"></div>
+            <div id="mapSettings">
+              <div class="controls">
+                <label>Horizontal axis<select id="axisX"></select></label>
+                <button id="swap" title="Swap axes" aria-label="Swap axes">⇄</button>
+                <label>Vertical axis<select id="axisY"></select></label>
+              </div>
+              <details class="axisHelp">
+                <summary>What do these two properties mean?</summary>
+                <div id="axisNotes"></div>
+              </details>
+              <div
+                class="legend"
+                id="nitrogen"
+                role="group"
+                aria-label="Filter by number of nitrogen atoms"
+              ></div>
+              <div class="filters">
+                <label class="sr" for="find">Find an ID</label
+                ><input
+                  id="find"
+                  type="search"
+                  placeholder="Find an ID…"
+                  maxlength="128"
+                  autocomplete="off"
+                />
+                <label class="check"><input type="checkbox" id="flagged" /> Only flagged rows</label>
+                <button id="export" class="link">Export CSV</button>
+              </div>
+              <details class="rules" id="rulePanel">
+                <summary id="ruleSummary">Property filters</summary>
+                <div id="rules"></div>
+                <div class="ruleActions">
+                  <button id="addRule">Add range</button
+                  ><button class="link" id="clearRules">Clear ranges</button>
+                </div>
+                <div class="boundary">
+                  A molecule must meet every range. Empty limits are open. Bounds include both endpoints.
+                </div>
+                <div id="ruleStatus" role="status"></div>
+              </details>
+            </div>
+            <div
+              id="plot"
+              role="group"
+              aria-label="Molecular property map. Use the record picker below for keyboard access."
+            >
+              <svg id="scatter" aria-label="Scatter plot" role="img"></svg>
+              <div id="tip" hidden></div>
+            </div>
+            <div id="coverage" hidden>
+              <div class="coverbar">
+                <label
+                  >Maximum bands per axis
+                  <select id="bands">
+                    <option>4</option>
+                    <option selected>6</option>
+                    <option>8</option>
+                  </select></label
+                >
+                <span id="emptyCount"></span>
+              </div>
+              <div id="coverageGrid"></div>
+              <div class="boundary">
+                Labels show rounded lower limits. Select a count to inspect that region.
+              </div>
+              <div id="coverageKey">
+                <span><b>·</b> No record</span><span><b>×</b> Filtered out</span
+                ><span><b>1+</b> Visible count</span>
+              </div>
+              <div id="coverageInfo" aria-live="polite"></div>
+              <div class="controls">
+                <label>Visible records in this region<select id="regionSelect"></select></label>
+                <button id="openRegion">Inspect</button>
+              </div>
+            </div>
+            <div class="map-foot">
+              <span id="overlap">Select a point to inspect it.</span
+              ><button class="link" id="reset">Reset map</button>
+            </div>
+            <button id="jumpInspector">Inspect current selection ↓</button>
+            <details class="bookmarks">
+              <summary>Save or reopen this view</summary>
+              <p>
+                Save the filters, selected molecule, pin, geometry state and chart axes as a small JSON file.
+                Opening a view replaces the current map settings.
+              </p>
+              <div class="bookmarkActions">
+                <button id="saveView">Save view</button><button id="loadView">Open view</button
+                ><input id="viewFile" type="file" accept=".json,application/json" hidden />
+              </div>
+              <div id="viewMessage" role="status"></div>
+            </details>
+          </article>
+          <aside class="panel inspector">
+            <button class="link" id="jumpPlot">↑ Back to map</button>
+            <div class="panel-title">
+              <h2>Structure</h2>
+              <span class="tag">Calculated</span>
+            </div>
+            <label class="sr" for="record">Molecule ID</label
+            ><select id="record"></select>
+            <div class="segment">
+              <button id="start" aria-pressed="true">Initial</button
+              ><button id="reduced" aria-pressed="false">Li-reduced</button>
+            </div>
+            <div class="viewer">
+              <canvas
+                id="molecule"
+                tabindex="0"
+                aria-label="Molecular structure. Drag or use arrow keys to rotate."
+              ></canvas>
+              <button id="home" class="icon" aria-label="Reset molecule rotation" title="Reset rotation">
+                ↺
+              </button>
+            </div>
+            <div id="elements" class="legend"></div>
+            <div id="exception" class="notice" hidden></div>
+            <dl id="readout" aria-live="polite"></dl>
+            <button id="pin" class="primary">Pin for comparison</button>
+            <details>
+              <summary>All 22 properties</summary>
+              <dl id="fields"></dl>
+            </details>
+            <details>
+              <summary>Source &amp; limits</summary>
+              <div id="origin"></div>
+            </details>
+          </aside>
+        </div>
+        <section class="panel comparison" hidden id="comparison">
+          <div class="panel-title">
+            <h2>Side by side</h2>
+            <button class="link" id="clearPin">Remove pin</button>
+          </div>
+          <div id="pairing" aria-live="polite"></div>
+          <div class="table-wrap">
+            <table id="contrast">
+              <thead>
+                <tr>
+                  <th>Property</th>
+                  <th>Pinned</th>
+                  <th>Selected</th>
+                  <th>Change</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </section>
+        <div class="caption">
+          <strong>How to read this map</strong> Higher potential alone cannot tell you how long a battery will
+          last. The dots represent calculated molecules from one chemical family. Blank space means no record
+          here.
+        </div>
+        <section class="panel profiles">
+          <div class="panel-title">
+            <h2>Five properties at once</h2>
+            <span class="tag" id="profileCount"></span>
+          </div>
+          <p>
+            Each line follows one molecule from top to bottom. Farther right means a larger value on that row.
+            The ends show the full library range.
+          </p>
+          <div class="profile-key" id="profileKey"></div>
+          <div class="profile-container"><svg id="profiles" role="img"></svg></div>
+          <div id="dimensions"></div>
+          <div class="map-foot">
+            <span
+              >Changing a property already on the chart swaps its position. Select a line to inspect that
+              record above.</span
+            >
+            <button class="link" id="defaultProfile">Default axes</button>
+          </div>
+        </section>
+      </section>
+      <section id="evidence" hidden>
+        <div class="intro">
+          <div>
+            <div class="overline">02 / Research directions</div>
+            <h1>What do we still need to learn?</h1>
+            <p>
+              Follow a candidate to its open questions, or select a question to see which candidates share it.
+            </p>
+          </div>
+            <a class="source" href="research.html" target="_blank" rel="noopener">Full research review ↗</a>
+        </div>
+        <div class="panel">
+          <div class="panel-title">
+            <h2>Missing evidence</h2>
+            <span class="tag">4 paths · 7 questions</span>
+          </div>
+          <div class="network">
+            <svg aria-hidden="true" id="edges"></svg>
+            <div id="candidates"><div class="overline">Candidate</div></div>
+            <div id="questions"><div class="overline">Open question</div></div>
+          </div>
+          <div id="gap" aria-live="polite"></div>
+        </div>
+        <article class="panel comparison">
+          <div class="panel-title">
+            <h2>Which evidence exists?</h2>
+            <a class="source" href="review.html" target="_blank" rel="noopener">Printable review ↗</a>
+          </div>
+          <p>Each column asks one question. Select any cell to read what the study actually supports.</p>
+          <div id="matrixKey" class="legend"></div>
+          <label id="columnControl">Comparison question<select id="matrixColumn"></select></label>
+          <div class="table-wrap"><table id="evidenceMatrix"></table></div>
+          <div id="matrixDetail" aria-live="polite"></div>
+        </article>
+        <div id="trail" aria-live="polite"></div>
+        <div class="caption">
+          These are four research directions from the project review. The 494 quinones in Explore form a
+          separate molecular dataset. No link to these four designs has been assumed.
+        </div>
+      </section>
+      <section id="design" hidden>
+        <div class="intro">
+          <div>
+            <div class="overline">03 / Hypothetical designs</div>
+            <h1>How much room is left?</h1>
+            <p>
+              Fit the energy storage material and hardware inside one 18.6 × 65.2 mm cylinder. The load needs
+              2.16 W at 25°C.
+            </p>
+          </div>
+          <a href="../docs/BENCHMARK.md" class="source">Service definition ↗</a>
+        </div>
+        <div class="workspace lab">
+          <article class="panel parameters">
+            <div class="panel-title">
+              <h2>Assumptions</h2>
+              <button class="link" id="designReset">Reset inputs</button>
+            </div>
+            <div id="sliders"></div>
+            <div class="boundary">
+              Volume includes casing and electronics. Both densities refer to the remaining storage space.
+              Internal draw occurs before conversion.
+            </div>
+          </article>
+          <article class="panel">
+            <div class="panel-title">
+              <h2>Required energy density</h2>
+              <span class="tag">Illustrative</span>
+            </div>
+            <div class="outcome" id="outcome" aria-live="polite"></div>
+            <svg id="frontier" role="img"></svg>
+            <div class="legend" id="designKey">
+              <span><i style="--dot: #0a715f"></i>Minimum energy</span>
+              <span><i style="--dot: #d49b50"></i>Insufficient power</span>
+              <span><i style="--dot: #274998"></i>Current design</span>
+            </div>
+            <dl id="balance"></dl>
+            <details>
+              <summary>Energy accounting &amp; limits</summary>
+              <dl id="ledger"></dl>
+              <p>
+                Energy available before storage is density times storage volume. Apply retention once, then
+                supply the output divided by conversion efficiency plus internal draw. Power must be sustained
+                to cutoff. This screen assumes constant values throughout. Voltage, aging, heating, mass,
+                geometry tolerances and cycle reset require separate checks.
+              </p>
+              <p>
+                Reference scale · The P30B rating of 10.8 Wh equals five ideal hours at 2.16 W. Actual matched
+                runtime remains unknown.
+              </p>
+            </details>
+          </article>
+        </div>
+        <section class="panel comparison">
+          <div class="panel-title">
+            <h2>Change one assumption</h2>
+            <span class="tag">One at a time</span>
+          </div>
+          <p id="inverseHelp"></p>
+          <div id="inverse"></div>
+          <div id="inverseActions">
+            <button id="undoSetting" disabled>Undo change</button
+            ><span id="inverseStatus" role="status"></span>
+          </div>
+          <div class="boundary">
+            Each range keeps all other inputs fixed. A shorter runtime changes the goal. These limits do not
+            establish which material properties can coexist.
+          </div>
+        </section>
+        <section class="panel comparison">
+          <div class="panel-title">
+            <h2>Compare designs</h2>
+            <span id="savedCount" class="tag"></span>
+          </div>
+          <form id="saveDesign">
+            <label class="sr" for="designName">Design name</label>
+            <input id="designName" maxlength="48" placeholder="Design name" required />
+            <button class="primary" type="submit">Add design</button>
+            <button id="downloadDesign" type="button">Export JSON</button>
+            <button id="uploadDesign" type="button">Import JSON</button>
+            <input type="file" id="designFile" accept=".json,application/json" hidden />
+          </form>
+          <div class="boundary">
+            Designs stay in this tab until reload. Export to keep them. Import adds to the current list.
+          </div>
+          <div id="designMessage" role="status"></div>
+          <div class="table-wrap">
+            <table id="savedTable" hidden>
+              <thead>
+                <tr>
+                  <th>Design</th>
+                  <th>Target</th>
+                  <th>Hardware</th>
+                  <th>Energy needed</th>
+                  <th>Power needed</th>
+                  <th>Check</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </section>
+        <div class="caption">
+          The calculations use hypothetical inputs. A design that clears these two requirements still needs
+          real, jointly achievable measurements. No material ranking follows from this screen.
+        </div>
+      </section>
+      <section id="replay" hidden>
+        <div class="intro">
+          <div>
+            <div class="overline">04 / Measured durations</div>
+            <h1>When did the battery stop?</h1>
+            <p>Compare forecasts with measured discharge times for three NASA cells under a 15 W load.</p>
+          </div>
+          <a
+            class="source"
+            href="https://data.nasa.gov/dataset/randomized-battery-usage-5-high-temperature-right-skewed-random-walk"
+            target="_blank"
+            rel="noopener"
+            >NASA dataset ↗</a
+          >
+        </div>
+        <div class="workspace">
+          <article class="panel">
+            <div class="panel-title">
+              <h2>Forecast error</h2>
+              <span class="tag">15 W · seconds</span>
+            </div>
+            <div class="controls">
+              <label
+                >Reference discharge<select id="cycle">
+                  <option value="7">Seventh · I-0056</option>
+                  <option value="6">Sixth · I-0055</option>
+                  <option value="1">First · I-0054</option>
+                </select></label
+              >
+              <label
+                >Specimen<select id="specimen">
+                  <option>RW18</option>
+                  <option>RW19</option>
+                  <option>RW20</option>
+                </select></label
+              >
+            </div>
+            <div id="observed" aria-live="polite"></div>
+            <div id="errors"></div>
+            <div class="boundary">
+              Zero is the observed cutoff. Bars to the left predict an earlier stop. Bars to the right predict
+              a later stop.
+            </div>
+          </article>
+          <aside class="panel" id="lesson"></aside>
+        </div>
+        <article class="panel comparison">
+          <div class="panel-title">
+            <h2>All three cells</h2>
+            <span class="tag">Seconds</span>
+          </div>
+          <p>
+            Measured and forecast durations by cell. The final column is the average size of the error,
+            ignoring its direction.
+          </p>
+          <div class="table-wrap">
+            <table id="forecastTable">
+              <thead>
+                <tr>
+                  <th>Source</th>
+                  <th>RW18</th>
+                  <th>RW19</th>
+                  <th>RW20</th>
+                  <th>Mean absolute error</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </article>
+        <div class="caption">
+          Three cells share the same source and laboratory. These checks cover one 15 W service and cannot
+          validate the 2.16 W reference. RW18’s first temperature channel was invalid. No temperature was
+          imputed.
+        </div>
+        <div class="intro">
+          <div>
+            <div class="overline">Synthetic model / I-0057</div>
+            <h2 class="section-title">Can two modules meet the target?</h2>
+            <p>
+              Five designs share a fixed volume. The first module stores more energy but releases it more
+              slowly.
+            </p>
+          </div>
+          <a class="source" href="../experiments/R02/I-0057/RESULT.md">Archived result ↗</a>
+        </div>
+        <div class="panel">
+          <div class="controls">
+            <label>First module’s share<select id="mix"></select></label>
+            <label
+              >Loss assumptions<select id="scenario">
+                <option value="0">Small tolerances</option>
+                <option value="1">Larger tolerances</option>
+                <option value="2" selected>Linked losses</option>
+                <option value="3">Independent limits</option>
+              </select></label
+            >
+          </div>
+          <div id="mixResult" aria-live="polite"></div>
+          <div id="dutyGrid" class="table-wrap"></div>
+          <div class="boundary">
+            ✓ All allowed cases · ◐ Some cases · × No allowed case · ? Unresolved.
+            Numbers show worst-case capacity to serve a constant load in normalized units.
+            The controller knows the realized capabilities. A preset schedule is a separate question.
+          </div>
+        </div>
+        <div class="caption">
+          Compare linked and independent losses at 75%. A larger converter can also be more efficient.
+          Treating its size and efficiency as independent allows an unfavorable combination that cannot occur
+          under the linked assumption. This example uses invented bounds.
+        </div>
+      </section>
+      <section id="rest" hidden>
+        <div class="intro">
+          <div>
+            <div class="overline">05 / Laboratory time series</div>
+            <h1>After the load comes off</h1>
+            <p>
+              Follow the voltage for 24 hours after charging or discharging stops. Each point is one recorded
+              minute.
+            </p>
+          </div>
+          <a class="source" href="https://doi.org/10.21227/651q-8v82" target="_blank" rel="noopener"
+            >Voicila et al. · IEEE DataPort ↗</a
+          >
+        </div>
+        <div class="workspace">
+          <article class="panel">
+            <div class="panel-title">
+              <h2>Voltage at rest</h2>
+              <span class="tag">Measured · 1 min</span>
+            </div>
+            <div class="controls">
+              <label>Cell<select id="restCell"></select></label>
+              <label>Target charge level<select id="restLevel"></select></label>
+            </div>
+            <div class="controls">
+              <label
+                >Vertical scale<select id="restMetric">
+                  <option value="volts">Voltage (V)</option>
+                  <option value="change">Change from start (mV)</option>
+                </select></label
+              >
+              <label
+                >Time window<select id="restWindow">
+                  <option value="1440">Full 24 hours</option>
+                  <option value="360">First 6 hours</option>
+                  <option value="60">First hour</option>
+                  <option value="15">First 15 minutes</option>
+                </select></label
+              >
+            </div>
+            <div id="restKey" class="legend"></div>
+            <svg id="restChart" role="img" aria-label="Voltage versus time at rest"></svg>
+            <label for="minute" class="scrub"
+              >Time since disconnection <output id="timeLabel" for="minute"></output
+            ></label>
+            <input id="minute" type="range" min="0" max="1440" step="1" value="60" />
+            <div class="table-wrap">
+              <table id="readings">
+                <thead>
+                  <tr>
+                    <th>History</th>
+                    <th>At start</th>
+                    <th>At cursor</th>
+                    <th>Change</th>
+                  </tr>
+                </thead>
+                <tbody aria-live="polite"></tbody>
+              </table>
+            </div>
+          </article>
+          <aside class="panel">
+            <div class="overline">Source conditions</div>
+            <h2 id="specimenName"></h2>
+            <dl id="metadata"></dl>
+            <div id="restScope"></div>
+            <div id="downloads"></div>
+          </aside>
+        </div>
+        <div class="caption">
+          <strong>Why the lines move</strong> A battery can recover some voltage when the load comes off. A
+          higher reading during rest gives no direct measure of how much work the cell can deliver. That
+          requires a separate load test.
+        </div>
+        <div class="credit">
+          Measurements by Iulian-Teodor Voicila, Bogdan-Adrian Enache, Irina Vilciu and George-Calin Seritan,
+          POLITEHNICA Bucharest. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Atlas
+          groups original CSV readings by minute and calculates changes from the first sample.
+          <a href="https://www.mdpi.com/2313-0105/11/5/186">Related paper</a> ·
+          <a href="data/rest/README.md">Source notes</a>
+        </div>
+      </section>
+      <section id="trace" hidden>
+        <div class="intro">
+          <div>
+            <div class="overline">06 / Local data</div>
+            <h1>Inspect a discharge record</h1>
+            <p>
+              Check a normalized CSV for missing readings and see how much of the recorded interval can be
+              counted.
+            </p>
+          </div>
+          <a href="TRACE.md" class="source">File format &amp; limits ↗</a>
+        </div>
+        <div class="workspace">
+          <article class="panel">
+            <div class="panel-title">
+              <h2>One trace at a time</h2>
+              <span class="tag">Local only</span>
+            </div>
+            <div id="traceActions">
+              <button id="chooseTrace" class="primary">Open CSV</button>
+              <button id="exampleTrace">Try synthetic example</button>
+              <input type="file" id="traceFile" accept=".csv,text/csv" hidden />
+              <button id="clearTrace">Clear</button>
+              <a href="data/example-trace.csv" download>Download synthetic example</a>
+            </div>
+            <details>
+              <summary>What format do I need?</summary>
+              <p>
+                Use a UTF-8 CSV with these nine columns in this order. The example contains invented values
+                and gaps. Choose Try synthetic example to open it here or download a copy as a template.
+              </p>
+              <code id="traceHeader"
+                >trace_id,seq,t_s,channel,value,unit,quality,missing_reason,raw_locator</code
+              >
+              <p>
+                Use one trace ID, increasing sequence numbers, time in seconds and a raw locator. Choose power
+                in W or aligned voltage in V and discharge-positive current in A. Mark a reading as ok with a
+                blank reason, or missing with no value and an explanation.
+              </p>
+            </details>
+            <label class="interval"
+              >Maximum included interval (seconds)<input
+                id="traceLimit"
+                value="1"
+                type="number"
+                step="any"
+                min="0"
+            /></label>
+            <div id="traceStatus" aria-live="polite"></div>
+            <div id="traceOutput" hidden>
+              <svg id="tracePlot" role="img"></svg>
+              <div class="legend">
+                <span>Solid · included power</span><span>Dashed · 2.16 W reference</span
+                ><span>Shaded · excluded</span>
+              </div>
+              <label class="scrub" for="traceRow"
+                >Source sample <output id="tracePos" for="traceRow"></output
+              ></label>
+              <input type="range" min="0" max="1" value="0" id="traceRow" />
+              <div id="tracePoint" class="notice"></div>
+              <div id="traceGaps" hidden>
+                <button id="nextGap">Next excluded interval</button>
+                <p id="gapDescription" aria-live="polite"></p>
+              </div>
+              <details>
+                <summary>Input SHA-256</summary>
+                <code id="digest"></code>
+              </details>
+            </div>
+          </article>
+          <aside class="panel">
+            <div class="panel-title"><h2>Covered intervals</h2></div>
+            <div id="traceEmpty">
+              <p>No file yet. Pick a local CSV to view its times, gaps and electrical work.</p>
+            </div>
+            <dl id="traceSummary"></dl>
+            <div class="boundary">
+              A gap removes that interval from the total. Energy at missing times remains unknown. No data
+              leaves this page.
+            </div>
+          </aside>
+        </div>
+        <div class="caption">
+          <strong>Preview only.</strong> The app cannot verify the measurement boundary, source rights,
+          calibration or whether the trace reached cutoff. Keep held-out data sealed until the study permits
+          inspection. <a href="../docs/TRACE_VALIDATION_DRAFT.md">Research requirements</a>
+        </div>
+      </section>
+      <section id="guide" hidden>
+        <div class="intro">
+          <div>
+            <div class="overline">07 / Field guide</div>
+            <h1>One atlas, different kinds of evidence</h1>
+            <p>
+              Think of a water tank. Its size, outlet and leaks each answer a different question about how
+              long it can supply a tap.
+            </p>
+          </div>
+        </div>
+        <div class="guideLayout">
+          <article class="panel">
+            <div class="overline">Six things to try</div>
+            <div class="guideItem">
+              <h2><a href="#explore">Explore a molecular family →</a></h2>
+              <p>
+                Look at two dots with similar mass but different potential. Pin one and select the other to
+                see which properties differ. The library contains 494 calculated quinones, including
+                computer-generated structures.
+              </p>
+            </div>
+            <div class="guideItem">
+              <h2><a href="#evidence">Look for a missing measurement →</a></h2>
+              <p>
+                Choose “Useful electricity”. All four research directions need that measurement. Even a
+                molecule that switches reliably can lose most of its energy as heat.
+              </p>
+            </div>
+            <div class="guideItem">
+              <h2><a href="#design">Try to fit a device →</a></h2>
+              <p>
+                Reset the inputs and change hardware space from 10% to 20%. The electronics have taken away
+                enough storage space to miss five hours in this example. All settings are hypothetical.
+              </p>
+            </div>
+            <div class="guideItem">
+              <h2><a href="#replay">Check a forecast →</a></h2>
+              <p>
+                Look at the seventh discharge. Compare the refitted model with the simple rule that starts
+                from the previous runtime. More complexity can make a prediction worse.
+              </p>
+            </div>
+            <div class="guideItem">
+              <h2><a href="#rest">Watch a battery settle →</a></h2>
+              <p>
+                Choose Lithium Werks, 50%, then the first 15 minutes. One trace rises and the other falls. Two
+                cells with the same voltage reading can have different histories.
+              </p>
+            </div>
+            <div class="guideItem">
+              <h2><a href="#trace">Find a missing reading →</a></h2>
+              <p>
+                Choose Try synthetic example. Only five of its ten seconds are covered at the
+                default setting. Change the maximum interval to three seconds. The missing sample still leaves
+                a gap.
+              </p>
+            </div>
+          </article>
+          <aside class="panel">
+            <h2>Reading the units</h2>
+            <dl class="terms">
+              <dt>Energy · Wh</dt>
+              <dd>How much useful work the device can supply. A 2.16 W load uses 2.16 Wh in one hour.</dd>
+              <dt>Power · W</dt>
+              <dd>How fast energy can leave. A large tank with a narrow outlet can still fall short.</dd>
+              <dt>Voltage · V</dt>
+              <dd>
+                A little like pressure. Without current and time, voltage alone cannot tell you the energy
+                supplied.
+              </dd>
+              <dt>Density · Wh/L</dt>
+              <dd>
+                How much energy fits in a litre. Check whether the quoted volume includes the entire device.
+              </dd>
+              <dt>Retention · %</dt>
+              <dd>
+                How much usable energy survives a stated waiting time. Compare like temperature and load
+                conditions.
+              </dd>
+              <dt>Efficiency · %</dt>
+              <dd>
+                How much input survives a conversion. A discharge converter and a full charge–discharge cycle
+                have different boundaries.
+              </dd>
+            </dl>
+          </aside>
+        </div>
+        <div class="intro">
+          <div>
+            <h2 class="section-title">Data register</h2>
+            <p>
+              Missing values stay unknown. A higher number in one dataset does not establish a better battery
+              in another.
+            </p>
+          </div>
+        </div>
+        <div class="panel table-wrap">
+          <table id="sources">
+            <thead>
+              <tr>
+                <th>Collection</th>
+                <th>Evidence</th>
+                <th>What it supports</th>
+                <th>Traceability</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Quinones</th>
+                <td>Calculated molecular properties</td>
+                <td>494 records with two coordinate sets each. No complete device measurements.</td>
+                <td>
+                  <a href="https://doi.org/10.3390/ma16206687">Paper</a> ·
+                  <a href="data/quinones/DatasetQuinonesFiltered.csv" download>Raw CSV</a> ·
+                  <a href="data/quinones/LICENSE">GPL v3</a>
+                </td>
+              </tr>
+              <tr>
+                <th>Research paths</th>
+                <td>Published claims and project analysis</td>
+                <td>
+                  Four distinct directions with different metrics. The 494 molecules are a separate
+                  collection.
+                </td>
+                <td>
+                  <a href="../docs/RESEARCH_HANDOFF.md">Documentation index</a> ·
+                  <a href="research.html">Research decisions</a> ·
+                  <a href="../docs/CANDIDATE_EVIDENCE.md">Study notes</a> ·
+                  <a href="data/README.md">Source scope</a>
+                </td>
+              </tr>
+              <tr>
+                <th>Device requirements</th>
+                <td>Illustrative arithmetic</td>
+                <td>Fixed geometry and a draft 2.16 W target. The five-hour reference is nominal.</td>
+                <td><a href="../data/reference.json">Reference</a> · <a href="README.md">Equations</a></td>
+              </tr>
+              <tr>
+                <th>NASA checks</th>
+                <td>Recorded times and forecast errors</td>
+                <td>Nine 15 W observations in three specimens. Distinct from the 2.16 W target.</td>
+                <td><a href="../docs/REFERENCE_METHOD_LEADS.md">Method notes</a></td>
+              </tr>
+              <tr>
+                <th>Two modules</th>
+                <td>Synthetic example</td>
+                <td>Five volume splits, four assumptions. No physical units or performance claims.</td>
+                <td><a href="../experiments/R02/I-0057/PROTOCOL.md">Protocol</a></td>
+              </tr>
+              <tr>
+                <th>Rest voltage</th>
+                <td>Laboratory readings</td>
+                <td>Thirty traces, eight specimens, no applied load during observation.</td>
+                <td>
+                  <a href="https://doi.org/10.21227/651q-8v82">Dataset</a> ·
+                  <a href="data/rest/LICENSE">CC BY 4.0</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="caption">
+          <strong>Research status · 3/12 stages accepted.</strong> The next gate needs matched reference
+          discharges, including high-energy and alternative controls. This app adds no accepted scientific
+          stage. <a href="../STATUS.md">Status</a> · <a href="INTEGRATIONS.md">Integration review</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>AMPERES / Research workspace</span><a href="data/README.md">Data notes</a
+      ><a href="data/quinones/LICENSE">Dataset license</a>
+    </footer>
+  </body>
+</html>

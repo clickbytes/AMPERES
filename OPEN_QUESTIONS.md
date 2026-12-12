@@ -9,3 +9,4 @@
 Q-0004 and Q-0005 remain planning placeholders until allocated.
 
 - [Q-0006](questions/Q-0006.md) — Matched reference reconstruction, R03.
+- [Q-0007](questions/Q-0007.md) — Value of live information under a matched control budget.

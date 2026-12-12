@@ -1,5 +1,9 @@
 # Reference evidence handoff
 
+The [source and condition inventory](REFERENCE_CONDITIONS.csv) is an exploratory index of reviewed leads, not a validation split. Paths in its last column start at the repository root. Filter by role and disposition, then group copies using evidence_group. A source may have multiple profiles or specimens. The register keeps broad collection rows where a specimen-level record is unavailable or outside the target. Unknown means the field was not established for a qualifying trace in this review. A recorded cutoff describes the source and still needs compatibility review. Do not treat rows as independent trials or convert a count of populated fields into a score.
+
+Prioritize the anchor and ask which measured powers and ambient setpoints exist. Check the same list against both control roles before requesting outcome files. Record negative replies and access limits as such. Keep specimens and derived copies together when proposing calibration and validation groups. See [the full work order](ATLAS_RESEARCH_REVIEW.md).
+
 The [R03 gate](../ROADMAP.md) requires matched measured traces. The [trace draft](TRACE_VALIDATION_DRAFT.md) sets out the data needed before a validation freeze. The following requests can be used to identify existing records. No requests have been sent.
 
 | Candidate | Direct question for the data holder | Evidence already inspected |

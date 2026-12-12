@@ -1,86 +1,94 @@
-# Kandydaci i kryteria dalszej pracy
+# Candidates and next decisions
 
-Stan przeglądu odpowiada etapowi 3/12. R03 czeka na pomiary porównawcze. Poniższa kolejność określa, które pytania warto sprawdzić najpierw. Osiągi materiałów pozostają nieoszacowane. [Status](../STATUS.md) · [Plan badań](../ROADMAP.md)
+The [post-Atlas review](ATLAS_RESEARCH_REVIEW.md) separates mechanism evidence from device fit and scheduled control from the value of measurements.
 
-| Kierunek | Co można wykorzystać | Co rozstrzyga o dalszej pracy |
+[Compare the four candidates, published results and patents](CANDIDATE_EVIDENCE.md)
+
+**What would make a device run longer?** A second module can help with peak demand, but the electronics take up space and use energy. Measure both costs before choosing a controller.
+
+[Active power sharing and stop rule](HYBRID_PRIOR_ART.md). Bound the value of knowing module states before I-0058. Keep passive sharing as a separate control.
+
+3/12 stages accepted. R03 awaits matched measurements. The list prioritizes questions. Material performance remains unestimated. [Status](../STATUS.md) · [Roadmap](../ROADMAP.md)
+
+| Direction | Evidence | Next decision |
 |---|---|---|
-| DHFL z mediatorem 27S4CFL | Autorzy pokazali rozładowanie po dodaniu mediatora. W pracy występuje też osobny przebieg z mediatorem obecnym podczas ładowania, gdzie sam mediator jest elektroaktywny. | Odtworzyć bilans składu i ładunku dla poszczególnych prób. Porównanie czasowej i ciągłej mediacji wymaga tej samej dostępnej ilości obu substancji, zgodnych stanów początkowych oraz pomiaru kosztu regeneracji. |
-| Pasywne połączenie dwóch modułów | Syntetyczny przypadek I-0019 pokazuje trzy składanki realizujące profil obciążenia, którego nie zrealizował żaden jednorodny wariant. | Znaleźć wspólnie osiągalne zakresy retencji, mocy i ilości energii. Wliczyć objętość oraz straty integracji i sprawdzić ten sam profil obciążenia. |
-| Molekularny magazyn elektronów Gosset i in. | Opis histerezy oraz różnych ścieżek ładowania i rozładowania daje przypadek do testowania identyfikowalności grafu. | Rozróżnić konkurencyjne schematy kinetyczne i ustalić, czy dostępny jest przebieg pracy na zaciskach obejmujący powrót zapasów do stanu początkowego. |
-| Norbornadien i quadricyklan | Opublikowano pomiary elektrochemiczne pary izomerów i zaproponowano sprzężenie z elektrodami po ładowaniu światłem. | Udokumentować pochodzenie energii wejściowej oraz pełny bilans elektryczny z przeciwreakcją. Do tego czasu przypadek służy do kontroli przypisywania energii właściwemu źródłu. |
+| DHFL with 27S4CFL | The authors showed discharge after adding mediator. In a separate trace the electroactive mediator was present during charging. | Reconstruct composition and charge for each trial. Match available amounts of both substances and starting states, and measure regeneration cost before comparing timed and continuous mediation. |
+| Two modules with allocated power | Three synthetic mixes in I-0019 served a load that every homogeneous variant missed. | Distinguish the assumed allocation from passive wiring. Find jointly realizable retention, power and energy ranges. Include integration volume and losses. |
+| Molecular electron storage by Gosset et al. | Hysteresis and different charge and discharge paths offer a graph identifiability test. | Distinguish competing kinetic schemes and check for a terminal work trace covering restoration of initial inventories. |
+| Norbornadiene and quadricyclane | Proposed electrode coupling after light charging and a [separate thermoelectric demonstration](../sources/S-0223.md). | Keep these paths distinct. Check full inputs and net work under S3. |
 
-[Przegląd literatury R00](../experiments/R00/I-0001/A/sources.md) · [Recenzja DHFL](../experiments/R00/I-0001/primary-check.md) · [Syntetyczny przypadek mieszany](../experiments/R02/I-0019/RESULT.md)
+[R00 literature](../experiments/R00/I-0001/A/sources.md) · [DHFL review](../experiments/R00/I-0001/primary-check.md) · [Synthetic mix](../experiments/R02/I-0019/RESULT.md)
 
-[Dostęp do materiałów DHFL i wymagania dla bilansu pracy](DHFL_SUPPLEMENT_LEAD.md) · [Projekt modelu skupionego napięcia pod obciążeniem](DYNAMIC_REFERENCE_MODEL_DRAFT.md)
+[DHFL access and work balance](DHFL_SUPPLEMENT_LEAD.md) · [Lumped voltage model](DYNAMIC_REFERENCE_MODEL_DRAFT.md)
 
-## Granice dla dwóch modułów
+## Two-module bounds
 
-Pierwsze sprawdzenie urządzenia powinno rozliczyć energię i moc na tej samej granicy. Dla usługi o stałej mocy na wyjściu $P$ w czasie $T$, zasobu obu modułów po przechowaniu $E_{\mathrm{hold}}$ oraz wspólnego toru konwersji o sprawności co najwyżej $\eta_{\max}$ warunkiem koniecznym jest $E_{\mathrm{hold}} \ge PT/\eta_{\max}$. W tym zapisie $E_{\mathrm{hold}}$ to dostępna praca elektryczna przed wspólną konwersją w J, $P$ jest w W, a $T$ w s. Jeżeli koszty pomocnicze są pobierane z tego samego zasobu, ale poza torem konwersji, do prawej strony dodać ich energię. Zasoby o innej granicy pomiaru wymagają przeliczenia przed użyciem nierówności.
+Use the same boundary for power and energy. For constant output $P$ in W over $T$ in s, let $E_{\mathrm{hold}}$ be available electrical work in J after storage and before shared conversion. If efficiency cannot exceed $\eta_{\max}$, then $E_{\mathrm{hold}} \ge PT/\eta_{\max}$. Add auxiliary energy to the right side when drawn from the same stock outside the converter. Convert quantities measured at other boundaries before applying this bound.
 
-Urządzenie musi też utrzymać wymaganą moc aż do odcięcia. Suma osiągalnych mocy elektrycznych modułów tuż przed końcem, ograniczona przez wspólny tor konwersji i pomniejszona o obciążenia pomocnicze na właściwej stronie granicy, musi umożliwiać dostarczenie $P$. Bilans objętości obejmuje moduły, przetwornicę, połączenia i sterowanie. Jeżeli te elementy zmniejszają dostępną objętość aktywną, oszacowanie zapasu i mocy musi użyć zmniejszonej objętości.
+The device must sustain power through cutoff. Just before the end, combined attainable electrical power must support $P$ after converter limits and auxiliary draws on the appropriate side. Account for modules, converter, connections and controls. Use the remaining active volume for energy and power estimates.
 
-Obie nierówności nadają się do odrzucania niewykonalnych wariantów. Dodatni margines obu warunków nadal wymaga sprawdzenia całego przebiegu, zgodności zasobów i ograniczeń poszczególnych modułów. Dla pierwszego modelu warto porównać wspólny tor o sprawności zależnej od obciążenia z kontrolą idealną z I-0019 i zastosować te same koszty integracji do odpowiednich wariantów. Ocena ilościowa wymaga wspólnych danych o retencji, mocy i rozmiarze. [Założenia i zakres wyniku I-0019](../experiments/R02/I-0019/PROTOCOL.md)
+Both checks can reject infeasible designs. Passing both still requires a full trajectory, compatible inventories and individual module checks. Compare load-dependent shared efficiency with the ideal I-0019 control using equivalent integration costs where applicable. Quantitative evaluation needs joint retention, power and size data. [I-0019 assumptions and scope](../experiments/R02/I-0019/PROTOCOL.md)
 
-W rodzinie syntetycznej maksymalne obciążenie idealne $q_*$ wyznacza dopuszczalny budżet strat dla proporcji modułów. Przy stałej sprawności $\eta$, udziale objętości osprzętu $v$ i poborze pomocniczym $s$ przed przetwornicą, moc wyjściowa $P$ wymaga $P/\eta+s\le(1-v)q_*$. Przeliczenie zakłada proporcjonalne zmniejszanie obu zasobów, bez współbieżnego upływu i bez zmiany ograniczeń mocy na jednostkę zasobu. Jeśli dane urządzenia łamią te założenia, trzeba porównać pełne trajektorie i te same granice strat dla wszystkich wariantów.
+In the synthetic family, maximum ideal load $q_*$ sets the loss budget for each mix. With constant efficiency $\eta$, hardware volume fraction $v$ and upstream auxiliary power $s$, output $P$ requires $P/\eta+s\le(1-v)q_*$. This assumes proportional stock reduction, no concurrent leakage and unchanged power limits per unit stock. If these assumptions fail, compare complete trajectories under common loss boundaries.
 
-Spośród 48 sprawdzonych zestawów strat tylko siedem pozwoliło wykonać zadanie jednemu z trzech badanych układów mieszanych. Przewidywanie, że wystarczy 95% sprawności przy 5% narzutu objętości i poborze 0,01, nie sprawdziło się. Kolejny test wykluczył dla tego zestawu strat wszystkie proporcje w przedziale od zera do jednego na podstawie warunku mocy końcowej. Dalsza ocena wymaga danych o wspólnie osiągalnych parametrach i rzeczywistym budżecie integracji. [Próba strat I-0041](../experiments/R02/I-0041/RESULT.md) · [Ciągły zakres proporcji I-0042](../experiments/R02/I-0042/RESULT.md)
+Only seven of 48 loss settings let any of the three mixes meet demand. The prediction that 95% efficiency, 5% volume overhead and 0.01 auxiliary draw would suffice failed. The endpoint power bound then excluded every fraction from zero to one for that setting. We need jointly attainable parameters and a real integration budget. [I-0041 losses](../experiments/R02/I-0041/RESULT.md) · [I-0042 continuous fractions](../experiments/R02/I-0042/RESULT.md)
 
-W I-0057 układ z udziałem 0,75 modułu o niższej mocy miał syntetyczną gwarancję mocy 0,413016 przy zadanej zależności sprawności od objętości. Przy niezależnych przedziałach tych samych wielkości gwarancja spadła do 0,404717. Wymaganie wynosiło 0,410. Różnica dotyczy doboru dopuszczalnych kombinacji parametrów, przy sterowaniu korzystającym ze zrealizowanej zdolności modułów. To uzasadnia zbieranie wspólnych obserwacji zamiast składania pojedynczych wartości katalogowych. [Wynik I-0057](../experiments/R02/I-0057/RESULT.md)
+In I-0057 the 0.75 low-power fraction guaranteed 0.413016 normalized power under the specified efficiency–volume relationship. Independent ranges reduced the guarantee to 0.404717 against a 0.410 target. The allowed combinations changed, and dispatch knew realized capability. Collect paired measurements to avoid combining incompatible catalogue values. [I-0057 result](../experiments/R02/I-0057/RESULT.md)
 
-| Obszar | Dane z tego samego przypadku | Decyzja dla modelu |
+| Area | Measurements from the same case | Model decision |
 |---|---|---|
-| Moduły | Zapas pracy po tym samym czasie przechowania oraz osiągalna moc w funkcji pozostałego zapasu. Zachować identyfikator egzemplarza i warunki. | Sprawdzić zapas i moc na całej trajektorii i odsiać przypadki, których górna granica wypada poniżej wymagania. |
-| Wspólny tor elektryczny | Sprawność przy faktycznym obciążeniu razem z objętością przetwornicy i zużyciem sterowania. Zaznaczyć stronę granicy, po której pobierana jest każda moc pomocnicza. | Bezpośrednio przeliczyć wymaganie terminalne na obciążenie modułów i sprawdzić, czy kombinacje strat występują jednocześnie. |
-| Sterowanie i dozór | Sygnały dostępne przed przydziałem obciążenia, rozdzielczość i opóźnienie oraz pobór dodatkowego pomiaru. | Rozróżnić margines przy pełnej informacji od wykonalności przy dostępnych obserwacjach. |
+| Modules | Available work after the same storage time and attainable power versus remaining stock. Keep specimen ID and conditions. | Check the entire trajectory. Reject cases whose upper bound falls below demand. |
+| Shared electrical path | Efficiency at actual load, converter volume and control draw. Record the side of each auxiliary draw. | Convert terminal demand to module load and check which losses occur together. |
+| Control and monitoring | Signals available before allocation, resolution, delay and sensing power. | Separate full-information margin from feasibility under available observations. |
 
-## Pierwsze porównanie mechanizmu
+## First mechanism comparison
 
-Rozważyć cztery ramiona: zoptymalizowany układ bez mediatora, sam mediator jako kontrolę jego wkładu, układ z mediatorem stale dostępnym oraz układ z mediatorem czasowo odseparowanym. W ostatnich dwóch ramionach zachować tę samą całkowitą ilość substancji i granicę urządzenia. Dla całego porównania uzgodnić budżet ładowania, czas przechowania, profil obciążenia, odcięcie i warunki końcowe.
+Compare an optimized mediator-free system, mediator alone, continuous mediation and temporary isolation. Match total material amounts and device boundaries in the last two arms. Match charge budget, storage time, load, cutoff and final conditions across all arms.
 
-Do bilansu wejść należą przekroczenia granicy urządzenia związane ze sterowaniem, pompowaniem i resetem. Straty zawarte już w pomiarze pracy na wspólnych zaciskach rozlicza się jednokrotnie. Wynik należy podać wraz z niepewnością i sprawdzeniem inwentarza końcowego. Wyższe napięcie przy nieznanym wykorzystaniu ładunku nie pozwala obliczyć różnicy pracy netto. W źródle DHFL zapis równania 3 wymaga wyjaśnienia przed ilościowym odtworzeniem mechanizmu. [Kontrola równania i zakres publikacji](../experiments/R00/I-0001/primary-check.md)
+Include external control, pumping and reset inputs. Count losses captured at common terminals once. Report uncertainty and final inventory checks. Higher voltage with unknown charge utilization leaves net work unresolved. Clarify DHFL equation 3 before quantitative reconstruction. [Equation and paper scope](../experiments/R00/I-0001/primary-check.md)
 
-| Obserwacja z publikacji DHFL | Co ogranicza w modelu | Dane potrzebne do rozstrzygnięcia |
+| DHFL observation | Model constraint | Missing evidence |
 |---|---|---|
-| Rys. 2d, mediator dodany po ładowaniu | Przebieg pokazuje dostępność ścieżki rozładowania po zmianie składu. Stan mediatora w trakcie tej próby wynika z warunków jego wprowadzenia, a nie z ciągłego ładowania mieszaniny. | Czas, prąd i napięcie na wspólnej osi oraz skład przed i po dodaniu. Do oceny zamkniętego cyklu potrzebny jest również bilans powrotu mediatora do stanu wejściowego. |
-| Rys. 3a–b, cykle mieszane | Łączny wynik może zawierać pracę z obu składników. | Oddzielna kontrola mediatora oraz obserwacje składu dla mieszaniny podczas ładowania i rozładowania. Ustalić, czy dany wykres odnosi się do sprawności napięciowej, czy energetycznej. |
-| Rys. 3c, zmiana obciążenia w serii | Wynik dotyczy pojemności sumarycznej w dwóch częściach programu. | Osobne przebiegi dla obu części, określenie ograniczeń pomiaru i równoległy wariant o identycznym programie przed porównaniem degradacji. |
-| Rys. 5, proponowana regeneracja | Proponowana ścieżka dostarcza hipotez o przepływie elektronów i przemianach w obu półogniwach. | Zbilansowane, uzasadnione reakcje oraz pomiary stanów obu stron. Liczność atomów i ładunek muszą się zgadzać na każdej krawędzi grafu. |
+| Fig. 2d, mediator added after charging | A discharge path opens after composition changes. Introduction conditions determine mediator state here. | Synchronized time, current and voltage, composition before and after addition, and a balance for restoring the mediator. |
+| Fig. 3a–b, mixed cycles | Both components may contribute work. | Mediator-only control and composition during charge and discharge. Identify voltage versus energy efficiency for each plot. |
+| Fig. 3c, load change within series | Capacity combines two program segments. | Separate traces, measurement limits and a parallel matched program before comparing degradation. |
+| Fig. 5, proposed regeneration | Hypotheses for electron flow and both half-cell transformations. | Justified reactions and measurements on both sides. Balance atoms and charge on every graph edge. |
 
-W porównaniu o zgodnym budżecie ładowania obliczyć całkę z mocy oddanej od początku usługi do odcięcia, a następnie odjąć wejścia pomocnicze i reset poza wspólnymi zaciskami. Pełny bilans cyklu powinien osobno raportować energię ładowania i zweryfikować odtworzenie inwentarza. Dodatnia dolna granica różnicy w pracy netto między mediacją czasową a ciągłą wspiera hipotezę dla danych warunków. Górna granica nieprzekraczająca zera wyklucza przewagę dla tego przypadku, a przedział obejmujący dodatnie i niedodatnie wartości pozostawia ją otwartą. Ustalenie tolerancji pomiaru i sposobu wyznaczenia przedziału należy do przyszłego protokołu.
+With matched charging budgets, integrate delivered power from service start to cutoff and subtract auxiliary and reset inputs outside the common terminals. Report charging energy separately and verify inventory restoration over the cycle. For timed minus continuous net work, a positive lower bound supports an advantage under those conditions. A nonpositive upper bound excludes it. An interval spanning positive and nonpositive values leaves it open. A future protocol must specify tolerances and interval construction.
 
-## Zadania agentów i zależności
+## Agent tasks and dependencies
 
 ```mermaid
 flowchart TD
-    C["Koordynator · ustala pytanie, źródła i kryterium"] --> A["A · kwalifikacja danych referencyjnych"]
-    C --> B["B · model i kontrola rachunku"]
-    C --> V["C · niezależny odczyt i próba falsyfikacji"]
-    A --> R{"R03 · zgodne pomiary całej usługi?"}
+    C["Coordinator · question, sources and criterion"] --> A["A · qualify reference data"]
+    C --> B["B · model and arithmetic checks"]
+    C --> V["C · independent reading and falsification"]
+    A --> R{"R03 · matched full-service traces?"}
     B --> R
     V --> R
-    R -->|Brak danych| M["Kontrole metod · LG M50T i NASA RW17"]
-    R -->|Kryteria spełnione| G["R04 · zamknięte cykle na grafie"]
-    C --> H["DHFL · bilans zapasu, ładunku i resetu"]
-    C --> P["Dwa moduły · wspólny budżet strat"]
-    G --> F["R05 · ograniczenia i warunki przewagi"]
+    R -->|Missing data| M["Method checks · LG M50T and NASA RW17"]
+    R -->|Criteria met| G["R04 · closed graph cycles"]
+    C --> H["DHFL · inventory, charge and reset"]
+    C --> P["Two modules · shared loss budget"]
+    G --> F["R05 · constraints and conditions for advantage"]
     H --> F
     P --> F
-    F --> Q{"Czy istnieje wykonalny wariant?"}
-    Q -->|Tak w granicach danych| N["R06 · własności konkretnego materiału"]
-    Q -->|Wykluczony lub nierozstrzygnięty| S["Zachować wynik i wskazać brakujący pomiar"]
+    F --> Q{"Any feasible design?"}
+    Q -->|Within data bounds| N["R06 · material properties"]
+    Q -->|Excluded or unresolved| S["Archive result and identify missing measurement"]
 ```
 
-W gałęzi R03 najwyższy priorytet ma pozyskanie pomiarów dla wszystkich trzech kontroli przy 2,16 W i nominalnych 25°C. W gałęzi modelu najlepiej udokumentowany jest wpływ relaksacji na odpoczynek. W badanym krótkim obciążeniu prostszy model pozostaje punktem odniesienia. W gałęzi DHFL wolno przygotować bilans źródeł i wskazać brakujące obserwacje. Zamknięte cykle rozpatruje się po przejściu wymaganych etapów. [Próby modelu](REFERENCE_METHOD_LEADS.md)
+Prioritize all three R03 controls at 2.16 W and nominally 25°C. Relaxation has the strongest evidence during rest. Keep the simpler baseline for the short load studied. Prepare DHFL source balances and missing observations now. Analyze closed cycles after prerequisite stages pass. [Model tests](REFERENCE_METHOD_LEADS.md)
 
-| Moment | Agent A · dane i źródła | Agent B · model | Agent C · niezależna weryfikacja |
+| Stage | Agent A · data | Agent B · model | Agent C · independent review |
 |---|---|---|---|
-| Przed zamknięciem R03 | Szuka porównywalnych śladów i przypisuje warunki każdemu przebiegowi DHFL w źródle. | Rozpisuje wymagane sygnały i jednostki dla bilansu DHFL. Wskazuje brakujące obserwacje i miejsca, w których dwa mechanizmy mogłyby dać podobny przebieg. | Sprawdza granice prób, zachowanie ładunku i przypisanie energii do zasobów na podstawie źródeł i bez korzystania z wyniku B. |
-| R04–R05 po zamknięciu R03 | Zbiera wspólne ograniczenia dla mocy, retencji, strat i objętości. | Porównuje zamknięte cykle na małych grafach i wyznacza warunki konieczne dla przewagi nad kontrolami. | Odtwarza małe przypadki przez pełne przeszukiwanie i szuka kontrprzykładu z kontrolą pasywną. |
-| R06 i kolejne etapy | Wiąże wymagania z właściwościami konkretnych materiałów w zgodnych warunkach. | Sprawdza, czy dane ograniczają kinetykę i potrzebę modelowania przestrzennego. | Weryfikuje zakres danych i odtworzenie przewidywań na przypadkach odłożonych. |
+| Before R03 acceptance | Find comparable traces and map each DHFL trial to its conditions. | Specify signals and units for the balance, missing observations and competing explanations for similar traces. | Independently check trial boundaries, charge conservation and energy attribution from sources without seeing B's result. |
+| R04–R05 after R03 | Gather joint power, retention, loss and volume constraints. | Compare closed cycles on small graphs and derive necessary conditions for beating controls. | Reproduce small cases exhaustively and seek a passive counterexample. |
+| R06 onward | Match requirements to material properties under comparable conditions. | Check whether data constrain kinetics and the need for spatial models. | Verify coverage and predictions on held-out cases. |
 
-Koordynator odbiera osobno zapisy źródeł, model i recenzję. Przed przyjęciem wyniku rozstrzyga, czy różne próby dają się porównać w jednej granicy i czy przedział niepewności pozwala wybrać między hipotezami. [Przepływ pracy agentów](AGENT_WORKFLOW.md)
+The coordinator receives source records, model and review separately. Before acceptance, check whether trials share a boundary and uncertainty distinguishes the hypotheses. [Agent workflow](AGENT_WORKFLOW.md)
 
-1. R03 ma pierwszeństwo. Zakwalifikować ślady P30B, wariantu wysokoenergetycznego i kontroli alternatywnej według wspólnej usługi 2,16 W przy nominalnych 25°C. Materiał HYDRA-MJ1 służy obecnie do sprawdzenia odczytu i rachunku energii z rejestratora. [Wymagania dla danych](REFERENCE_EVIDENCE_HANDOFF.md)
-2. Zbudować porównanie po przejściu wymaganych etapów, zaczynając od modelu skupionego. Uwzględnić pasywną kontrolę z niezależnymi ograniczeniami mocy i retencji. I-0016 pokazuje, że taka kontrola może wykonać zadanie pominięte przez warianty przełączane w modelu. [Kontrola pasywna](../experiments/R02/I-0016/RESULT.md)
-3. Rozbudować model o przestrzeń, jeśli obserwacje wskazują na ograniczenie transportu albo opis uśredniony nie wyjaśnia wyniku w granicach niepewności. Wyznaczyć wcześniej obserwację rozstrzygającą i ustalić kontrolę zbieżności.
-4. Dla adaptacyjnego wyboru obserwacji zachować dokładne przeszukiwanie jako punkt odniesienia w małych przypadkach. I-0026 pokazał korzyść dla nominalnych danych syntetycznych oraz utratę gwarancji po zmianie warunków. RL rozważyć po sprawdzeniu przewagi przy takim samym budżecie i na odłożonych przypadkach. [Wynik i kontrole I-0026](../experiments/R03/I-0026/RESULT.md)
+1. Qualify P30B, high-energy and alternative traces at 2.16 W and nominally 25°C first. HYDRA-MJ1 currently checks logger parsing and energy accounting. [Data requirements](REFERENCE_EVIDENCE_HANDOFF.md)
+2. After prerequisites pass, begin with a lumped model. Include a passive control with independent power and retention constraints. I-0016 shows it can serve a task missed by switched variants. [Passive control](../experiments/R02/I-0016/RESULT.md)
+3. Add spatial detail if observations show transport limits or averaged predictions miss the result beyond uncertainty. Specify a discriminating observation and convergence check first.
+4. Keep exact search for small adaptive observation problems. I-0026 found a nominal synthetic benefit that lost its guarantee under changed conditions. Consider reinforcement learning after verifying an advantage on held-out cases at equal budget. [I-0026 result and controls](../experiments/R03/I-0026/RESULT.md)

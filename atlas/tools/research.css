@@ -1,0 +1,51 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #edf2ee; color: #193334; font: 17px/1.6 system-ui, sans-serif }
+main { background: white; margin: 28px auto; max-width: 1030px; padding: clamp(18px, 6vw, 75px) }
+header, footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: .86em; font-weight: 650; padding-top: 12px; border-top: 2px solid #166359 }
+footer { margin-top: 48px }
+h1, h2 { font-family: Georgia, serif; font-weight: normal; letter-spacing: -.025em; line-height: 1.13 }
+h1 { font-size: clamp(35px, 5vw, 56px); max-width: 720px; margin-bottom: 14px }
+h1 + p { font-size: .89em; color: #455f5b }
+h1 + p + p { font-size: 1.16em; background: #e6f4ed; padding: 18px 22px; border-left: 4px solid #14735c }
+nav { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,330px),1fr)); gap: 8px; margin: 26px 0 }
+nav a { display: block; padding: 12px 15px; background: #f0f5f2; font-size: .92em; text-decoration: none }
+nav a:hover { background: #e2eee8 }
+h2 { font-size: clamp(28px, 3.4vw, 37px); padding-top: 28px; margin: 50px 0 18px; border-top: 1px solid #98b3aa }
+h3 { font-size: 1.16em; margin: 28px 0 12px; color: #0c584e }
+p, li { max-width: 79ch }
+li { margin-bottom: 9px }
+a { color: #076156; text-underline-offset: .16em }
+a:focus-visible, .scroll:focus-visible { outline: 3px solid #bb632d; outline-offset: 2px }
+a:hover { color: #783818 }
+.scroll { overflow: auto; margin: 20px 0 }
+table { width: 100%; min-width: 635px; border-collapse: collapse; font-size: .93em; line-height: 1.5 }
+th, td { padding: 13px 15px; text-align: left; vertical-align: top; border-bottom: 1px solid #cddcd6 }
+th { background: #133b38; color: white }
+tr:nth-child(even) { background: #f5f7f5 }
+td:first-child { width: 24% }
+table[data-index="1"] td:first-child { width: 48% }
+@media screen and (max-width: 680px) {
+  body { font-size: 16px }
+  main { margin: 0 auto }
+  .scroll { font-size: .96em }
+  table { min-width: 0 }
+  thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+  tbody, tr, td { display: block }
+  tr { margin-bottom: 14px; border: 1px solid #cddcd6 }
+  td { border: 0; padding: 7px 12px }
+  td:first-child, table[data-index="1"] td:first-child { width: 100%; background:#e7f2eb; font-weight:600 }
+  td:last-child::before { content: 'Decision · '; font-weight: 650; color: #0c584e }
+}
+@media print {
+  body { background: white; font: 10.5pt/1.4 Arial,sans-serif }
+  main { margin:0; padding:0 }
+  h1 { font-size: 28pt }
+  h2 { margin-top: 16pt; font-size: 20pt; padding-top: 12pt }
+  h2,h3 { break-after: avoid }
+  nav, header, footer { display:none }
+  th { background: white; color:#193334 }
+  th, td { padding: 6pt }
+  tr { break-inside: avoid }
+  table { min-width: 0 }
+  .scroll { overflow: visible }
+}

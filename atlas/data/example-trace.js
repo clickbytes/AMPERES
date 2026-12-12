@@ -1,0 +1,2 @@
+// Generated from example-trace.csv by build_example.py
+window.TRACE_EXAMPLE = "trace_id,seq,t_s,channel,value,unit,quality,missing_reason,raw_locator\nsynthetic,0,0,power,2.1,W,ok,,sample-0\nsynthetic,1,1,power,2.14,W,ok,,sample-1\nsynthetic,2,2,power,2.16,W,ok,,sample-2\nsynthetic,3,3,power,,W,missing,no reading,sample-3\nsynthetic,4,4,power,2.17,W,ok,,sample-4\nsynthetic,5,5,power,2.2,W,ok,,sample-5\nsynthetic,6,6,power,2.16,W,ok,,sample-6\nsynthetic,7,9,power,2.15,W,ok,,sample-7\nsynthetic,8,10,power,2.16,W,ok,,sample-8\n";

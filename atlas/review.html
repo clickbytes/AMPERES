@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four routes to energy storage · AMPERES</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #e8eeea;
+  color: #193436;
+  font:
+    16px/1.48 system-ui,
+    sans-serif;
+}
+section {
+  max-width: 970px;
+  margin: 24px auto;
+  background: #fff;
+  padding: clamp(18px, 5vw, 58px);
+}
+header,
+footer {
+  font-size: 0.84em;
+  font-weight: 650;
+  color: #315b57;
+  border-top: 2px solid #166359;
+  padding-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+}
+footer {
+  justify-content: flex-start;
+  border-top: 1px solid #aebfb9;
+  margin-top: 24px;
+}
+h1 {
+  font:
+    normal clamp(32px, 5vw, 52px) / 1.07 Georgia,
+    serif;
+  letter-spacing: -0.03em;
+  margin: 28px 0 16px;
+}
+h2 {
+  font-size: 1.15em;
+  margin: 1.4em 0 0.45em;
+}
+p {
+  margin: 0.5em 0 1em;
+}
+.lead {
+  font:
+    normal 1.33em/1.4 Georgia,
+    serif;
+  color: #34514d;
+}
+a {
+  color: #075e55;
+  text-underline-offset: 0.18em;
+}
+a:hover,
+a:focus {
+  color: #792f16;
+}
+small,
+strong {
+  display: block;
+}
+small {
+  font-size: 0.88em;
+  color: #435d5b;
+  margin-top: 0.3em;
+}
+article {
+  border-top: 1px solid #bfceca;
+  padding: 14px 0;
+  display: grid;
+  grid-template-columns: 30% auto;
+  gap: 3%;
+  break-inside: avoid;
+}
+article p {
+  margin: 0.25em 0;
+}
+#sources article {
+  grid-template-columns: 14% auto;
+}
+.limit {
+  color: #75451f;
+}
+aside {
+  background: #e3f3ec;
+  border-left: 3px solid #157269;
+  padding: 1em 1.3em;
+  margin: 1.2em 0;
+}
+aside p {
+  margin: 0.35em 0 0;
+}
+.issues {
+  font-size: 0.9em;
+}
+.scroll {
+  overflow: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92em;
+  min-width: 685px;
+  margin: 1em 0;
+}
+th,
+td {
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid #b9cac5;
+  padding: 11px 6px;
+}
+thead {
+  background: #edf3ef;
+}
+.direct {
+  background: #e5f4ed;
+}
+.related {
+  background: #eef3fa;
+}
+.exceeds {
+  background: #fbe4da;
+}
+.open,
+.separate {
+  background: #f9f6f0;
+}
+:target:is(article, section) {
+  outline: 2px solid #428673;
+  outline-offset: 3px;
+}
+@media (max-width: 620px) {
+  section {
+    margin: 12px 0;
+  }
+  article,
+  #sources article {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
+@page {
+  size: A4;
+  margin: 15mm;
+}
+@media print {
+  body {
+    background: white;
+    font:
+      10.4pt/1.35 Arial,
+      sans-serif;
+  }
+  section {
+    margin: 0;
+    padding: 0;
+    max-width: none;
+    break-before: page;
+  }
+  section:first-child {
+    break-before: auto;
+  }
+  h1 {
+    font-size: 28pt;
+    margin: 16pt 0 10pt;
+  }
+  article {
+    padding: 8pt 0;
+    grid-template-columns: 30% auto;
+    gap: 3%;
+  }
+  #sources article {
+    padding: 4pt 0;
+    grid-template-columns: 14% auto;
+  }
+  .dense {
+    font-size: 9.6pt;
+  }
+  .dense article {
+    padding: 6pt 0;
+  }
+  #questions article {
+    padding: 5pt 0;
+    font-size: 9.8pt;
+  }
+  table {
+    min-width: 0;
+    font-size: 9.2pt;
+    table-layout: fixed;
+  }
+  .scroll {
+    overflow: visible;
+  }
+  th,
+  td {
+    padding: 8pt 4pt;
+    overflow-wrap: anywhere;
+  }
+  :target:is(article, section) {
+    outline: 0;
+  }
+  footer {
+    display: none;
+  }
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+</style>
+<main>
+<section id="overview">
+<header>AMPERES &nbsp; / &nbsp; Evidence review<span>2026-12-12 &nbsp; · &nbsp; 01</span></header>
+<h1>Four routes to energy storage</h1>
+<p class="lead">Can any of these systems keep a 2.16 W load running longer than a reference cell in the same space at 25 °C? The studies below cannot yet answer that question.</p>
+<h2>How far does the evidence reach?</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Comparison of four research directions"><table>
+<thead><tr><th scope="col">Question</th><th scope="col"><a href="#hybrid">Hybrid battery</a></th>
+<th scope="col"><a href="#dhfl">DHFL + 27S4CFL</a></th>
+<th scope="col"><a href="#gosset">Gosset reservoir</a></th>
+<th scope="col"><a href="#solar">NBD / QC</a></th></tr></thead>
+<tbody><tr><th scope="row">Storage action</th><td class="direct" title="The prototype circuit demonstrates controlled sharing. The gain depends on the original power path."><a href="#obs-bench">Power sharing</a><small>Direct observation</small></td>
+<td class="direct" title="The change in discharge voltage was measured after adding mediator. Chemical inventory changed between charge and discharge."><a href="#obs-addition">Mediator effect</a><small>Direct observation</small></td>
+<td class="direct" title="The paper reports bond formation and cleavage in a two-electron process."><a href="#obs-bond">Bond change</a><small>Direct observation</small></td>
+<td class="direct" title="Photochemical conversion and electrically triggered reversal were studied for a substituted molecular pair."><a href="#obs-switching">Light switching</a><small>Direct observation</small></td></tr>
+<tr><th scope="row">Electrical output</th><td class="related" title="The researchers measured circuit losses with a laboratory supply. This does not establish runtime for the proposed pair of batteries."><a href="#obs-bench">Circuit test</a><small>Related evidence</small></td>
+<td class="direct" title="Electrical discharge was measured in a flow cell. Auxiliary power, mediator inventory and integration still matter."><a href="#obs-efficiency">Flow cell</a><small>Direct observation</small></td>
+<td class="related" title="The electrode process shows that electrons can be exchanged. The paper extract leaves net useful work at a device load open."><a href="#obs-bond">Electron transfer</a><small>Related evidence</small></td>
+<td class="related" title="Wang et al. measured voltage from a thermoelectric chip. The peak power estimate comes from chip characterization. Direct electrochemical discharge and net system work remain open."><a href="#obs-thermal">Heat to voltage</a><small>Related evidence</small></td></tr>
+<tr><th scope="row">Repeated use</th><td class="related" title="The 243 simulated runs are control comparisons. They cannot establish physical cycle life."><a href="#obs-control">Simulations</a><small>Related evidence</small></td>
+<td class="direct" title="The combined capacity was tracked for 200 cycles. The load changed halfway through. The record covers both substances."><a href="#obs-cycling">Mixed cycling</a><small>Direct observation</small></td>
+<td class="related" title="Chemical reversibility alone cannot establish how many usable cycles a battery delivers."><a href="#obs-bond">Reversible step</a><small>Related evidence</small></td>
+<td class="direct" title="The reported 1,000 cycles tracked molecular switching. This says nothing by itself about electrical cycle life."><a href="#obs-switching">Switching cycles</a><small>Direct observation</small></td></tr>
+<tr><th scope="row">After a wait</th><td class="open" title="The references do not provide paired before-and-after electrical work in the proposed hybrid."><a href="#hybrid">Unverified</a><small>Missing here</small></td>
+<td class="open" title="A chemical lifetime alone cannot tell us what electrical work could be delivered after storage."><a href="#dhfl">Work unknown</a><small>Missing here</small></td>
+<td class="open" title="A matched rest and discharge measurement for a complete cell is missing."><a href="#gosset">Work unknown</a><small>Missing here</small></td>
+<td class="open" title="A trace of electrical work after a controlled dark interval is required."><a href="#solar">Work unknown</a><small>Missing here</small></td></tr>
+<tr><th scope="row">Whole device</th><td class="open" title="The P30B dimensions apply to a reference cell. They leave the size of the second module and converter unresolved."><a href="#obs-p30b">Pack unknown</a><small>Missing here</small></td>
+<td class="exceeds" title="In S11b–c the liquids alone occupy 45 mL against 17.72 mL available. This excludes that high-rate setup as built. A smaller cell would need its own evidence."><a href="#obs-fluids">45 mL of fluid</a><small>Setup too large</small></td>
+<td class="open" title="Active concentration, counter-electrode and housing need to be specified together."><a href="#gosset">Cell unknown</a><small>Missing here</small></td>
+<td class="open" title="All required optical and electrical equipment must be included in the device boundary."><a href="#solar">Optics unknown</a><small>Missing here</small></td></tr>
+<tr><th scope="row">2.16 W test</th><td class="open" title="The two-module result in this project is synthetic. No qualifying complete hybrid discharge is in the reviewed set."><a href="#hybrid">Trace needed</a><small>Missing here</small></td>
+<td class="open" title="There is no comparable terminal trace at 2.16 W in the fixed volume and conditions."><a href="#dhfl">Trace needed</a><small>Missing here</small></td>
+<td class="open" title="A complete device and comparable terminal trace remain unverified."><a href="#gosset">Trace needed</a><small>Missing here</small></td>
+<td class="separate" title="An external light source belongs to the S3 harvesting service. An electrically rechargeable equivalent would require a separate demonstration."><a href="#solar">Solar input</a><small>Different service</small></td></tr></tbody></table></div>
+<p>Direct observations apply only to the reported test. Related evidence covers part of the question. Missing here means no matching result in this review. The volume exclusion applies only to the high-rate setup in S11b–c. Solar input defines a different service. These categories cannot be added into a score.</p>
+<aside><b>Where to start</b><p>First obtain comparable discharge records for the P30B, a high-energy control and an alternative. Think of comparing cars on the same road, with the same load, from a full tank to the same stopping rule.</p></aside>
+<p>The 494 molecular records in the Atlas describe a separate dataset. The four paths here come from a review of published work and project records.</p>
+<footer><a href="#questions">Seven missing measurements</a> · <a href="#sources">Source register</a> · <a href="index.html">Interactive Atlas</a></footer>
+</section>
+<section id="hybrid" class="dense">
+ <header>AMPERES &nbsp; / &nbsp; Device<span>2026-12-12 &nbsp; · &nbsp; 02</span></header>
+ <h1>Hybrid battery</h1>
+ <p class="lead">A large tank holds more water. A second tank with a wider pipe helps only if the first cannot keep up.</p>
+ <h2>What could we model?</h2><p>Estimate how much each module can supply as it empties. Account for electronics before comparing the split with one battery.</p>
+ <h2>What has been reported?</h2>
+ <article id="obs-bench"><div><strong>Circuit power loss at 10 W · 1.6 %</strong><small>Bench measurement · Sharing circuit · Section 4.2 · <a href="#ref-1">[1]</a></small></div>
+ <div>The authors measured losses and current sharing on a prototype circuit powered by a laboratory supply. <span class="limit">The test isolates circuit behavior. It cannot provide complete battery runtime or losses at the Atlas service point.</span></div></article>
+<article id="obs-keyboard"><div><strong>Effective capacity gain · up to 22 %</strong><small>Prototype + model · Detachable keyboard · <a href="#ref-1">[1]</a></small></div>
+ <div>Avoiding losses as one battery charged the other helped in this design. <span class="limit">A single well-designed pack may already avoid those losses.</span></div></article>
+<article id="obs-p30b"><div><strong>Typical energy · 10.8 Wh</strong><small>Nominal · Bare reference cell · <a href="#ref-2">[2]</a></small></div>
+ <div>The manufacturer lists 3.0 Ah and 3.6 V nominal. P30B is the power-cell reference. <span class="limit">Actual regulated runtime at 2.16 W is unknown. A second cell has yet to be selected.</span></div></article>
+<article id="obs-joint"><div><strong>Guaranteed duty · 0.413016 normalized</strong><small>Synthetic · Normalized two-module model · <a href="#ref-6">[6]</a></small></div>
+ <div>At a 75% low-power fraction, linked loss assumptions cleared a 0.410 target. Independent ranges gave 0.404717. <span class="limit">This model knows realized capability. Its numbers have no measured device units.</span></div></article>
+<article id="obs-control"><div><strong>Required energy served · 730 Wh</strong><small>Simulation · Agricultural vehicle · <a href="#ref-5">[5]</a></small></div>
+ <div>Three strategies met the same demand across 243 simulation runs. Q-learning improved balance. <span class="limit">Meeting a fixed demand leaves maximum runtime untested.</span></div></article>
+<article id="obs-sizing"><div><strong>Simulation</strong><small>Vehicle drive cycle · <a href="#ref-3">[3]</a></small></div>
+ <div>Joint sizing and scheduling favored the NCA–NMC combination in the modeled case. <span class="limit">A vehicle cycle is different from constant output.</span></div></article>
+<article id="obs-converter"><div><strong>Model</strong><small>Controller · <a href="#ref-4">[4]</a></small></div>
+ <div>Predictive control includes charge estimation and conversion losses. <span class="limit">Loss measurements at our output power remain necessary.</span></div></article>
+
+ <aside><b>Next question</b><p>Compare a preset schedule with the best possible controller. That puts a ceiling on what extra sensors could buy.</p></aside>
+ <p class="issues">Open measurements &nbsp; <a href="#gap-share">Power sharing</a> · <a href="#gap-load">Useful electricity</a> · <a href="#gap-size">Space &amp; mass</a> · <a href="#gap-hold">Retention</a> · <a href="#gap-reset">Reset cost</a></p>
+ <footer><a href="#overview">Return to comparison</a> · <a href="#sources">Source register</a></footer>
+ </section>
+<section id="dhfl" class="dense">
+ <header>AMPERES &nbsp; / &nbsp; Flow cell<span>2026-12-12 &nbsp; · &nbsp; 03</span></header>
+ <h1>DHFL + 27S4CFL</h1>
+ <p class="lead">A helper unlocks a storeroom but also brings its own supplies. We need to count both contributions.</p>
+ <h2>What could we model?</h2><p>Track charge through the two chemicals, the opposite electrode and each reset step. Account for pumping separately.</p>
+ <h2>What has been reported?</h2>
+ <article id="obs-addition"><div><strong>Discharge voltage rise · about 0.7 V</strong><small>Reported test · Mediator added after charge · Fig. 2d · <a href="#ref-8">[8]</a></small></div>
+ <div>Adding the mediator after charging raised the observed discharge voltage to about 1.1 V. <span class="limit">Adding material changed the inventory. This test leaves the cost of restoring the starting state open.</span></div></article>
+<article id="obs-efficiency"><div><strong>Reported energy efficiency · about 80 %</strong><small>Reported test · Mixture · Fig. 3 discussion · <a href="#ref-8">[8]</a></small></div>
+ <div>The authors report a rise from below 40% after adding the mediator. Voltage efficiency is a separate quantity. <span class="limit">The mediator also stores charge. This number cannot be attributed to DHFL alone.</span></div></article>
+<article id="obs-cycling"><div><strong>Cycling record · 200 cycles</strong><small>Reported test · Combined capacity · Fig. 3c · <a href="#ref-8">[8]</a></small></div>
+ <div>No significant fade was reported for the combined capacity. Current density changed after cycle 100. <span class="limit">Room temperature also varied (Fig. S12). The individual contributions remain uncertain.</span></div></article>
+<article id="obs-fluids"><div><strong>Two liquid inventories · 45 mL</strong><small>Volume check · High-rate trial only · S11b–c · <a href="#ref-9">[9]</a></small></div>
+ <div>The two sides use 9 and 36 mL. Their sum already exceeds the entire 17.72 mL cylinder. <span class="limit">This rules out fitting that setup as reported. Other trials and redesigned cells need separate checks.</span></div></article>
+<article id="obs-timing"><div><strong>Different mediator</strong><small>Rest comparison · S10 · <a href="#ref-9">[9]</a></small></div>
+ <div>The 1 and 30 minute comparison uses a different mediator, labeled 4C7SFL in the caption. <span class="limit">It cannot establish a timing benefit for 27S4CFL.</span></div></article>
+<article id="obs-related"><div><strong>Related chemistry</strong><small>Different ketone reaction · <a href="#ref-7">[7]</a></small></div>
+ <div>A related fluorenone family showed reversible hydrogenation and dehydrogenation. <span class="limit">Its cycling results cannot be assigned to this mediator pair.</span></div></article>
+
+ <aside><b>Next question</b><p>Compare timed and continuous access with the same inventory and charging budget. Check both substances separately. The published high-rate setup is too large for this cylinder.</p></aside>
+ <p class="issues">Open measurements &nbsp; <a href="#gap-species">Charge attribution</a> · <a href="#gap-reset">Reset cost</a> · <a href="#gap-load">Useful electricity</a> · <a href="#gap-size">Space &amp; mass</a> · <a href="#gap-hold">Retention</a></p>
+ <footer><a href="#overview">Return to comparison</a> · <a href="#sources">Source register</a></footer>
+ </section>
+<section id="gosset" class="standard">
+ <header>AMPERES &nbsp; / &nbsp; Molecule<span>2026-12-12 &nbsp; · &nbsp; 04</span></header>
+ <h1>Gosset reservoir</h1>
+ <p class="lead">A latch closes around a pair of electrons. It takes a different push to open it again.</p>
+ <h2>What could we model?</h2><p>Draw the alternative routes for forming and breaking the bond. Estimate losses only once both electrode potentials and charge are known.</p>
+ <h2>What has been reported?</h2>
+ <article id="obs-bond"><div><strong>Electrons in reduction · 2 electrons</strong><small>Reported mechanism · Molecular reaction · compound 2 · <a href="#ref-11">[11]</a></small></div>
+ <div>The authors describe bond formation and cleavage with chemical reversibility and different potentials on the return path. <span class="limit">The pair count alone cannot determine how much energy a complete device can deliver.</span></div></article>
+ <h2>What would a complete cell need to show?</h2><article><b>Electrical output</b><div>The electrode process shows that electrons can be exchanged. The paper extract leaves net useful work at a device load open.</div></article>
+<article><b>Repeated use</b><div>Chemical reversibility alone cannot establish how many usable cycles a battery delivers.</div></article>
+<article><b>After a wait</b><div>A matched rest and discharge measurement for a complete cell is missing.</div></article>
+<article><b>Whole device</b><div>Active concentration, counter-electrode and housing need to be specified together.</div></article>
+ <aside><b>Next question</b><p>Look for a complete cell with both reactions, usable concentration and voltage under load.</p></aside>
+ <p class="issues">Open measurements &nbsp; <a href="#gap-species">Charge attribution</a> · <a href="#gap-hold">Retention</a> · <a href="#gap-reset">Reset cost</a> · <a href="#gap-load">Useful electricity</a> · <a href="#gap-size">Space &amp; mass</a></p>
+ <footer><a href="#overview">Return to comparison</a> · <a href="#sources">Source register</a></footer>
+ </section>
+<section id="solar" class="standard">
+ <header>AMPERES &nbsp; / &nbsp; Solar molecule<span>2026-12-12 &nbsp; · &nbsp; 05</span></header>
+ <h1>NBD / QC</h1>
+ <p class="lead">Sunlight winds a spring. The hard part is making it turn a generator when it unwinds.</p>
+ <h2>What could we model?</h2><p>Keep separate accounts for light absorbed, energy stored, electrical triggering, heat and useful electricity.</p>
+ <h2>What has been reported?</h2>
+ <article id="obs-switching"><div><strong>Molecular reversibility · above 99.8 %</strong><small>Reported test · Substituted molecular pair on graphite · <a href="#ref-13">[13]</a></small></div>
+ <div>The study reports 1,000 cycles of light-driven switching and electrochemically triggered return. <span class="limit">This measures chemical switching. Neither electrical efficiency nor remaining device capacity follows from it.</span></div></article>
+<article id="obs-thermal"><div><strong>Thermoelectric voltage · up to 0.18 mV</strong><small>Measured voltage · NBD derivative · thermoelectric chip · Fig. 5C · <a href="#ref-10">[10]</a></small></div>
+ <div>The reactor released heat. The authors estimated about 0.1 nW maximum power from voltage and chip characterization. <span class="limit">This separate solar system does not establish direct electrical extraction or net work after auxiliaries.</span></div></article>
+<article id="obs-electrode"><div><strong>Proposal</strong><small>Norbornadiene and quadricyclane · <a href="#ref-12">[12]</a></small></div>
+ <div>The authors studied switching and proposed coupling the reactions to electrodes to recover electricity. <span class="limit">The proposed extraction route leaves actual terminal energy open.</span></div></article>
+<article id="obs-surface"><div><strong>Review</strong><small>Molecular interfaces · <a href="#ref-14">[14]</a></small></div>
+ <div>Work on surfaces examines how the switching molecules interact with their surroundings. <span class="limit">Surface characterization does not close an electrical work balance.</span></div></article>
+<article id="obs-future"><div><strong>Research goal</strong><small>Light input · <a href="#ref-15">[15]</a></small></div>
+ <div>Researchers describe a longer-term goal of combining solar conversion with storage. <span class="limit">Light must be counted separately from electrical charging.</span></div></article>
+
+ <aside><b>Next question</b><p>Separate direct electrical extraction from heat conversion. Look for measured load power after a defined dark hold, including the cost of moving fluid.</p></aside>
+ <p class="issues">Open measurements &nbsp; <a href="#gap-light">Light &amp; heat</a> · <a href="#gap-load">Useful electricity</a> · <a href="#gap-hold">Retention</a> · <a href="#gap-reset">Reset cost</a> · <a href="#gap-size">Space &amp; mass</a></p>
+ <footer><a href="#overview">Return to comparison</a> · <a href="#sources">Source register</a></footer>
+ </section>
+<section id="questions">
+<header>AMPERES &nbsp; / &nbsp; Research priorities<span>2026-12-12 &nbsp; · &nbsp; 06</span></header>
+<h1>Seven missing measurements</h1>
+<p class="lead">A fair comparison follows the entire system from its starting state through delivery and back to the start.</p>
+<article id="gap-load"><div><strong>Useful electricity</strong><small>Wh</small></div><div><b>How much electricity reaches the load before cutoff?</b><p>A complete time, voltage and current trace at the common output. Record interruptions, temperature and cutoff. A solar device also needs its light input recorded separately.</p><small><a href="#hybrid">Hybrid battery</a> · <a href="#dhfl">DHFL + 27S4CFL</a> · <a href="#gosset">Gosset reservoir</a> · <a href="#solar">NBD / QC</a></small></div></article>
+<article id="gap-size"><div><strong>Space &amp; mass</strong><small>cm³, g</small></div><div><b>Will all of the hardware fit?</b><p>A measured or bounded bill of materials with dimensions, mass and usable volume for the complete device, including packaging, converters, tanks and controls as applicable.</p><small><a href="#hybrid">Hybrid battery</a> · <a href="#dhfl">DHFL + 27S4CFL</a> · <a href="#gosset">Gosset reservoir</a> · <a href="#solar">NBD / QC</a></small></div></article>
+<article id="gap-reset"><div><strong>Reset cost</strong><small>Wh per cycle</small></div><div><b>What does it cost to get back to the start?</b><p>Measure charging, external supplies and auxiliary work with consistent boundaries. Verify that every chemical inventory and starting state is restored.</p><small><a href="#hybrid">Hybrid battery</a> · <a href="#dhfl">DHFL + 27S4CFL</a> · <a href="#gosset">Gosset reservoir</a> · <a href="#solar">NBD / QC</a></small></div></article>
+<article id="gap-hold"><div><strong>Retention</strong><small>Wh after rest</small></div><div><b>What is left after waiting?</b><p>Compare electrical work delivered after a declared storage time against an immediate discharge from matched initial states. Molecular survival alone is insufficient.</p><small><a href="#hybrid">Hybrid battery</a> · <a href="#dhfl">DHFL + 27S4CFL</a> · <a href="#gosset">Gosset reservoir</a> · <a href="#solar">NBD / QC</a></small></div></article>
+<article id="gap-share"><div><strong>Power sharing</strong><small>W over time</small></div><div><b>When is the second module worth carrying?</b><p>Measure both power limits against remaining energy and conversion losses at the same operating points. Compare passive sharing, a preset schedule and an informed controller.</p><small><a href="#hybrid">Hybrid battery</a></small></div></article>
+<article id="gap-species"><div><strong>Charge attribution</strong><small>mol, Ah</small></div><div><b>Which substance actually provides the charge?</b><p>Match initial and final inventories for both half-cells. Separate the active compound, mediator and counter-reaction contributions with independent controls.</p><small><a href="#dhfl">DHFL + 27S4CFL</a> · <a href="#gosset">Gosset reservoir</a></small></div></article>
+<article id="gap-light"><div><strong>Light &amp; heat</strong><small>Wh by input type</small></div><div><b>Does stored sunlight deliver net electricity in the dark?</b><p>Measure incident light energy, any electrical trigger input, heat release and terminal electricity separately over a complete cycle.</p><small><a href="#solar">NBD / QC</a></small></div></article>
+<footer><a href="#overview">Return to comparison</a> · <a href="#sources">Source register</a></footer>
+</section>
+<section id="sources">
+<header>AMPERES &nbsp; / &nbsp; Reading notes<span>2026-12-12 &nbsp; · &nbsp; 07</span></header>
+<h1>Source register</h1>
+<p>Reading depth varies by source. Repeated references to one article describe different results from that article. The project record is included in the offline copy. External links require a connection.</p>
+<article id="ref-1"><div>[1] 2015</div><div><a href="https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/multibattery_sosp2015.pdf">Microsoft · Software-defined batteries</a><small>Paper extract</small></div></article>
+<article id="ref-2"><div>[2] </div><div><a href="https://www.molicel.com/inr-18650-p30b/">Molicel · INR-18650-P30B</a><small>Manufacturer specifications</small></div></article>
+<article id="ref-3"><div>[3] 2024</div><div><a href="https://arxiv.org/abs/2408.16507">Multi-layer optimisation of hybrid energy storage systems</a><small>Preprint abstract</small></div></article>
+<article id="ref-4"><div>[4] 2025</div><div><a href="https://www.mdpi.com/1996-1073/18/20/5462">Predictive control with converter losses</a><small>Paper extracts</small></div></article>
+<article id="ref-5"><div>[5] 2026</div><div><a href="https://link.springer.com/article/10.1007/s42452-026-09755-y">Adaptive dual battery energy management</a><small>Abstract</small></div></article>
+<article id="ref-6"><div>[6] 2026</div><div><a href="../experiments/R02/I-0057/RESULT.md">AMPERES I-0057 · Joint loss limits</a><small>Archived synthetic result</small></div></article>
+<article id="ref-7"><div>[7] 2021</div><div><a href="https://pubmed.ncbi.nlm.nih.gov/34016776/">Reversible ketone hydrogenation and dehydrogenation</a><small>Abstract</small></div></article>
+<article id="ref-8"><div>[8] 2026</div><div><a href="https://doi.org/10.1021/acsphyschemau.6c00053">Shon et al. · Redox-mediated reversible C–C bond cleavage</a><small>Article extracts · PMC version 1</small></div></article>
+<article id="ref-9"><div>[9] 2026</div><div><a href="https://pmc-oa-opendata.s3.amazonaws.com/PMC13614088.1/pg6c00053_si_001.pdf#page=16">Shon et al. · Supporting information</a><small>Same study · pp. 5 and 14–18</small></div></article>
+<article id="ref-10"><div>[10] 2022</div><div><a href="https://research.chalmers.se/publication/530679/file/530679_Fulltext.pdf#page=10">Wang et al. · Chip-scale solar thermal electrical power generation</a><small>Fig. 5 and article pp. 8–9</small></div></article>
+<article id="ref-11"><div>[11] 2020</div><div><a href="https://pubmed.ncbi.nlm.nih.gov/32101420/">Gosset et al. · Two-way inversion of redox potentials</a><small>Abstract</small></div></article>
+<article id="ref-12"><div>[12] 2016</div><div><a href="https://doi.org/10.1002/cssc.201600127">Brummel et al. · Energy storage in strained organic molecules</a><small>Abstract and extracts</small></div></article>
+<article id="ref-13"><div>[13] 2020</div><div><a href="https://cris.fau.de/publications/242211178/">Waidhas et al. · Electrochemically controlled energy release</a><small>Abstract</small></div></article>
+<article id="ref-14"><div>[14] 2024</div><div><a href="https://pubmed.ncbi.nlm.nih.gov/38375756/">NBD/QC surface science review</a><small>Review abstract</small></div></article>
+<article id="ref-15"><div>[15] 2024</div><div><a href="https://www.fau.eu/2024/04/news/research/molecule-as-supplier-and-energy-storage-solution-for-solar-energy/">FAU · Molecule as supplier and energy storage solution</a><small>Institutional account</small></div></article>
+<footer><a href="#overview">Return to comparison</a> · <a href="index.html">Interactive Atlas</a></footer>
+</section>
+</main></html>

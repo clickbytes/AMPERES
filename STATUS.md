@@ -2,6 +2,16 @@
 
 Version 0.1.0-draft. Scientific progress **3/12 accepted stages**. [R00](experiments/R00/I-0001/RESULT.md) narrowed the question. [R01](experiments/R01/I-0002/RESULT.md) established a synthetic ambiguity counterexample. [R02](experiments/R02/I-0003/RESULT.md) bounds one first-order model. No validated device, performance advantage, material ranking or priority claim.
 
+## Latest review · 12 December 2026
+
+[Research review](docs/ATLAS_RESEARCH_REVIEW.md) · [Atlas](atlas/index.html) · [I-0059](iterations/I-0059.md) · [D-0009](decisions/D-0009.md)
+
+R03 remains blocked. [T-0004](tasks/T-0004.md) takes priority. Start with specimen and service metadata for all three controls. [I-0038](experiments/R03/I-0038/RESULT.md) improved rest prediction. [I-0040](experiments/R03/I-0040/RESULT.md) missed the loaded-pulse improvement threshold. The [sixth](experiments/R03/I-0055/RESULT.md) and [seventh](experiments/R03/I-0056/RESULT.md) NASA forecasts support keeping simple baselines. All are outside the matched service.
+
+[I-0043](experiments/R02/I-0043/RESULT.md) and [I-0057](experiments/R02/I-0057/RESULT.md) show sensitivity to integration losses and which joint scenarios are admitted. I-0058 is a draft. [Q-0007](questions/Q-0007.md) asks what information is worth. The recovered [DHFL supplement](sources/S-0222.md) constrains one published setup. [C-0007](claims/C-0007.md) does not exclude the chemistry.
+
+## Earlier milestones
+
 [I-0006](experiments/R03/I-0006/RESULT.md) found no qualifying trace or method lead across two independent repository-first screens. The [reference model](docs/REFERENCE_MODEL_DRAFT.md) is a draft.
 
 [I-0009](experiments/R03/I-0009/RESULT.md) confirmed the NASA M35A constant-current setting and found no accessible raw companion within the screen.

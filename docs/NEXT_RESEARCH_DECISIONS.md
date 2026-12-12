@@ -1,5 +1,7 @@
 # Next research decisions
 
+Start with the [post-Atlas work order](ATLAS_RESEARCH_REVIEW.md). T-0004 remains first. The revised secondary question concerns the incremental value of live measurements, with fixed and scheduled controls kept separate.
+
 The [roadmap](../ROADMAP.md) remains at 3/12 accepted stages. The reference reconstruction gate requires matched measurements. The synthetic and partial empirical controls below guide which evidence to obtain and how to interpret it.
 
 | Decision | Evidence | Condition for advancing |

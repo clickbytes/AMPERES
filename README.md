@@ -6,6 +6,14 @@
 
 **[3/12 stages accepted](STATUS.md)** · The first physical bound applies to a single first-order model. Measured reference reconstruction is blocked. No prototype, scientific priority or device advantage has been established.
 
+## AMPERES Atlas
+
+**[Documentation index and handoff](docs/RESEARCH_HANDOFF.md)** · [Research review and revised priorities](docs/ATLAS_RESEARCH_REVIEW.md) · [Read offline in a browser](atlas/research.html)
+
+[Read the printable comparison of four storage approaches](atlas/review.html) · [Verification scope](atlas/VERIFICATION.md)
+
+Open [atlas/index.html](atlas/index.html) locally to explore 494 calculated quinones, inspect the evidence behind four research directions and check hypothetical device requirements. [Guide, assumptions and tests](atlas/README.md) · [Data provenance](atlas/data/README.md). The app runs offline without a server.
+
 ## What the first checks established
 
 | Question | Finding | Evidence |

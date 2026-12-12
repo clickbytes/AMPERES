@@ -1,0 +1,90 @@
+<div id="amp-atlas">
+<style>
+#amp-atlas{display:grid;gap:var(--font-size-base);min-width:0}
+#amp-atlas .block{display:grid;gap:calc(.5 * var(--font-size-base));min-width:0}
+#amp-atlas .matrix{display:grid;grid-template-columns:1.55fr repeat(4,1fr);align-items:center;text-align:center;gap:5px}
+#amp-atlas .matrix>span{overflow-wrap:anywhere}
+#amp-atlas .matrix>span:nth-child(5n+1){text-align:left}
+#amp-atlas .yes{background:color-mix(in srgb,var(--viz-series-1) 17%,transparent)}
+#amp-atlas .part{background:color-mix(in srgb,var(--viz-series-2) 17%,transparent)}
+#amp-atlas .gap{background:var(--muted)}
+#amp-atlas .matrix>div{display:grid;place-items:center;min-height:44px;border-radius:4px}
+</style>
+<div class="block">
+<h2>Storage atlas</h2>
+<div class="text-small text-muted">AMPERES · published evidence by question</div>
+</div>
+<div class="block">
+<div class="matrix text-small" role="group" aria-label="Evidence map, four candidates and four questions" id="amgrid">
+<span>Candidate</span><span>Storage effect</span><span>Power to load</span><span>Repeat use</span><span>Same device test</span>
+</div>
+<div class="viz-row text-small"><span>● Reported</span><span>◐ Related evidence</span><span>? Unverified</span></div>
+</div>
+<div class="block">
+<label class="form-label">Explore a mechanism
+<select id="amchoice" class="form-select"><option>Hybrid battery</option><option>DHFL + mediator</option><option>Gosset molecule</option><option>Solar NBD / QC</option></select></label>
+<div class="card" aria-live="polite">
+<table class="table table-sm"><tbody>
+<tr><th>Observation</th><td id="amobs"></td></tr>
+<tr><th>Model today</th><td id="ammodel"></td></tr>
+<tr><th>Missing link</th><td id="amneed"></td></tr>
+</tbody></table>
+</div>
+</div>
+<hr>
+<div class="block">
+<h2>What would fit?</h2>
+<div class="text-small text-muted">Hypothetical electrical store · 17.7159 cm³ · 2.16 W · 25°C</div>
+<div class="viz-controls">
+<label class="form-label">Runtime <output id="amtime"></output><input class="form-range" id="amh" type="range" min="1" max="10" value="5" step=".5"></label>
+<label class="form-label">Hardware volume <output id="amvol"></output><input class="form-range" id="amv" type="range" min="0" max="60" value="10"></label>
+<label class="form-label">Output efficiency <output id="ameff"></output><input class="form-range" id="ame" type="range" min="50" max="100" value="90"></label>
+<label class="form-label">Energy retained <output id="amret"></output><input class="form-range" id="amr" type="range" min="50" max="100" value="100"></label>
+</div>
+<div class="viz-grid tabular-nums" aria-live="polite">
+<div class="card viz-stat"><div>Load energy</div><div class="viz-stat-value" id="amwh"></div><div class="text-small">At the terminals</div></div>
+<div class="card viz-stat"><div>Minimum capacity</div><div class="viz-stat-value" id="amdensity"></div><div class="text-small">Per litre of storage space before storage losses</div></div>
+<div class="card viz-stat"><div>Required power</div><div class="viz-stat-value" id="ampower"></div><div class="text-small">Per litre of storage space through cutoff</div></div>
+</div>
+<div class="text-small text-muted">Necessary limits only · constant efficiency · no auxiliary draw · no candidate ratings</div>
+</div>
+</div>
+<script>
+(()=>{
+const root=document.getElementById('amp-atlas'), el=id=>root.querySelector('#am'+id);
+const rows=[
+['Hybrid','2210','Microsoft · lower transfer losses in a dual-battery device','Power sharing and losses across two modules','Paired power and energy curves, converter size and losses at 2.16 W'],
+['DHFL','2220','Shon et al. · about 0.7 V higher discharge voltage with mediator','Charge and material balances for competing reaction paths','Work from each species, pumping and mediator reset at equal inventory'],
+['Gosset','2010','Gosset et al. · reversible two-electron bond formation','State changes and energy lost between charge and release potentials','Counter-electrode, concentration, voltage under load and retention'],
+['NBD / QC','2010','Waidhas et al. · repeated molecular switching under light and electrical control','Light input, stored energy, heat and electrical output as separate flows','Net electrical work in the dark after subtracting trigger energy']
+];
+const grid=el('grid');
+for(const [name,flags] of rows){
+ const t=document.createElement('span');t.textContent=name;grid.append(t);
+ [...flags].forEach((v,i)=>{const cell=document.createElement('div');cell.className=['gap','part','yes'][v];cell.textContent=['?','◐','●'][v];cell.setAttribute('role','img');cell.setAttribute('aria-label',name+' · '+grid.children[i+1].textContent+' · '+['Unverified','Related evidence','Reported'][v]);grid.append(cell)});
+}
+const pick=el('choice'), keys=['h','v','e','r'];
+function draw(){
+ const [h,v,e,r]=keys.map(k=>Number(el(k).value));
+ const volume=.0177159*(1-v/100),power=2.16/(e/100)/volume;
+ const vals={time:h+' h',vol:v+'%',eff:e+'%',ret:r+'%',wh:(2.16*h).toFixed(2)+' Wh',density:Math.round(power*h/(r/100))+' Wh/L',power:power.toFixed(1)+' W/L'};
+ for(const [k,v] of Object.entries(vals))el(k).textContent=v;
+ ['obs','model','need'].forEach((k,i)=>el(k).textContent=rows[pick.selectedIndex][i+2]);
+}
+function restore(s){
+ const d=s?.modelContent;
+ if(d){const i=rows.findIndex(x=>x[0]===d.candidate);if(i>=0)pick.selectedIndex=i;
+ keys.forEach(k=>{if(Number.isFinite(d[k]))el(k).value=d[k]})}
+ draw();
+}
+root.addEventListener('input',draw);
+root.addEventListener('change',()=>{
+ draw();
+ const d={candidate:rows[pick.selectedIndex][0]};
+ keys.forEach(k=>d[k]=Number(el(k).value));
+ window.openai?.setWidgetState?.({modelContent:d,privateContent:null})?.catch(()=>{});
+});
+window.addEventListener('openai:set_globals',ev=>restore(ev.detail?.globals?.widgetState));
+restore(window.openai?.widgetState);
+})();
+</script>

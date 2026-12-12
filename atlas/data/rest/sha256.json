@@ -1,0 +1,19 @@
+{
+  "LICENSE": "39a6c6bae7fa41b0391153c681381c22799350eec6816621b5256f434545edd3",
+  "ocv_relaxation_24h__24h_charge_apr.csv": "4030f5a6c66ad94b8188d058e6be30dc913131352b2a06e08f2d19b4aaf9d955",
+  "ocv_relaxation_24h__24h_charge_ar.csv": "98bdf36957fb4cc3547ef3ba36b71f8dd8f500f5f13882634eaeb984ffa3c9e7",
+  "ocv_relaxation_24h__24h_charge_au.csv": "0ed311cb35cf640da3ee8933dce26c6a05cf3a9b34a979b9aafef33e82fd19c2",
+  "ocv_relaxation_24h__24h_charge_bse.csv": "af03e1c72d3fbfa825bbfc450f8f68b7fd6aed2ef118339a625b17f400c2425e",
+  "ocv_relaxation_24h__24h_charge_lg.csv": "cb82dc825475344c5835a8cee56dc690bb404a66e82bb2c06a7268fec93d1ca4",
+  "ocv_relaxation_24h__24h_charge_li.csv": "1d19590587d4d3178858b2bb77bc956e3b0950c217ff514f1f16cae82470d797",
+  "ocv_relaxation_24h__24h_charge_oem.csv": "c030fb3a675fe93dcf5072e8bfdef5add2690fec82c61cdd71c191184526ff2e",
+  "ocv_relaxation_24h__24h_charge_sg.csv": "dcef7137e0979093e544e7e4a9c092adb32b8acf7c63aa29aaede29ce5ccd1e2",
+  "ocv_relaxation_24h__24h_discharge_apr.csv": "636ac5b309ec5b21eda8e27749e07fd77a468c6b4905448f5775b9845b626352",
+  "ocv_relaxation_24h__24h_discharge_ar.csv": "46adcf6bff8dfec9c73874ef7be2df078308390974d11645dce429cc3d753c8b",
+  "ocv_relaxation_24h__24h_discharge_au.csv": "a484549bdc61156585c9258e4427a9d4ecf60bf4c9d5806719288101be4b733e",
+  "ocv_relaxation_24h__24h_discharge_bse.csv": "57e678888fbf1ec33fc865973fbd1ee251f2629656c59fa44c385bfd4a16aef4",
+  "ocv_relaxation_24h__24h_discharge_lg.csv": "a3029254137d2201fd00400c6bc977901bd717b310d7708e907dbf05a898810f",
+  "ocv_relaxation_24h__24h_discharge_li.csv": "83f28c0eb32ed0899c2f6c2b9ae14ae2270d9db08bb89d316c83b7c0e0148121",
+  "ocv_relaxation_24h__24h_discharge_oem.csv": "43ffb64bad8d367fef86f20d51d80216bb0f6529244b5cbd9109fd291ea7aaab",
+  "ocv_relaxation_24h__24h_discharge_sg.csv": "cb33cda5230984166e601ea885e482dd9590427c1238afbf4efdd91160949879"
+}

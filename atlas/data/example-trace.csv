@@ -1,0 +1,10 @@
+trace_id,seq,t_s,channel,value,unit,quality,missing_reason,raw_locator
+synthetic,0,0,power,2.1,W,ok,,sample-0
+synthetic,1,1,power,2.14,W,ok,,sample-1
+synthetic,2,2,power,2.16,W,ok,,sample-2
+synthetic,3,3,power,,W,missing,no reading,sample-3
+synthetic,4,4,power,2.17,W,ok,,sample-4
+synthetic,5,5,power,2.2,W,ok,,sample-5
+synthetic,6,6,power,2.16,W,ok,,sample-6
+synthetic,7,9,power,2.15,W,ok,,sample-7
+synthetic,8,10,power,2.16,W,ok,,sample-8

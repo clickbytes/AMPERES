@@ -1,22 +1,24 @@
-# Skupiony model napięcia pod obciążeniem
+# Lumped voltage model under load
 
-Projekt testu metody poza oceną R03. [Wymagania R03](BENCHMARK.md) · [Wyniki GITT](REFERENCE_METHOD_LEADS.md)
+Draft method test outside R03. [R03 requirements](BENCHMARK.md) · [GITT results](REFERENCE_METHOD_LEADS.md)
 
-Niech $I$ oznacza prąd rozładowania w A, $q$ oddany ładunek w Ah, a $p$ opóźniony spadek polaryzacyjny w V. Funkcja $U(q,T)$ opisuje napięcie równowagowe. Równania modelu to $dq/dt=I/3600$, $dp/dt=(R_1 I-p)/\tau$ oraz $V=U(q,T)-R_0 I-p$. Opory są w Ω, a $\tau$ w s.
+**Why test memory?** Voltage recovers when a load stops. We want to know whether tracking that recovery also improves forecasts while the cell powers a device.
 
-Dla stałego prądu przez $h$ sekund dokładna aktualizacja to $p(t+h)=R_1 I+(p(t)-R_1 I)\exp(-h/\tau)$. Przy zerowym prądzie stan zanika wykładniczo. Wartość 80 s z wcześniejszej próby może być punktem siatki parametrów. Jej bezpośrednie użycie do przewidywania napięcia pod obciążeniem wymaga sprawdzenia.
+Let $I$ be discharge current in A, $q$ delivered charge in Ah and $p$ delayed polarization drop in V. $U(q,T)$ describes equilibrium voltage. The model uses $dq/dt=I/3600$, $dp/dt=(R_1 I-p)/\tau$ and $V=U(q,T)-R_0 I-p$. Resistances are in Ω and $\tau$ in s.
 
-| Wielkość | Informacja potrzebna przed oceną |
+For constant current over $h$ seconds the exact update is $p(t+h)=R_1 I+(p(t)-R_1 I)\exp(-h/\tau)$. At zero current the state decays exponentially. Include the earlier 80 s fit as a candidate grid point. Its use under load needs verification.
+
+| Quantity | Evidence needed before scoring |
 |---|---|
-| $U(q,T)$ i stan początkowy | Zgodne kondycjonowanie, pomiary po odpoczynku i wspólna skala ładunku. Napięcie po skończonym odpoczynku może zachować składową polaryzacji. |
-| $R_0$ | Próbki wokół zmiany prądu i znana rozdzielczość czasowa. Skok między zapisanymi próbkami może już obejmować szybką relaksację. |
-| $R_1$ i $\tau$ | Kilka czasów lub amplitud impulsu oraz obserwacja pod obciążeniem i po jego zdjęciu. Dla jednego krótkiego impulsu szczególnie słabo rozdziela się $R_1$ od $\tau$. |
-| $p(t_0)$ | Zmierzona historia prądu przed początkiem ocenianego fragmentu lub zweryfikowany warunek odpoczynku. Oszacowanie z późniejszego napięcia przeciekałoby do oceny. |
+| $U(q,T)$ and initial state | Matched conditioning, rested readings and a common charge scale. Residual polarization can persist after a finite rest. |
+| $R_0$ | Samples around a current change with known time resolution. The recorded jump may already include fast relaxation. |
+| $R_1$ and $\tau$ | Multiple pulse lengths or amplitudes with observations during and after load. One short pulse makes $R_1$ and $\tau$ particularly hard to separate. |
+| $p(t_0)$ | Prior measured current history or a verified rest condition. Later voltages would leak evaluation data into initialization. |
 
-Model bez pamięci używa wspólnej krzywej $U$ i członu $R_0 I$. Porównanie sprawdza wtedy wartość predykcyjną stanu $p$. Porównanie z modelem termicznym wymaga jawnego określenia dostępnych sygnałów. Można dopuścić mierzoną temperaturę do obu modeli albo wyznaczać ją z historii prądu i warunku termicznego zadanego przed testem. [Zakres próby na E](../experiments/R03/I-0038/RESULT.md)
+Use the same $U$ and $R_0 I$ in the memoryless control to isolate the predictive value of $p$. Define the signals available to each thermal comparison. Either supply measured temperature to both models or predict it from current history and a thermal condition set before testing. [Cell E test scope](../experiments/R03/I-0038/RESULT.md)
 
-Przed danymi pomiarowymi użyć prostokątnego profilu ze skokiem i odpoczynkiem. Porównać dokładną aktualizację z niezależnym całkowaniem numerycznym. Sprawdzić ciągłość stanu $p$, skok napięcia $-R_0\Delta I$ i rachunek energii gałęzi polaryzacji. Próba pomiarowa ocenia napięcie od początku odłożonego profilu, przed dostrojeniem czegokolwiek na jego próbkach. Raportuje błąd pod obciążeniem i w odpoczynku oddzielnie. Walidacja pracy przy stałej mocy wymaga potem osobnego śladu spełniającego warunki usługi.
+First test a rectangular step and rest against independent numerical integration. Check continuity of $p$, the voltage jump $-R_0\Delta I$ and the polarization branch energy balance. Score the measured profile from its start before tuning on any held-out samples. Report load and rest errors separately. Constant-power validation then needs a separate trace matching the service.
 
-W I-0039 porównano rozwiązanie dokładne z RK4 dla syntetycznego profilu. Błędy ledgera przy kroku 0,5 s były mniejsze niż 4 × 10⁻¹⁰ J, a wpływ początkowej polaryzacji zanikał zgodnie z równaniem. Wynik weryfikuje ograniczony przypadek numeryczny. Kolejną przeszkodą jest dobranie pomiarów, które przed oceną ograniczą napięcie równowagowe, polaryzację i warunek termiczny. [Wynik I-0039](../experiments/R02/I-0039/RESULT.md)
+I-0039 compared the exact solution with RK4 on a synthetic profile. At 0.5 s steps energy balance errors stayed below 4 × 10⁻¹⁰ J and the initial polarization effect decayed as predicted. This checks a limited numerical case. We still need measurements that constrain equilibrium voltage, polarization and thermal conditions before scoring. [I-0039 result](../experiments/R02/I-0039/RESULT.md)
 
-W I-0040 sprawdzono lokalny model dla 1–60 s obciążenia, z kotwicą napięcia przed impulsem. Na osobnym ogniwie F człon wykładniczy zmniejszył średni błąd z 9,85 do 9,29 mV. Poprawa 0,56 mV była poniżej ustalonego progu 5 mV. Dopasowanie na D wybrało najkrótszy dopuszczony czas, 10 s. Dla tego zastosowania punktem odniesienia pozostaje model z oporem i dryfem zależnym od oddanego ładunku. Korzyść z wykładnika w odpoczynku daje podstawę do dalszych testów w odpoczynku lub po zmianach mocy. Dane z impulsów o jednej amplitudzie nie rozstrzygają identyfikacji parametrów ani potrzeby modelu przestrzennego. [Wynik I-0040](../experiments/R03/I-0040/RESULT.md)
+I-0040 tested 1–60 s under load using a pre-pulse voltage anchor. On separate cell F, the exponential term reduced mean error from 9.85 to 9.29 mV. The 0.56 mV improvement missed the 5 mV threshold. Fitting on D selected the shortest allowed time, 10 s. Keep resistance plus charge-dependent drift as the baseline here. Test the exponential term further during rest or after power changes. Single-amplitude pulses leave parameter identification and the need for spatial modeling unresolved. [I-0040 result](../experiments/R03/I-0040/RESULT.md)

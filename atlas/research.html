@@ -1,0 +1,261 @@
+<!-- Sources 6d8afa20511cb2bb1bcb79163dcd1b2c10fe1d62b8ca77136385131a9d43a8a1 · Page 4d88e5a8696278bbc413b09f7d9284326665eaacf455ce662503f4be06a620a8 -->
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research decisions · AMPERES Atlas</title>
+<style>* { box-sizing: border-box }
+body { margin: 0; background: #edf2ee; color: #193334; font: 17px/1.6 system-ui, sans-serif }
+main { background: white; margin: 28px auto; max-width: 1030px; padding: clamp(18px, 6vw, 75px) }
+header, footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: .86em; font-weight: 650; padding-top: 12px; border-top: 2px solid #166359 }
+footer { margin-top: 48px }
+h1, h2 { font-family: Georgia, serif; font-weight: normal; letter-spacing: -.025em; line-height: 1.13 }
+h1 { font-size: clamp(35px, 5vw, 56px); max-width: 720px; margin-bottom: 14px }
+h1 + p { font-size: .89em; color: #455f5b }
+h1 + p + p { font-size: 1.16em; background: #e6f4ed; padding: 18px 22px; border-left: 4px solid #14735c }
+nav { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,330px),1fr)); gap: 8px; margin: 26px 0 }
+nav a { display: block; padding: 12px 15px; background: #f0f5f2; font-size: .92em; text-decoration: none }
+nav a:hover { background: #e2eee8 }
+h2 { font-size: clamp(28px, 3.4vw, 37px); padding-top: 28px; margin: 50px 0 18px; border-top: 1px solid #98b3aa }
+h3 { font-size: 1.16em; margin: 28px 0 12px; color: #0c584e }
+p, li { max-width: 79ch }
+li { margin-bottom: 9px }
+a { color: #076156; text-underline-offset: .16em }
+a:focus-visible, .scroll:focus-visible { outline: 3px solid #bb632d; outline-offset: 2px }
+a:hover { color: #783818 }
+.scroll { overflow: auto; margin: 20px 0 }
+table { width: 100%; min-width: 635px; border-collapse: collapse; font-size: .93em; line-height: 1.5 }
+th, td { padding: 13px 15px; text-align: left; vertical-align: top; border-bottom: 1px solid #cddcd6 }
+th { background: #133b38; color: white }
+tr:nth-child(even) { background: #f5f7f5 }
+td:first-child { width: 24% }
+table[data-index="1"] td:first-child { width: 48% }
+@media screen and (max-width: 680px) {
+  body { font-size: 16px }
+  main { margin: 0 auto }
+  .scroll { font-size: .96em }
+  table { min-width: 0 }
+  thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+  tbody, tr, td { display: block }
+  tr { margin-bottom: 14px; border: 1px solid #cddcd6 }
+  td { border: 0; padding: 7px 12px }
+  td:first-child, table[data-index="1"] td:first-child { width: 100%; background:#e7f2eb; font-weight:600 }
+  td:last-child::before { content: 'Decision · '; font-weight: 650; color: #0c584e }
+}
+@media print {
+  body { background: white; font: 10.5pt/1.4 Arial,sans-serif }
+  main { margin:0; padding:0 }
+  h1 { font-size: 28pt }
+  h2 { margin-top: 16pt; font-size: 20pt; padding-top: 12pt }
+  h2,h3 { break-after: avoid }
+  nav, header, footer { display:none }
+  th { background: white; color:#193334 }
+  th, td { padding: 6pt }
+  tr { break-inside: avoid }
+  table { min-width: 0 }
+  .scroll { overflow: visible }
+}
+</style></head>
+<body><main id="top">
+<header><a href="index.html">AMPERES / Atlas</a><a href="review.html">Four research paths →</a></header>
+<h1>Which experiments would change our minds?</h1>
+<p>12 December 2026 · AMPERES research review · <a href="../iterations/I-0059.md">I-0059</a> · 3/12 stages accepted</p>
+<p><strong>Keep the research question. Change the work order.</strong> First establish what a conventional cell delivers under the same load. In parallel, use the hybrid model to ask whether knowing the internal state could ever pay for the electronics. Keep DHFL as a test of where the electricity comes from. Pause the search for a winning molecule.</p>
+<p>Imagine comparing two cars. One has a larger tank. The other has a clever fuel pump, but the pump takes space and uses fuel. Driving them on different roads will never tell us which change helped. We need the same route, a way to count the fuel used by the pump, and a simple car that is genuinely hard to beat.</p>
+<p><a href="../atlas/index.html">Interactive Atlas</a> · <a href="../atlas/review.html">Printable comparison</a> · <a href="../docs/BENCHMARK.md">Benchmark</a> · <a href="../sources/S-0222.md">Audit trail</a></p>
+<nav aria-label="Contents"><a href="#part-1">1. What changed</a><a href="#part-2">2. First resolve the reference problem</a><a href="#part-3">3. Which paths still deserve attention?</a><a href="#part-4">4. What the models actually predict</a><a href="#part-5">5. What the map can and cannot tell us</a><a href="#part-6">6. Decisions and stop rules</a></nav><h2 id="part-1">1. What changed</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Findings"><table data-index="1">
+<thead>
+<tr>
+<th>Finding</th>
+<th>What it changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The previously inaccessible DHFL supplement is available. The high-rate trial used 9 + 36 = <strong>45 mL of electrolyte</strong>. The entire target cylinder holds 17.72 mL.</td>
+<td>Close the fit question for that published setup. Keep the mechanism open. Treat any smaller design as a separate proposal.</td>
+</tr>
+<tr>
+<td>A second mediator yielded higher voltage with lower utilization. The rest-time comparison used yet another mediator.</td>
+<td>A higher voltage can come with fewer usable charges. Compare work over a complete trial and retain the identity of each chemical.</td>
+</tr>
+<tr>
+<td>The synthetic hybrid has <strong>three guaranteed, twelve conditional and five infeasible</strong> entries among twenty combinations of split and assumptions.</td>
+<td>Distinguish an uncertain design from one that cannot meet the modeled target anywhere in that range. The twenty entries are scenarios, not independent trials or probabilities.</td>
+</tr>
+<tr>
+<td>An existing solar study measured a thermoelectric voltage. The Atlas had shown only the electrode proposal for electrical recovery.</td>
+<td>Add the indirect conversion path. Keep sunlight and heat conversion separate from electrically rechargeable storage.</td>
+</tr>
+<tr>
+<td>A recalibrated voltage model lost to repeating the previous measured duration.</td>
+<td>Require inexpensive predictors in every comparison. Judge a model on the endpoint that matters to the user.</td>
+</tr>
+</tbody>
+</table></div>
+<p>These are interpretations of existing records and source checks. No new scientific run, new material ranking, protocol change or stage acceptance occurred. The review does not establish that any design outperforms a battery.</p>
+<h2 id="part-2">2. First resolve the reference problem</h2>
+<p>The requested service is <strong>2.16 W to the same output interface at nominal 25 °C</strong> until the first applicable stopping event. The maximum outer diameter is 18.6 mm and height is 65.2 mm. The reference label gives 10.8 Wh. Dividing by 2.16 W gives five ideal hours. Neither the label nor the division measures runtime. The <a href="../data/reference.json">reference record</a> correctly leaves delivered Wh unknown.</p>
+<p><strong>Make the measurement boundary the first field in the data request.</strong> Start by asking for matched bare-cell records for the reconstruction. A regulated output comparison also requires a complete package, output measurements, conversion losses and auxiliary draw. A maximum-size reference cell has no guaranteed clearance for an added converter. Do not compare one side at cell terminals and the other after its electronics.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Reference controls"><table data-index="2">
+<thead>
+<tr>
+<th>Control</th>
+<th>Available evidence</th>
+<th>What could unlock it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P30B anchor</td>
+<td>Bare dimensions, nominal rating and published curves under other conditions. A digitized copy shares the original evidence.</td>
+<td>Original constant-power history, ambient and cutoff metadata, specimen identity, uncertainty and reuse terms.</td>
+</tr>
+<tr>
+<td>High-energy control</td>
+<td>M35A fits on paper. The reviewed NASA curve is constant current.</td>
+<td>A compatible series tied to an actual revision and specimen. M35A remains a lead.</td>
+</tr>
+<tr>
+<td>Alternative</td>
+<td>M1B archive lineage and distinct product sheets. HYDRA-MJ1 has limited intervals near 3.19 W.</td>
+<td>Link a documented variant to complete compatible records. Require a verified operating program and environmental conditions.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The <a href="../docs/REFERENCE_CONDITIONS.csv">condition inventory</a> groups the reviewed leads and flags duplicates. The <a href="../docs/REFERENCE_EVIDENCE_HANDOFF.md">data handoff</a> contains draft requests and field definitions. A bounded search refresh found no qualifying trio. <a href="../sources/S-0223.md">Search scope and limitations</a>. No requests were sent.</p>
+<p><strong>Stop repeating broad searches for the same datasheet.</strong> Extend the inventory to one row per physical specimen and measurement boundary as records become available. Ask which common measured profiles already exist across all three roles. Hold back the outcome columns. If a credible intersection exists only at another load, propose an explicitly separate method test. Preserve the 2.16 W question and its unanswered denominator. If a source has no new conditions or provenance, record the duplicate and move on.</p>
+<p>Why so strict? <a href="../experiments/R03/I-0013/RESULT.md">I-0013</a> constructed identical 0.60 A histories with different 2.16 W stopping times. <a href="../experiments/R03/I-0023/RESULT.md">I-0023</a> showed uncertainty from sparse sampling and the end event. Interpolation cannot supply observations the experiment never made.</p>
+<h2 id="part-3">3. Which paths still deserve attention?</h2>
+<h3>Hybrid battery · first question for the model</h3>
+<p>The useful distinction is between adding a second material, changing the schedule and learning from live measurements. Any of the three can change performance. Give each its own comparison.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Hybrid"><table data-index="3">
+<thead>
+<tr>
+<th>Existing result</th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../experiments/R02/I-0016/RESULT.md">I-0016</a></td>
+<td>A strong passive control can finish a task missed by switched designs. Its assumed combination of properties still needs physical support.</td>
+</tr>
+<tr>
+<td><a href="../experiments/R02/I-0019/RESULT.md">I-0019</a></td>
+<td>Three mixtures met a normalized demand of 0.410 that both pure endpoints missed under ideal sharing. The calculation permits a power allocation. It does not show that passive wiring implements it.</td>
+</tr>
+<tr>
+<td><a href="../experiments/R02/I-0043/RESULT.md">I-0043</a></td>
+<td>The continuous optimum drops from about 0.44307 ideal to 0.39037 with 5% volume loss, 95% efficiency and 0.01 upstream draw. No split recovers 0.410 within that particular model.</td>
+</tr>
+<tr>
+<td><a href="../experiments/R02/I-0057/RESULT.md">I-0057</a></td>
+<td>With 75% of the lower-power module, linked losses guarantee 0.413016. Independent limits guarantee only 0.404717. The target lies between them. The controller knows the realized capability.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last comparison changes <strong>which physical combinations are permitted</strong>. It does not show an improvement in the controller. At 75%, the margin under the favorable coupling is only 0.003016 in normalized units. A claim about a real design requires efficiency, volume and standby consumption for the same hardware at the relevant operating point. None of these numbers has units of watts.</p>
+<p>A subtler effect occurs at the opposite end of the grid. At zero share the linked model is infeasible, while the independent model allows some successes despite a lower guarantee. A wider range can include both worse and better outcomes. This is why the new chart distinguishes “some” from “none”. The counts come from the <a href="../experiments/R02/I-0057/runs/primary.stdout">archived classifications</a>.</p>
+<p><strong>Revise the next comparison before freezing it.</strong> <a href="../experiments/R02/I-0058/PROTOCOL.md">I-0058</a> compares a constant split with one preset schedule. A positive result would demonstrate that changing the split over time can help. A failure of that heuristic would leave better schedules open. Neither result alone measures the value of sensing.</p>
+<p>There is a useful check on the premise. If one admissible scenario has the smallest stocks and ceilings and the largest known internal demand, its feasible schedule works for all easier scenarios by reducing withdrawals in proportion to demand. Conversely even an informed controller has to serve that worst case. Under these assumptions the best preset and informed worst-case guarantees coincide for the same admissible actions. This reasoning assumes an ideal regulator with known demand, monotone constraints and no additional state-dependent costs. It says nothing about average performance. <a href="../docs/HYBRID_PRIOR_ART.md">Earlier argument and limitations</a>. It still needs independent review.</p>
+<p>For a future protocol, use the same time grid and action limits to compare the best common plan with the smallest of the per-scenario optima. The latter is an optimistic ceiling. A positive difference only matters if observations distinguish the cases before action is needed and the gain pays for sensing. Check this first on plausible scenarios with competing strengths, such as more energy but less deliverable power. Require evidence for each joint scenario. Freeze that as a separate comparison. Do not run it as a hidden extra arm of I-0058.</p>
+<h3>DHFL and 27S4CFL · first question for chemistry</h3>
+<p>The <a href="../sources/S-0222.md">supplement and trial register</a> changes the priority. Use this chemistry to study charge attribution and restoration. Postpone packaging work on the reported high-rate arrangement.</p>
+<ul>
+<li><strong>Geometry.</strong> The 45 mL total belongs to S11b–c only. One side alone requires 36 mL. This excludes that apparatus within the fixed cylinder before counting tanks or controls. It cannot exclude a different formulation or a smaller device.</li>
+<li><strong>Voltage and capacity.</strong> Table S2 places 27S4CFL and DHAQ at about 65% and 58% utilization respectively. The higher-voltage alternative used less of the stored reactant. Neither number is a complete-device energy yield. Table S1 reports theoretical charge per litre of one liquid.</li>
+<li><strong>Time and identity.</strong> S10 compares rests with a different mediator. Waiting longer is a different intervention from controlling mediator access. S11a uses selected cycles near 22 ± 1 °C. S12 flags temperature as a potential confounder.</li>
+<li><strong>Cycle accounting.</strong> The approximately 0.7 V increase after addition and the approximately 80% efficiency reported for mixed cycling answer different questions. The 200-cycle record combines contributions and changes current density. Preserve the unresolved <a href="../experiments/R00/I-0001/primary-check.md">equation 3 discrepancy</a>.</li>
+</ul>
+<p>The next useful evidence is a matched comparison of continuous and timed access with the same starting inventories and charging budget. Include mediator-only and no-mediator controls for attribution. Require a justified balance for both electrodes and a way to distinguish the contributions. Count pumping, gating, separation and restoration outside the measured terminals once. Record charging energy separately. The <a href="../experiments/R01/I-0002/RESULT.md">R01 counterexample</a> explains why more terminal samples alone may never identify the internal source.</p>
+<h3>Gosset reservoir · retain as a mechanism control</h3>
+<p>The <a href="https://pubmed.ncbi.nlm.nih.gov/32101420/">two-electron case</a> is useful for representing a bond change and different forward and reverse potentials. It does not specify how much electricity the whole device can deliver. Reopen device work when the counter-reaction, active concentration, voltage under load, retention and reset are documented together. Until then use it to test whether a graph can preserve competing explanations.</p>
+<h3>NBD/QC · retain as a separate solar comparison</h3>
+<p>The <a href="../sources/S-0223.md">Wang paper already in R00</a> supplies a positive example of heat conversion to an electrical signal. The reported 0.18 mV is voltage. About 0.1 nW is an estimate based on chip performance. The separate continuous run used a different concentration. These results belong to a solar system. Keep optical charging, direct electrode recovery, electrical triggering, heat conversion and net load power as distinct paths. Reopen the output question with matched dark-hold work and all external inputs.</p>
+<h2 id="part-4">4. What the models actually predict</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Model checks"><table data-index="4">
+<thead>
+<tr>
+<th>Test</th>
+<th>Result</th>
+<th>Decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../experiments/R03/I-0038/RESULT.md">LG rest transfer</a></td>
+<td>Mean absolute error fell from 40.650 to 14.806 mV over 25 rests on one held-out cell.</td>
+<td>Keep relaxation for this use. The rests share a specimen.</td>
+</tr>
+<tr>
+<td><a href="../experiments/R03/I-0040/RESULT.md">LG loaded pulses</a></td>
+<td>Improvement of 0.562 mV missed the prespecified 5 mV. The time constant hit the search boundary.</td>
+<td>Keep the simpler loaded baseline. This was a different specimen and task.</td>
+</tr>
+<tr>
+<td><a href="../experiments/R03/I-0054/RESULT.md">NASA first step</a></td>
+<td>Fixed voltage map 34.492 s mean absolute error versus 48.945 s with charge scaling. All predictions were too long.</td>
+<td>Descriptive comparison with known outcomes.</td>
+</tr>
+<tr>
+<td><a href="../experiments/R03/I-0055/RESULT.md">NASA sixth step</a></td>
+<td>Fixed map 146.176 s versus 163.001 s scaled. The map lost on RW18 and predicted too long for all three.</td>
+<td>A relative win can still leave a large absolute error.</td>
+</tr>
+<tr>
+<td><a href="../experiments/R03/I-0056/RESULT.md">NASA seventh step</a></td>
+<td>Refit 260.222 s, fixed map 187.616 s, previous duration 110.153 s, charge-scaled previous duration 74.006 s.</td>
+<td>Recalibration failed its prediction. Retain the two simple sequential baselines.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The NASA comparisons involve three specimens measured repeatedly in one archive at 15 W. Their prediction histories differ. Do not pool the nine durations as nine independent cells or infer that one method always wins. RW18's first temperature channel remains unusable. For the next validation distinguish a new cell from a later cycle of a known cell. Require errors in seconds, signed bias, absolute work error and uncertainty at the cutoff. At fixed power, work and duration share the same evidence.</p>
+<h2 id="part-5">5. What the map can and cannot tell us</h2>
+<p>The 494 quinones are calculated records with 22 properties. The initial and reduced shapes are static coordinates. The <a href="../atlas/data/README.md">data notes</a> identify a structure mismatch, a voltage outside the article's stated range and a basis-set discrepancy. Retain these warnings. Empty bins depend on sampling, selected axes and resolution. More projections do not create independent evidence. The library does not establish a connection to any of the four research paths.</p>
+<p>The <a href="../atlas/data/rest/README.md">rest collection</a> contains 43,230 readings in 30 histories from eight specimens. Many minutes from one cell cannot stand in for many cells. Preserve source, specimen, conditioning direction and nominal charge level. Voltage after disconnection cannot measure delivered energy under load.</p>
+<p><strong>The most useful next addition is a link between a claim and its test conditions.</strong> For every proposed comparison store source version, specimen or chemical inventory, state before and after, electrical boundary, load, temperature, time, uncertainty, missing data and reset. Link a property to a transition only when identity and conditions are justified. Group derived copies with their original experiment. Keep separate views for measured, calculated, proposed and missing values.</p>
+<p>The existing <a href="../docs/TRACE_VALIDATION_DRAFT.md">CSV contract</a> already covers most of the measurement fields. Reuse it. Keep the <a href="../atlas/index.html#design">Design lab</a> as a necessary energy and power check. It cannot certify simultaneous material properties, dynamics, packing or safety. No new submodule or server resolves a missing measurement.</p>
+<h2 id="part-6">6. Decisions and stop rules</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Work order"><table data-index="5">
+<thead>
+<tr>
+<th>Priority and owner</th>
+<th>Deliverable</th>
+<th>When to proceed or stop</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 · Data curator and independent reviewer</td>
+<td>One compatibility table for the three reference roles, grouped by source and physical specimen. Identify the common measurement boundary first.</td>
+<td>Proceed to a frozen validation plan only when records, rights, cutoff, uncertainty and independent groups support it. Otherwise document the missing field and keep R03 blocked.</td>
+</tr>
+<tr>
+<td>2 · Model reviewer</td>
+<td>Clarify what I-0058 can falsify. Specify best preset and ideal-information comparisons separately with identical actions and cost accounting.</td>
+<td>Stop work on feedback for the objective if even the optimistic gain cannot cover measurement and control costs.</td>
+</tr>
+<tr>
+<td>3 · Chemistry reviewer</td>
+<td>Assign each reported trial to one inventory. Resolve equation 3 or preserve competing balanced interpretations.</td>
+<td>Proceed to a bounded work reconstruction only when scales, phases, conditions and attribution can be audited. A positive gain requires a lower uncertainty bound above zero after all incremental costs.</td>
+</tr>
+<tr>
+<td>4 · Validation reviewer</td>
+<td>Freeze same-cell and unseen-cell comparisons, data groups, prediction time, uncertainty and absolute accuracy requirements before revealing targets.</td>
+<td>Keep failed forecasts. Require useful errors against simple baselines, including signed cutoff error.</td>
+</tr>
+<tr>
+<td>5 · Atlas maintainer</td>
+<td>Make comparison conditions and source dependencies visible.</td>
+<td>Decline cross-source joins without a verified key. Keep physical feasibility and data coverage separate.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Hold off on reinforcement learning and 3D simulation.</strong> Revisit learning only after the control comparison shows a meaningful opportunity, observations arrive in time, and exact or model-based methods face a demonstrated limit. <a href="../experiments/R03/I-0026/RESULT.md">I-0026</a> shows how a branching advantage can disappear when readings overlap. Revisit spatial simulation when a measured gradient or transport effect changes a decision beyond uncertainty and a convergence check is available.</p>
+<p>The <a href="../HYPOTHESIS.md">working hypotheses</a> survive with narrower priorities. H0 remains viable. H1 needs net terminal work and restoration. H2 and H4 motivate the timed-access comparison. The present evidence supplies no new support for H3 or H5. H6 needs a held-out family, matched computational budgets, conventional optimization and source-leakage controls. Neither an interactive chart nor a successful software test establishes predictive advantage.</p>
+<p><strong>Bottom line.</strong> Keep R03 open, R04 gated and the denominator unchanged. The next milestone is a comparison that could fail for a clear, measurable reason. The historical decisions and negative results remain intact.</p>
+
+<footer><a href="#top">Back to top ↑</a><a href="../docs/ATLAS_RESEARCH_REVIEW.md">Markdown source</a></footer>
+</main></body></html>
