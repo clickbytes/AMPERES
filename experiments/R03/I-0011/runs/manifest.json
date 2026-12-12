@@ -1,0 +1,74 @@
+{
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "runs": {
+    "primary": {
+      "args": [
+        "-B",
+        "primary.py"
+      ],
+      "status": 0
+    },
+    "repeat": {
+      "args": [
+        "-B",
+        "repeat.py"
+      ],
+      "status": 0
+    }
+  },
+  "passed": true,
+  "checks": {
+    "ideal": {
+      "event_class": true,
+      "agreement": true,
+      "primary": true,
+      "primary_constant_oracle": true,
+      "repeat": true,
+      "repeat_constant_oracle": true
+    },
+    "resistive": {
+      "event_class": true,
+      "agreement": true,
+      "primary": true,
+      "primary_constant_oracle": true,
+      "repeat": true,
+      "repeat_constant_oracle": true
+    },
+    "voltage": {
+      "event_class": true,
+      "agreement": true,
+      "primary": true,
+      "repeat": true
+    },
+    "fold": {
+      "event_class": true,
+      "agreement": true,
+      "primary": true,
+      "repeat": true
+    },
+    "onset": {
+      "event_class": true,
+      "agreement": true,
+      "primary": true,
+      "repeat": true
+    },
+    "infeasible": {
+      "event_class": true,
+      "agreement": true,
+      "primary": true,
+      "repeat": true
+    },
+    "device": {
+      "event_class": true,
+      "agreement": true,
+      "primary": true,
+      "primary_constant_oracle": true,
+      "repeat": true,
+      "repeat_constant_oracle": true
+    },
+    "invalid": {
+      "event_class": true,
+      "undefined": true
+    }
+  }
+}
