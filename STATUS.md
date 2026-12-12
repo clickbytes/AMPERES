@@ -8,7 +8,7 @@ Version 0.1.0-draft. Scientific progress **3/12 accepted stages**. [R00](experim
 
 [I-0011](experiments/R03/I-0011/RESULT.md) passed eight synthetic solver controls after correcting the archived I-0010 fixture failure.
 
-[I-0012](experiments/R03/I-0012/RESULT.md) found an M1B archive lineage and specimen paths. Raw traces, matching conditions and maximum dimensions remain unverified.
+[I-0012](experiments/R03/I-0012/RESULT.md) found an M1B archive lineage and specimen paths. Raw traces, matching conditions and maximum dimensions for the measured cohort remain unverified.
 
 [I-0027](experiments/R03/I-0027/RESULT.md) confirmed bare-cell fit separately for two M1B sheet editions. Their association with the measured UConn cohort remains unknown.
 

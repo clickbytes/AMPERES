@@ -795,6 +795,22 @@ def check_m1b_editions():
     print("I-0027 four report hashes and two bare-cell editions verified. No cohort transfer.")
 
 
+def check_m1b_publication():
+    root = ROOT / "experiments/R03/I-0028"
+    protocol = archived_protocol("R03", "I-0028", "PROTOCOL.md", "05b8a05")
+    result, _ = lineage_screen(root, "9f69882", repeat_log=True)
+    queries = re.findall(r"^- `(.*)`$", protocol, re.MULTILINE)
+    expected = [(query, str(rank)) for query in queries for rank in range(1, 6)]
+    require(len(queries) == 2, "I-0028 frozen query count")
+    for role in ("primary", "repeat"):
+        with (root / role / "hits.csv").open(encoding="utf-8", newline="") as src:
+            rows = list(csv.DictReader(src))
+        require([(row["query"], row["rank"]) for row in rows] == expected, f"I-0028 {role} ranks")
+    require("Both extra attempts failed" in result and "No lane accessed an open manuscript" in result
+            and "R03 remains blocked" in result, "I-0028 bounded conclusion or repeat deviation")
+    print("I-0028 query coverage, report hashes and failed repeat access deviation verified.")
+
+
 def check_run(stage, protocol_revision, sealed_revision, files):
     folder = ROOT / "experiments" / stage / f"I-{int(stage[1:]) + 1:04d}"
     manifest = read(folder / "runs/manifest.json")
@@ -843,6 +859,7 @@ if __name__ == "__main__":
     check_sequential()
     check_branching()
     check_m1b_editions()
+    check_m1b_publication()
     for script in ("research/simulation_plan.py", "experiments/R00/I-0001/assemble.py"):
         subprocess.run([sys.executable, "-B", script], cwd=ROOT, check=True)
     check_run("R01", "1019bcf", "486f193", ["check"])
