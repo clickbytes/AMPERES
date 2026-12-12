@@ -1,0 +1,35 @@
+{
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "runs": {
+    "primary": {
+      "args": [
+        "-B",
+        "primary.py"
+      ],
+      "exit": 0,
+      "streams": {
+        "primary.stdout": "fc4b68abe5ab20201cc62f97e7390c56765d70cb0a9ab8702df06ce616fd0009",
+        "primary.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "repeat": {
+      "args": [
+        "-B",
+        "repeat.py"
+      ],
+      "exit": 0,
+      "streams": {
+        "repeat.stdout": "d53e9c9e3a6fc3fd7a6b235c52013612178a3cab323301c937d4bf9c87202ecd",
+        "repeat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "agreement": true,
+  "differences": {
+    "independent-005": [],
+    "narrow-005": [],
+    "shared-005": [],
+    "shared-010": [],
+    "shared-015": []
+  }
+}
