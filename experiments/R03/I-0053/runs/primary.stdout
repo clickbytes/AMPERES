@@ -1,0 +1,28 @@
+{"numpy": "2.5.4", "python": "3.14.7", "scipy": "1.18.1"}
+{"request": "bytes=89847409-89847430"}
+{"content_range": "bytes 89847409-89847430/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 22, "sha256": "3e5799d08b02868d65e768dae5b44310420b9bde1898322c4ac1159d1c261bf9"}
+{"request": "bytes=89845981-89847408"}
+{"content_range": "bytes 89845981-89847408/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 1428, "sha256": "3a47ab1aab227402ae326e7796c56471bcad3a27a28908cf711a1428da4771dc"}
+{"request": "bytes=155-184"}
+{"content_range": "bytes 155-184/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 30, "sha256": "c6da6517ddf4a71f0fe836cafa799a6a9cfdfd97649d00e9dd56c13b93c0d8d8"}
+{"request": "bytes=185-16569922"}
+{"content_range": "bytes 185-16569922/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 16569738, "sha256": "feefe949e153733cc6f54d05bfc7e86bd94d252f45a41887ffe09e64e5873841"}
+{"decoded_bytes": 16860138, "member": "RW_Skewed_High_Room_Temp_DataSet_2Post/data/Matlab/RW17.mat", "sha256": "964403b85f04cbe1f790a21b0a9f4be7dd2cbd04d4b00fd1e3fcb46559f88cce"}
+{"cell": "RW17", "power_step": 7, "prior_step": 3, "reference_support_Ah": 2.1312629833333316}
+{"baseline_s": 1537.02, "calibration_sse_V2": 0.19144711923061083, "resistance_ohm": 0.1, "stage": "fitted_RW17", "viable_grid_count": 101}
+{"request": "bytes=50861473-50861502"}
+{"content_range": "bytes 50861473-50861502/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 30, "sha256": "2f4a3c51874dffcad4b1ca75d95774a7369d95a3d586b97e831cf6a6e03ded8b"}
+{"request": "bytes=50861503-66937760"}
+{"content_range": "bytes 50861503-66937760/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 16076258, "sha256": "8cc26a6ccadc26eaed8d474d0beb30884175a66505997eb4f57e39e51b16062f"}
+{"decoded_bytes": 16364907, "member": "RW_Skewed_High_Room_Temp_DataSet_2Post/data/Matlab/RW20.mat", "sha256": "12db2c57cd2086673babf095704c916a57a345472c7dce04e1bb53f391cc1c2f"}
+{"cell": "RW20", "power_step": 7, "prior_step": 3, "reference_support_Ah": 2.129212499999998}
+{"baseline_s": 1537.02, "forecasts": [{"bracket_Ah": [1.8509541666666047, 1.8509541666670704], "cutoff_Ah": 1.8509541666668374, "event": "voltage_cutoff", "time_s": 1517.8371211151969, "voltage_V": 3.1999999999999518}, {"bracket_Ah": [1.8509541666666047, 1.8509541666668374], "cutoff_Ah": 1.850954166666721, "event": "voltage_cutoff", "time_s": 1517.8371226139923, "voltage_V": 3.1999999999999846}], "stage": "forecast_before_RW20_power_analysis"}
+{"steps": 29018, "matching_steps": 29}
+{"step": 7, "rows": 750, "duplicate_edges": 0, "decreasing_edges": 0}
+{"baseline_error_s": 40.319999999999936, "current_A": [3.863, 4.687], "duration_s": 1496.7, "endpoint_voltage_V": 3.2, "fitted_error_s": 21.137122613992233, "forecast_prediction_pass": true, "gain_s": 19.182877386007704, "integral_difference_J": -0.0008029999989958014, "integral_linear_product_J": 22449.6508, "integral_trap_J": 22449.649997, "max_gap_s": 2.0000000000000284, "peak_deviation_W": 0.007754999999999512, "power_W": [14.994288, 14.999467, 15.007755], "prediction_pass": true, "stage": "assessment_RW20", "step": 7, "temperature_C": [29.82601, 52.8255], "temperature_rows": 750, "time_s": [0.04, 1496.74], "trap_Wh": 6.236013888055556, "voltage_V": [3.2, 3.885]}

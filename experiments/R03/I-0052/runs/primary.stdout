@@ -1,0 +1,43 @@
+{"numpy": "2.5.4", "python": "3.14.7", "scipy": "1.18.1"}
+{"request": "bytes=89847409-89847430"}
+{"content_range": "bytes 89847409-89847430/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 22, "sha256": "3e5799d08b02868d65e768dae5b44310420b9bde1898322c4ac1159d1c261bf9"}
+{"request": "bytes=89845981-89847408"}
+{"content_range": "bytes 89845981-89847408/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 1428, "sha256": "3a47ab1aab227402ae326e7796c56471bcad3a27a28908cf711a1428da4771dc"}
+{"request": "bytes=155-184"}
+{"content_range": "bytes 155-184/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 30, "sha256": "c6da6517ddf4a71f0fe836cafa799a6a9cfdfd97649d00e9dd56c13b93c0d8d8"}
+{"request": "bytes=185-16569922"}
+{"content_range": "bytes 185-16569922/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 16569738, "sha256": "feefe949e153733cc6f54d05bfc7e86bd94d252f45a41887ffe09e64e5873841"}
+{"decoded_bytes": 16860138, "member": "RW_Skewed_High_Room_Temp_DataSet_2Post/data/Matlab/RW17.mat", "sha256": "964403b85f04cbe1f790a21b0a9f4be7dd2cbd04d4b00fd1e3fcb46559f88cce"}
+{"cell": "RW17", "charge_Ah": 2.131262983333334, "current_A": [0.999, 1.004], "endpoint_V": 3.2, "max_gap_s": 30.00000000000003, "power_step": 7, "prior_step": 3, "rows": 257, "stage": "prior_capacity", "time_s": [0.04, 7673.52]}
+{"baseline_s": 1537.02, "cell": "RW17", "prospective_analysis": false, "scaled_s": 1537.02, "stage": "prediction_before_power_analysis"}
+{"steps": 30912, "matching_steps": 29}
+{"step": 7, "rows": 770, "duplicate_edges": 0, "decreasing_edges": 0}
+{"baseline_error_s": 0.0, "cell": "RW17", "current_A": [3.864, 4.687], "duration_s": 1537.02, "endpoint_voltage_V": 3.2, "forecast_prediction_pass": false, "gain_s": 0.0, "integral_difference_J": -0.0007631700027559418, "integral_linear_product_J": 23054.41679703, "integral_trap_J": 23054.416033859998, "max_gap_s": 2.0000000000000284, "peak_deviation_W": 0.00620400000000032, "power_W": [14.993796, 14.999474500000002, 15.004194], "prediction_pass": true, "scaled_error_s": 0.0, "stage": "assessment", "step": 7, "temperature_C": [25.45838, 49.99219], "temperature_rows": 770, "time_s": [0.04, 1537.06], "trap_Wh": 6.404004453849999, "voltage_V": [3.2, 3.883]}
+{"request": "bytes=16569923-16569952"}
+{"content_range": "bytes 16569923-16569952/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 30, "sha256": "72a536e3b1aba5549621d94433c31dedd2d2953586ac69ac42df36bb0e3098f7"}
+{"request": "bytes=16569953-33180841"}
+{"content_range": "bytes 16569953-33180841/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 16610889, "sha256": "37a28217da3353cf892792878b6e96d9724df1ec71222a8c9382a420d1002b5d"}
+{"decoded_bytes": 16902160, "member": "RW_Skewed_High_Room_Temp_DataSet_2Post/data/Matlab/RW18.mat", "sha256": "ce59cde31ff33db108b25510ebdcb611ce26e169a7db1fb28fbfd9a027989c44"}
+{"cell": "RW18", "charge_Ah": 2.120722925, "current_A": [0.999, 1.001], "endpoint_V": 3.2, "max_gap_s": 30.00000000000003, "power_step": 7, "prior_step": 3, "rows": 256, "stage": "prior_capacity", "time_s": [0.04, 7634.98]}
+{"baseline_s": 1537.02, "cell": "RW18", "prospective_analysis": false, "scaled_s": 1529.418741691575, "stage": "prediction_before_power_analysis"}
+{"steps": 31877, "matching_steps": 28}
+{"step": 7, "rows": 722, "duplicate_edges": 0, "decreasing_edges": 0}
+{"baseline_error_s": 95.45000000000005, "cell": "RW18", "current_A": [3.878, 4.688], "duration_s": 1441.57, "endpoint_voltage_V": 3.2, "forecast_prediction_pass": false, "gain_s": 7.601258308425031, "integral_difference_J": -0.0008005949966900516, "integral_linear_product_J": 21622.803476889996, "integral_trap_J": 21622.802676295, "max_gap_s": 2.0000000000000284, "peak_deviation_W": 0.007860000000000866, "power_W": [14.993956999999998, 14.999474500000002, 15.00786], "prediction_pass": true, "scaled_error_s": 87.84874169157501, "stage": "assessment", "step": 7, "temperature_C": [-4099.44775, -4099.44775], "temperature_rows": 722, "time_s": [0.04, 1441.61], "trap_Wh": 6.006334076748611, "voltage_V": [3.2, 3.87]}
+{"request": "bytes=33180842-33180871"}
+{"content_range": "bytes 33180842-33180871/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 30, "sha256": "05d1255607edff55394f077dd1827d3362bf9f03d1b4982b25361baa45b3af3d"}
+{"request": "bytes=33180872-50861472"}
+{"content_range": "bytes 33180872-50861472/89847431", "effective_host": "data-nasa-bucket-production.s3.us-east-1.amazonaws.com", "etag": "\"9a0fabc687ae3a8d990c9d6f2f0412d4\"", "status": 206}
+{"body_bytes": 17680601, "sha256": "9dacb4a2801dda569e37a9998beb67b6ae87110eb8f79116cfb4f0fb69346bd1"}
+{"decoded_bytes": 17975431, "member": "RW_Skewed_High_Room_Temp_DataSet_2Post/data/Matlab/RW19.mat", "sha256": "39420d8bb10178ed071d37bb1b4e707854beb424265713d245b384a44d0d45a6"}
+{"cell": "RW19", "charge_Ah": 2.132016666666667, "current_A": [0.994, 1.001], "endpoint_V": 3.2, "max_gap_s": 30.000000000000227, "power_step": 7, "prior_step": 3, "rows": 257, "stage": "prior_capacity", "time_s": [0.01, 7676.29]}
+{"baseline_s": 1537.02, "cell": "RW19", "prospective_analysis": true, "scaled_s": 1537.5635398475263, "stage": "prediction_before_power_analysis"}
+{"steps": 33877, "matching_steps": 27}
+{"step": 7, "rows": 760, "duplicate_edges": 0, "decreasing_edges": 0}
+{"baseline_error_s": 19.59999999999991, "cell": "RW19", "current_A": [3.871, 4.687], "duration_s": 1517.42, "endpoint_voltage_V": 3.2, "forecast_prediction_pass": false, "gain_s": -0.54353984752629, "integral_difference_J": -0.0007135699997888878, "integral_linear_product_J": 22760.414241630002, "integral_trap_J": 22760.413528060002, "max_gap_s": 2.0000000000000284, "peak_deviation_W": 0.01560899999999954, "power_W": [14.994476, 14.999414000000002, 15.015609], "prediction_pass": true, "scaled_error_s": 20.1435398475262, "stage": "assessment", "step": 7, "temperature_C": [27.45899, 50.33526], "temperature_rows": 760, "time_s": [0.04, 1517.46], "trap_Wh": 6.322337091127778, "voltage_V": [3.2, 3.879]}
