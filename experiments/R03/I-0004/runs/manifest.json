@@ -1,0 +1,28 @@
+{
+  "revision": "b92d9c8ec295b4ab8d3651287813885f3d6dffaf",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "system": [
+    "Windows",
+    "10",
+    "AMD64"
+  ],
+  "input_manifest_sha256": "2833938237a7e56652376e73481c3567d2b0f3cc3c0c80ce8c4a6e2d1d453199",
+  "command": "python arithmetic.py",
+  "runs": [
+    {
+      "run": "first",
+      "utc": "2026-12-12T10:19:20.548060+00:00",
+      "exit": 0,
+      "stdout": "c95153c34ac1745c22996fcbde5461da8446ba667d572d76dc390b061d87589e",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run": "repeat",
+      "utc": "2026-12-12T10:19:20.591294+00:00",
+      "exit": 0,
+      "stdout": "c95153c34ac1745c22996fcbde5461da8446ba667d572d76dc390b061d87589e",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "identical": true
+}

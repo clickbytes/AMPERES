@@ -30,3 +30,9 @@ These leads inform the [draft simulation plan](../docs/SIMULATION.md). Formal R0
 - [Patent families](../experiments/R00/I-0001/B/sources.md) — S-0037 through S-0056 and S-0077 through S-0090.
 - [Inverse and system models](../experiments/R00/I-0001/C/sources.md) — S-0057 through S-0070. S-0071 through S-0076 unused in this allocation.
 - [Repeat identities](../experiments/R00/I-0001/repeat/sources.md) — X01 through X21 with [crosswalk](../experiments/R00/I-0001/crosswalk.csv).
+
+## R03 eligibility sources
+
+- [P30B](../experiments/R03/I-0004/REF-01/sources.md) — S-0091 through S-0096.
+- [NCR18650GA](../experiments/R03/I-0004/REF-02/sources.md) — S-0106 through S-0108.
+- [APR18650M1-A and model variants](../experiments/R03/I-0004/REF-03/sources.md) — S-0121 through S-0129.

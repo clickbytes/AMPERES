@@ -40,7 +40,9 @@
         "R02"
       ],
       "acceptance": "Reproduce analytic controls and measured benchmark curves within frozen tolerances; high-energy and alternative controls included.",
-      "status": "planned"
+      "status": "blocked",
+      "decision": "D-0006",
+      "iteration": "I-0004"
     },
     {
       "id": "R04",

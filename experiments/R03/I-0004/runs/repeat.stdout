@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "checks": {
+    "unmeasured": true,
+    "energy_field": true,
+    "geometry_field": true
+  },
+  "results": {
+    "cm3": {
+      "decimal_si": "17.7159059293055753610901385095338421304146994242",
+      "direct": 17.715905929305578,
+      "relative_error": "1.27236270840094676675406622115783077556412945465E-16",
+      "printed": "17.7159",
+      "half_unit": "0.00005",
+      "paths_agree": true,
+      "printed_agrees": true
+    },
+    "Wh": {
+      "decimal_si": "10.8",
+      "direct": 10.8,
+      "relative_error": "6.57909940518611283214003951461226851851851851852E-17",
+      "printed": "10.8",
+      "half_unit": "0.05",
+      "paths_agree": true,
+      "printed_agrees": true
+    },
+    "Wh_L": {
+      "decimal_si": "609.621661070952429801077980015121117577394377303",
+      "direct": 609.6216610709523,
+      "relative_error": "1.90248976804170601502851343822338406960521351240E-16",
+      "printed": "609.6",
+      "half_unit": "0.05",
+      "paths_agree": true,
+      "printed_agrees": true
+    },
+    "pair_Wh_kg": {
+      "decimal_si": "465.873953717380600689315608074839980305268340717",
+      "direct": 465.8739537173806,
+      "relative_error": "5.95955056700256298954041174341265781714032065444E-17",
+      "printed": "466",
+      "half_unit": "0.5",
+      "paths_agree": true,
+      "printed_agrees": true
+    },
+    "index_100_Wh": {
+      "decimal_si": "10.8",
+      "direct": 10.8,
+      "relative_error": "6.57909940518611283214003951461226851851851851852E-17",
+      "printed": "10.8",
+      "half_unit": "0.05",
+      "paths_agree": true,
+      "printed_agrees": true
+    },
+    "index_125_Wh": {
+      "decimal_si": "13.5",
+      "direct": 13.5,
+      "relative_error": "0",
+      "printed": "13.5",
+      "half_unit": "0.05",
+      "paths_agree": true,
+      "printed_agrees": true
+    },
+    "index_150_Wh": {
+      "decimal_si": "16.2",
+      "direct": 16.200000000000003,
+      "relative_error": "1.75442650804963008857067720389660493827160493827E-16",
+      "printed": "16.2",
+      "half_unit": "0.05",
+      "paths_agree": true,
+      "printed_agrees": true
+    },
+    "index_200_Wh": {
+      "decimal_si": "21.6",
+      "direct": 21.6,
+      "relative_error": "6.57909940518611283214003951461226851851851851852E-17",
+      "printed": "21.6",
+      "half_unit": "0.05",
+      "paths_agree": true,
+      "printed_agrees": true
+    },
+    "index_300_Wh": {
+      "decimal_si": "32.4",
+      "direct": 32.400000000000006,
+      "relative_error": "1.75442650804963008857067720389660493827160493827E-16",
+      "printed": "32.4",
+      "half_unit": "0.05",
+      "paths_agree": true,
+      "printed_agrees": true
+    },
+    "index_500_Wh": {
+      "decimal_si": "54.0",
+      "direct": 54.0,
+      "relative_error": "0",
+      "printed": "54",
+      "half_unit": "0.5",
+      "paths_agree": true,
+      "printed_agrees": true
+    }
+  },
+  "input_sha256": "94989ba9fde08e9bd56817389afabbc71582ba1ac7c4f5804a26b314e96f35a8"
+}
