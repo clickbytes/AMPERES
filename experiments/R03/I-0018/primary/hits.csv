@@ -1,0 +1,7 @@
+utc,source_id,role,url,access
+2026-12-12T11:13:39Z,S-0187,anchor,https://lemonergy.com/data/ageing/hydra-mj1-2024/,web HTML extract
+2026-12-12T11:13:47Z,S-0188,original release via S-0187,https://zenodo.org/records/13318553,web inaccessible
+2026-12-12T11:13:47Z,S-0189,manifest via S-0187,https://lemonergy.com/data/ageing/hydra-mj1-2024/manifest.json,web JSON extract
+2026-12-12T11:13:57Z,S-0188,only retry,https://zenodo.org/records/13318553,direct HTTP 200
+2026-12-12T11:14:12Z,S-0190,release conditions,https://zenodo.org/records/13318553/files/metadata.csv?download=1,direct HTTP 200
+2026-12-12T11:14:21Z,S-0191,release specimen,https://zenodo.org/records/13318553/files/INR18650_MJ1_12.parquet?download=1,direct HTTP 206 final 262144 bytes only
