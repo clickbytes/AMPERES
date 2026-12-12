@@ -30,19 +30,19 @@
       "id": "bounds", "stage": "R02", "title": "Derive necessary conditions",
       "needs": ["balance"],
       "output": "Outer bounds on available work, retention and power with assumptions and uncertainty.",
-      "check": "Prove coverage of the proposed class before using a bound to exclude it."
+      "check": "Prove coverage of the proposed class before using a bound to exclude it. [I-0008](../iterations/I-0008.md) separates rate and cost with two exact loads under known loss. [I-0016](../iterations/I-0016.md) shows why the passive load rate must be allowed to differ from hold leakage unless a joint constraint is sourced."
     },
     {
       "id": "curves", "stage": "R03", "title": "Reconstruct reference curves",
       "needs": ["balance", "bounds"],
       "output": "Analytic controls and calibrated trajectories for matched conventional and alternative controls.",
-      "check": "Require held-out measurements, calibration limits and convergence under refinement."
+      "check": "Require held-out measurements, calibration limits and convergence under refinement. [I-0011](../iterations/I-0011.md) verified synthetic solver fixtures. [I-0013](../iterations/I-0013.md) shows that a single current trace can leave constant-power work undetermined."
     },
     {
       "id": "identify", "stage": "R03", "title": "Test what the data resolve",
       "needs": ["curves"],
       "output": "Observable parameter combinations, uncertainty sets, matched reference Wh and unresolved measurements.",
-      "check": "Carry indistinguishable models forward together. Block unsupported denominators."
+      "check": "Carry indistinguishable models forward together. Block unsupported denominators. [I-0014](../iterations/I-0014.md) supplies a synthetic one-step observation choice with cost, bounded error and abstention."
     },
     {
       "id": "cycles", "stage": "R04", "title": "Enumerate closed cycles",
@@ -84,7 +84,7 @@
       "id": "control", "stage": "R07", "title": "Compare admissible controls",
       "needs": ["resolution"],
       "output": "Fixed or optimized baseline and decision on feedback. Optional RL comparison for adaptive control.",
-      "check": "Require independent replay, equal observations and control costs. Retain the baseline if learning adds no robust gain."
+      "check": "Require independent replay, equal observations and control costs. Retain the baseline if learning adds no robust gain. The [I-0014](../iterations/I-0014.md) one-step design is a prospective baseline for observation choice."
     },
     {
       "id": "device", "stage": "R08", "title": "Close the complete device",
