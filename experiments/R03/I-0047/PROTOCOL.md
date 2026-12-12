@@ -1,0 +1,7 @@
+# I-0047 · Read the NASA RW17–RW20 R Markdown instructions
+
+Follow I-0045 and I-0046. Retrieve the exact 22-byte end record and the central directory using the pinned NASA ETag, hashes and length. Read only the catalogue path ending in README_RW_SkewedHigh_RT.Rmd. Require uniqueness. Enforce the I-0045 transport constraints, 128 KiB combined byte limit and 256 KiB decompressed member limit. Validate ZIP local metadata, length and CRC using I-0032's routines. No full archive or measurement files. Keep only the decoded SHA-256, structural metadata and line numbers for relevant terms in the run log. Read document excerpts from transient output and report in paraphrase. No scripts or code inside the archive will be executed.
+
+Predict the instructions explicitly name a constant-power reference discharge and define data fields for time, voltage and current. Record power, cutoff, channel units, temperature conditions, specimen labels and reuse terms only to the extent documented. The alternative includes missing or ambiguous instructions. Report the description separately from any future measurement. Unknown or unspecified means unresolved.
+
+Run `python -B experiments/R03/I-0047/read_instructions.py` from the repository root with separate captured streams. If using the optional display flag, print matching lines to transient terminal output only and keep them outside the repository. No retry.
