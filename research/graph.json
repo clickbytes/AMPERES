@@ -18,7 +18,9 @@
         "R00"
       ],
       "acceptance": "Versioned schema and at least one sourced example per admitted mechanism; units, context, external ports and unknowns explicit.",
-      "status": "planned"
+      "status": "accepted",
+      "decision": "D-0004",
+      "iteration": "I-0002"
     },
     {
       "id": "R02",

@@ -1,3 +1,3 @@
 # Outstanding work
 
-T-0002 is active. Test the R01 atlas before advancing to physics checks. Reference curves, uncertainty limits, independent validation and unresolved literature coverage remain open.
+T-0003 is active. Verify physics before evaluating real curves or selecting materials.
