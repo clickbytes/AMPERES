@@ -1,0 +1,11 @@
+# I-0048 · NASA RW17 first fully labelled power discharge
+
+Based on 6cb6546 and I-0047. Use only the NASA archive member RW_Skewed_High_Room_Temp_DataSet_2Post/data/Matlab/RW17.mat. RW17 is selected as the first listed specimen, before opening measurements. Expected outcome is a documented constant-power step with a median absolute terminal power within 0.75 W of 15 W. The contrasting outcome includes an absent label, unsupported format, invalid vectors, or materially mismatched measured power. This is outside R03 acceptance.
+
+Retrieve the exact NASA directory and selected member via bounded transfer with the I-0046 ETag and metadata hashes. Set a 32 MiB transaction cap and 128 MiB member inflation cap. Check local name, method, sizes and decompressed CRC. Store no raw measurement file. Decode MATLAB numerical structures using scipy.io.loadmat without executing code in the archive. Record Python, NumPy and SciPy versions.
+
+In source order count discharging steps whose decoded comment is reference power discharge. Use the first exact label, case-normalized and stripped. If the first labelled step cannot be parsed, stop and preserve failure rather than substituting a later step. Require matching arrays, finite time/voltage/current values, positive voltage and at least two samples. Report duplicate and decreasing timestamps and reject non-increasing time. Record sign and min–max of measured current, min–max voltage, observed endpoint voltage, duration, temperature availability and gaps. Power is absolute V times I for unambiguously signed discharge. Sign reversals stop the work calculation.
+
+Report median and range of power, maximum deviation from 15 W and two numerical integrals in J. The first uses trapezoids over measured terminal power, the second integrates linearly interpolated voltage times linearly interpolated current analytically on each interval. Report difference without imposing a metrology accuracy claim. Convert J to Wh by dividing by 3600. Archive commands, hashes, environment and outcomes. Compare the nominal programme and qualified measurement only within this selected segment. Ambient, calibration, metered work and R03 fit remain separate questions.
+
+Run `python -B experiments/R03/I-0048/check_trace.py` from repository root with separate captured streams.
