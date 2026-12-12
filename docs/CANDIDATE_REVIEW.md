@@ -21,6 +21,10 @@ Urządzenie musi też utrzymać wymaganą moc aż do odcięcia. Suma osiągalnyc
 
 Obie nierówności nadają się do odrzucania niewykonalnych wariantów. Dodatni margines obu warunków nadal wymaga sprawdzenia całego przebiegu, zgodności zasobów i ograniczeń poszczególnych modułów. Dla pierwszego modelu warto porównać wspólny tor o sprawności zależnej od obciążenia z kontrolą idealną z I-0019 i zastosować te same koszty integracji do odpowiednich wariantów. Ocena ilościowa wymaga wspólnych danych o retencji, mocy i rozmiarze. [Założenia i zakres wyniku I-0019](../experiments/R02/I-0019/PROTOCOL.md)
 
+W rodzinie syntetycznej maksymalne obciążenie idealne $q_*$ wyznacza dopuszczalny budżet strat dla proporcji modułów. Przy stałej sprawności $\eta$, udziale objętości osprzętu $v$ i poborze pomocniczym $s$ przed przetwornicą, moc wyjściowa $P$ wymaga $P/\eta+s\le(1-v)q_*$. Przeliczenie zakłada proporcjonalne zmniejszanie obu zasobów, bez współbieżnego upływu i bez zmiany ograniczeń mocy na jednostkę zasobu. Jeśli dane urządzenia łamią te założenia, trzeba porównać pełne trajektorie i te same granice strat dla wszystkich wariantów.
+
+Spośród 48 sprawdzonych zestawów strat tylko siedem pozwoliło wykonać zadanie jednemu z trzech badanych układów mieszanych. Przewidywanie, że wystarczy 95% sprawności przy 5% narzutu objętości i poborze 0,01, nie sprawdziło się. Kolejny test wykluczył dla tego zestawu strat wszystkie proporcje w przedziale od zera do jednego na podstawie warunku mocy końcowej. Dalsza ocena wymaga danych o wspólnie osiągalnych parametrach i rzeczywistym budżecie integracji. [Próba strat I-0041](../experiments/R02/I-0041/RESULT.md) · [Ciągły zakres proporcji I-0042](../experiments/R02/I-0042/RESULT.md)
+
 ## Pierwsze porównanie mechanizmu
 
 Rozważyć cztery ramiona: zoptymalizowany układ bez mediatora, sam mediator jako kontrolę jego wkładu, układ z mediatorem stale dostępnym oraz układ z mediatorem czasowo odseparowanym. W ostatnich dwóch ramionach zachować tę samą całkowitą ilość substancji i granicę urządzenia. Dla całego porównania uzgodnić budżet ładowania, czas przechowania, profil obciążenia, odcięcie i warunki końcowe.
