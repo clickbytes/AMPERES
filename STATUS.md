@@ -4,4 +4,6 @@ Version 0.1.0-draft. Scientific progress **3/12 accepted stages**. [R00](experim
 
 [I-0006](experiments/R03/I-0006/RESULT.md) found no qualifying trace or method lead across two independent repository-first screens. The [reference model](docs/REFERENCE_MODEL_DRAFT.md) is a draft.
 
+[I-0009](experiments/R03/I-0009/RESULT.md) confirmed the NASA M35A constant-current setting and found no accessible raw companion within the screen.
+
 [R03 is blocked](experiments/R03/I-0004/RESULT.md). Arithmetic checks passed. None of the screened candidates supplied an eligible 2.16 W trace at 25 °C. [M35A fits the bare-cell envelope](experiments/R03/I-0005/RESULT.md). Its exact rating depends on the edition. Q-0006 and T-0004 remain open. R04 cannot begin. Actual rate laws, switching costs and H6 originality remain open.
