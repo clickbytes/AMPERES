@@ -1,0 +1,11 @@
+# I-0042 · Continuous split bound for the failed integration case
+
+Parent 61ac582 and I-0041 captured outcome. The sampled mild-overhead failure is known. The untested prediction is that no continuous split between zero and one can rescue that case in the same fixed two-module library. This remains a synthetic resource bound.
+
+Use the effective demand q = (0.41/0.95 + 0.01)/0.95. At low-ceiling fraction f, initial low and high stocks are 0.80 f and 0.51(1−f). In the I-0019 greedy continuation define L(f,q) as terminal low stock. Define the necessary endpoint margin M(f,q) = 4(0.51 + 0.29 f − q) − 3L(f,q) − q. At fixed q, L is piecewise linear, exponential, then linear as the initial low stock crosses q and 2q. Check endpoints f=0 and f=1, admissible regime boundaries, and any interior root of dM/df. Use the resulting maximum even when the hypothetical continuation leaves negative high stock. Negative maximum excludes feasibility. A nonnegative maximum leaves feasibility open until the individual stock and whole-profile conditions are verified.
+
+Compare this maximum with an independent grid bound. Uniformly sample f at increments of 0.0001 and use a validated Lipschitz constant for M in f to bound between-grid maxima. Require the exact candidate maximum to be within the grid lower and upper bounds up to 1e-10 normalized units. Predict the grid upper bound and the analytic maximum are both below zero. Include the ideal tuple at q=0.41 as a control with a positive maximum. Also verify the supplied Lipschitz constant against the regime derivatives. Preserve sensitivity to unresolved ties and report controlling regimes.
+
+Use Python standard library, no seed. Stamp commands, code hashes, environment and streams. A negative result bounds only the fixed stocks, ceilings, load and integration assumptions of this example. It does not exclude other architectures or jointly attainable properties.
+
+Run `python -B experiments/R02/I-0042/continuous_bound.py` from repository root with separate captured streams. The absolute derivative bound follows from dL/df lying between 0.80/e and 0.80, including the linear regimes and both regime joins. Grid evaluation uses a separate expression based on the transition time and individual stock balance.
