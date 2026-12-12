@@ -1,0 +1,3313 @@
+{
+  "audit": [
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 262144,
+      "content_range": "bytes 2953470777-2953732920/2953732921",
+      "end": 2953732920,
+      "range_sha256": "c893ebaaf6e81c17311730260853e6f556bd8711b942d07811c727b2b4b96f68",
+      "request": 1,
+      "sha256": "c893ebaaf6e81c17311730260853e6f556bd8711b942d07811c727b2b4b96f68",
+      "start": 2953470777,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 1320,
+      "content_range": "bytes 4-1323/2953732921",
+      "end": 1323,
+      "range_sha256": "00bace5c860c4b27874e1a05786472a036d50d14858ee0b9030df9dd65f14190",
+      "request": 2,
+      "sha256": "00bace5c860c4b27874e1a05786472a036d50d14858ee0b9030df9dd65f14190",
+      "start": 4,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 1320,
+      "content_range": "bytes 1424-2743/2953732921",
+      "end": 2743,
+      "range_sha256": "b33fe51446ae6e1d2fe488aae205fbaea9a920001ec1f454c743d2996ed5396e",
+      "request": 3,
+      "sha256": "b33fe51446ae6e1d2fe488aae205fbaea9a920001ec1f454c743d2996ed5396e",
+      "start": 1424,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 1320,
+      "content_range": "bytes 2846-4165/2953732921",
+      "end": 4165,
+      "range_sha256": "beb4c2bbf087690bfb725a0ab9b8e0ad386ef35d7038e2edbcd60c749396c64b",
+      "request": 4,
+      "sha256": "beb4c2bbf087690bfb725a0ab9b8e0ad386ef35d7038e2edbcd60c749396c64b",
+      "start": 2846,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 1320,
+      "content_range": "bytes 4267-5586/2953732921",
+      "end": 5586,
+      "range_sha256": "bed5bbbd1acd1f4dd64d55e1a994d8b4b1f696186e39a2ccfb4baaa1840f3eaa",
+      "request": 5,
+      "sha256": "bed5bbbd1acd1f4dd64d55e1a994d8b4b1f696186e39a2ccfb4baaa1840f3eaa",
+      "start": 4267,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 65536,
+      "content_range": "bytes 5689-71224/2953732921",
+      "end": 71224,
+      "range_sha256": "f35307010c1806ac158fe2b49882dbf4a1bbbac51af1f74f079bcf2aada28f8b",
+      "request": 6,
+      "sha256": "f35307010c1806ac158fe2b49882dbf4a1bbbac51af1f74f079bcf2aada28f8b",
+      "start": 5689,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 459072,
+      "content_range": "bytes 71225-530296/2953732921",
+      "end": 530296,
+      "range_sha256": "c817c845023af9f123d08385237e18145a7865e05e5ed71d2dd446dcb53db883",
+      "request": 7,
+      "sha256": "c817c845023af9f123d08385237e18145a7865e05e5ed71d2dd446dcb53db883",
+      "start": 71225,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 65536,
+      "content_range": "bytes 530297-595832/2953732921",
+      "end": 595832,
+      "range_sha256": "0c3a504f1f0180ec8a79cdf47edf75d0a73e41108b78e4676a0e551f3953676e",
+      "request": 8,
+      "sha256": "0c3a504f1f0180ec8a79cdf47edf75d0a73e41108b78e4676a0e551f3953676e",
+      "start": 530297,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 213347,
+      "content_range": "bytes 595833-809179/2953732921",
+      "end": 809179,
+      "range_sha256": "3ba22e9b9dd45eec8f8674db2b80995e60677c601716bf054c60b0132c5375b1",
+      "request": 9,
+      "sha256": "3ba22e9b9dd45eec8f8674db2b80995e60677c601716bf054c60b0132c5375b1",
+      "start": 595833,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 30384,
+      "content_range": "bytes 268925877-268956260/2953732921",
+      "end": 268956260,
+      "range_sha256": "f2de2ea6c04b897a7c690c33d98de0310cea8c5527caa68285b7a37c23538f3b",
+      "request": 10,
+      "sha256": "f2de2ea6c04b897a7c690c33d98de0310cea8c5527caa68285b7a37c23538f3b",
+      "start": 268925877,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 65536,
+      "content_range": "bytes 268956360-269021895/2953732921",
+      "end": 269021895,
+      "range_sha256": "6f4d367ffef126fee5e673311d4119d1b1dd092f9ad3ff00606de7612ca0954a",
+      "request": 11,
+      "sha256": "6f4d367ffef126fee5e673311d4119d1b1dd092f9ad3ff00606de7612ca0954a",
+      "start": 268956360,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 65536,
+      "content_range": "bytes 269069546-269135081/2953732921",
+      "end": 269135081,
+      "range_sha256": "20294a4903a10b63032119d82c317dd6645b67b8c5acf5667ef34da1259316fd",
+      "request": 12,
+      "sha256": "20294a4903a10b63032119d82c317dd6645b67b8c5acf5667ef34da1259316fd",
+      "start": 269069546,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 32716,
+      "content_range": "bytes 269147110-269179825/2953732921",
+      "end": 269179825,
+      "range_sha256": "bc33e9883461884de2e68d83b9491eebe98a462e3aeffd9a2cd8c63f9ddc6cb9",
+      "request": 13,
+      "sha256": "bc33e9883461884de2e68d83b9491eebe98a462e3aeffd9a2cd8c63f9ddc6cb9",
+      "start": 269147110,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 65536,
+      "content_range": "bytes 269179923-269245458/2953732921",
+      "end": 269245458,
+      "range_sha256": "1ca2b4a6b186ef10ed0d443e9b40c6355da9a9ce392d48417ced0f90cd8f5906",
+      "request": 14,
+      "sha256": "1ca2b4a6b186ef10ed0d443e9b40c6355da9a9ce392d48417ced0f90cd8f5906",
+      "start": 269179923,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 597228,
+      "content_range": "bytes 269245459-269842686/2953732921",
+      "end": 269842686,
+      "range_sha256": "52afa3511f9dcc453cedac061b2f93800cae2efb1ffc67aa7151656ef30278c1",
+      "request": 15,
+      "sha256": "52afa3511f9dcc453cedac061b2f93800cae2efb1ffc67aa7151656ef30278c1",
+      "start": 269245459,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 65536,
+      "content_range": "bytes 269842687-269908222/2953732921",
+      "end": 269908222,
+      "range_sha256": "0adc6234ccd2ce377485431bf3e0baf3fd300c44ab023294127af305af7bbed6",
+      "request": 16,
+      "sha256": "0adc6234ccd2ce377485431bf3e0baf3fd300c44ab023294127af305af7bbed6",
+      "start": 269842687,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 232037,
+      "content_range": "bytes 269908223-270140259/2953732921",
+      "end": 270140259,
+      "range_sha256": "5f8cf0a9ec4eeb7663e08a5e390593450af3a41399073201671f1194184558b8",
+      "request": 17,
+      "sha256": "5f8cf0a9ec4eeb7663e08a5e390593450af3a41399073201671f1194184558b8",
+      "start": 269908223,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 65536,
+      "content_range": "bytes 606065221-606130756/2953732921",
+      "end": 606130756,
+      "range_sha256": "ce40b6ddfb0bed6274b55135a82ed0fba649ba524de11108a5ff58abe51e7aa2",
+      "request": 18,
+      "sha256": "ce40b6ddfb0bed6274b55135a82ed0fba649ba524de11108a5ff58abe51e7aa2",
+      "start": 606065221,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 415864,
+      "content_range": "bytes 606130757-606546620/2953732921",
+      "end": 606546620,
+      "range_sha256": "28f0cd97ca65e73c7c3eb2fed507249574c30c6b9a5f52fcb59ea47eb9b1c21e",
+      "request": 19,
+      "sha256": "28f0cd97ca65e73c7c3eb2fed507249574c30c6b9a5f52fcb59ea47eb9b1c21e",
+      "start": 606130757,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 65536,
+      "content_range": "bytes 606546621-606612156/2953732921",
+      "end": 606612156,
+      "range_sha256": "ce6e752d319e7512ce7d757f75d82733836c50552fa6bc2cf6967d75f8f1898a",
+      "request": 20,
+      "sha256": "ce6e752d319e7512ce7d757f75d82733836c50552fa6bc2cf6967d75f8f1898a",
+      "start": 606546621,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 924427,
+      "content_range": "bytes 606612157-607536583/2953732921",
+      "end": 607536583,
+      "range_sha256": "a5c092c240067d01d658e17933733e1e0749437e93f857f219c5bdc2c761a78b",
+      "request": 21,
+      "sha256": "a5c092c240067d01d658e17933733e1e0749437e93f857f219c5bdc2c761a78b",
+      "start": 606612157,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 65536,
+      "content_range": "bytes 747472754-747538289/2953732921",
+      "end": 747538289,
+      "range_sha256": "9a38707a1e2d1f2c2dfa669ad3f3bfad7b446d6c4640009df59393a875945d6e",
+      "request": 22,
+      "sha256": "9a38707a1e2d1f2c2dfa669ad3f3bfad7b446d6c4640009df59393a875945d6e",
+      "start": 747472754,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 65536,
+      "content_range": "bytes 747538290-747603825/2953732921",
+      "end": 747603825,
+      "range_sha256": "f120668cd386237ba462e430fc29b5a2c9001e24271bdde61d1bacec89415b4c",
+      "request": 23,
+      "sha256": "f120668cd386237ba462e430fc29b5a2c9001e24271bdde61d1bacec89415b4c",
+      "start": 747538290,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 283692,
+      "content_range": "bytes 747603826-747887517/2953732921",
+      "end": 747887517,
+      "range_sha256": "9bb21c5e49a160511e08f31b87687ed8c1e547b2e0c77335cd5cf71d25e7362e",
+      "request": 24,
+      "sha256": "9bb21c5e49a160511e08f31b87687ed8c1e547b2e0c77335cd5cf71d25e7362e",
+      "start": 747603826,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 65536,
+      "content_range": "bytes 826479286-826544821/2953732921",
+      "end": 826544821,
+      "range_sha256": "24dddb145f1afd4dc7afd21f2e7f69f8964f818706c7e311f33c8fc6809c916d",
+      "request": 25,
+      "sha256": "24dddb145f1afd4dc7afd21f2e7f69f8964f818706c7e311f33c8fc6809c916d",
+      "start": 826479286,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 535316,
+      "content_range": "bytes 826544822-827080137/2953732921",
+      "end": 827080137,
+      "range_sha256": "35578b44a7809bb57345e9011e663501493f2b23fd81373ecb2dd5bf53a959ce",
+      "request": 26,
+      "sha256": "35578b44a7809bb57345e9011e663501493f2b23fd81373ecb2dd5bf53a959ce",
+      "start": 826544822,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 65536,
+      "content_range": "bytes 891035520-891101055/2953732921",
+      "end": 891101055,
+      "range_sha256": "243dd4d342ee01be04b178d34151902a7fd03500abc6c441c66ff02e4c14f9e5",
+      "request": 27,
+      "sha256": "243dd4d342ee01be04b178d34151902a7fd03500abc6c441c66ff02e4c14f9e5",
+      "start": 891035520,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 433537,
+      "content_range": "bytes 891101056-891534592/2953732921",
+      "end": 891534592,
+      "range_sha256": "667410666dcaa97dff3a654eb6500b21f707cbe4d815dae07d147934d6edec85",
+      "request": 28,
+      "sha256": "667410666dcaa97dff3a654eb6500b21f707cbe4d815dae07d147934d6edec85",
+      "start": 891101056,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 65536,
+      "content_range": "bytes 891534593-891600128/2953732921",
+      "end": 891600128,
+      "range_sha256": "1df7ac9efdd69400aeb75a9b3e42224e73e2d4c34e7fc852220b8dc85144f8a4",
+      "request": 29,
+      "sha256": "1df7ac9efdd69400aeb75a9b3e42224e73e2d4c34e7fc852220b8dc85144f8a4",
+      "start": 891534593,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 566058,
+      "content_range": "bytes 891600129-892166186/2953732921",
+      "end": 892166186,
+      "range_sha256": "b29dc9fc52eb6a9ad779d109b503934a7086c28a975f7d0f2045c491a386e486",
+      "request": 30,
+      "sha256": "b29dc9fc52eb6a9ad779d109b503934a7086c28a975f7d0f2045c491a386e486",
+      "start": 891600129,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 65536,
+      "content_range": "bytes 2015492433-2015557968/2953732921",
+      "end": 2015557968,
+      "range_sha256": "2c7b0c7e946f6aafaff532720b74b9b6b9a9c8a95d86772c505302e0c0c4f568",
+      "request": 31,
+      "sha256": "2c7b0c7e946f6aafaff532720b74b9b6b9a9c8a95d86772c505302e0c0c4f568",
+      "start": 2015492433,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 432208,
+      "content_range": "bytes 2015557969-2015990176/2953732921",
+      "end": 2015990176,
+      "range_sha256": "a36b93fedf9eb9bfd76c3c8f2b3f37ad71a02473d9c808d480807fdb969e0b8c",
+      "request": 32,
+      "sha256": "a36b93fedf9eb9bfd76c3c8f2b3f37ad71a02473d9c808d480807fdb969e0b8c",
+      "start": 2015557969,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 65536,
+      "content_range": "bytes 809180-874715/2953732921",
+      "end": 874715,
+      "range_sha256": "e595fe8956f8be2d747b3d0488e07af62030b5f623102584cf3dbe7b6cf431d8",
+      "request": 33,
+      "sha256": "e595fe8956f8be2d747b3d0488e07af62030b5f623102584cf3dbe7b6cf431d8",
+      "start": 809180,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 459103,
+      "content_range": "bytes 874716-1333818/2953732921",
+      "end": 1333818,
+      "range_sha256": "4474f6fb2f90206d249f3c99a8fdeb1a823c061595a6e6f89347ba6d5124315c",
+      "request": 34,
+      "sha256": "4474f6fb2f90206d249f3c99a8fdeb1a823c061595a6e6f89347ba6d5124315c",
+      "start": 874716,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 65536,
+      "content_range": "bytes 270140260-270205795/2953732921",
+      "end": 270205795,
+      "range_sha256": "79df149ff83f82b813d09ee4a81895aa44e8e1bd0db3fb3ce5098e209f26ca7e",
+      "request": 35,
+      "sha256": "79df149ff83f82b813d09ee4a81895aa44e8e1bd0db3fb3ce5098e209f26ca7e",
+      "start": 270140260,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 592173,
+      "content_range": "bytes 270205796-270797968/2953732921",
+      "end": 270797968,
+      "range_sha256": "488e569d1e3d4468b5825dfa6dd65cce104ad7db28e3a6c36bfda670ee9d007e",
+      "request": 36,
+      "sha256": "488e569d1e3d4468b5825dfa6dd65cce104ad7db28e3a6c36bfda670ee9d007e",
+      "start": 270205796,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 65536,
+      "content_range": "bytes 1333819-1399354/2953732921",
+      "end": 1399354,
+      "range_sha256": "ffe3b4ac5faddd477b09347db8b4bdf86e0749df27a9a9d9c9fa53dec09f8812",
+      "request": 37,
+      "sha256": "ffe3b4ac5faddd477b09347db8b4bdf86e0749df27a9a9d9c9fa53dec09f8812",
+      "start": 1333819,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 459097,
+      "content_range": "bytes 1399355-1858451/2953732921",
+      "end": 1858451,
+      "range_sha256": "861d746a5c9b3d946279a5544da5c1a70ce8e7236ad98337002e806405b3a11f",
+      "request": 38,
+      "sha256": "861d746a5c9b3d946279a5544da5c1a70ce8e7236ad98337002e806405b3a11f",
+      "start": 1399355,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 65536,
+      "content_range": "bytes 270797969-270863504/2953732921",
+      "end": 270863504,
+      "range_sha256": "2b1f7bbc3f4abc6142c8b302aad10e123bc4e2b108a88ce5cb785c1748815894",
+      "request": 39,
+      "sha256": "2b1f7bbc3f4abc6142c8b302aad10e123bc4e2b108a88ce5cb785c1748815894",
+      "start": 270797969,
+      "status": 206
+    },
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 592101,
+      "content_range": "bytes 270863505-271455605/2953732921",
+      "end": 271455605,
+      "range_sha256": "26d406d94c8fddf2e6ed9e7bc0cd5f12113fd41018f5416d5c18a42a3c9f867e",
+      "request": 40,
+      "sha256": "26d406d94c8fddf2e6ed9e7bc0cd5f12113fd41018f5416d5c18a42a3c9f867e",
+      "start": 270863505,
+      "status": 206
+    }
+  ],
+  "block_minus_metadata_start_ms": 345686000,
+  "bytes_read": 8705432,
+  "cache_hits": 1,
+  "censored_after": true,
+  "censored_before": false,
+  "decoded_rows": 368640,
+  "eligibility": "unknown",
+  "errors": [],
+  "examined_rows": 362235,
+  "file_minus_metadata_start_ms": -142000,
+  "finite_sample_found": true,
+  "first_file_time_ms": 1610958119000,
+  "group": 0,
+  "length": 2953732921,
+  "machine": "AMD64",
+  "metadata_start_utc": "2021-01-18T08:24:21+00:00",
+  "normalization_025P_verified": false,
+  "pyarrow": "23.0.1",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "requests": 40,
+  "runs": [
+    {
+      "Cycle [#]": 0,
+      "censored_after": false,
+      "censored_before": false,
+      "chl_id": 4,
+      "count": 1,
+      "counts": {
+        "Current [A]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Cycle [#]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "StepTime [s]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Time [datetime]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "chl_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "dev_uid": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "seq_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_changecount": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_type": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "test_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "unit_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "dev_uid": 240022,
+      "dt_max_ms": null,
+      "dt_min_ms": null,
+      "end_ms": 1611303947000,
+      "end_row": 345852,
+      "end_step_s": 0.0,
+      "finite_electrical_rows": 1,
+      "group": 0,
+      "max_abs_p_minus_vi": 0.0,
+      "max_abs_p_plus_vi": 6.42638436,
+      "null_mask_sha256": {
+        "Current [A]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Cycle [#]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Power [W]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "StepTime [s]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Temperature [degC]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Time [datetime]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Voltage [V]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "chl_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "dev_uid": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "seq_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_changecount": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_type": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "test_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "unit_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+      },
+      "start_ms": 1611303947000,
+      "start_row": 345852,
+      "start_step_s": 0.0,
+      "stats": {
+        "Current [A]": {
+          "finite": 1,
+          "max": 0.8751,
+          "mean": 0.8751,
+          "min": 0.8751,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 1,
+          "max": 3.21319218,
+          "mean": 3.21319218,
+          "min": 3.21319218,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 1,
+          "max": 23.0,
+          "mean": 23.0,
+          "min": 23.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 1,
+          "max": 3.6718,
+          "mean": 3.6718,
+          "min": 3.6718,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "step_changecount": 29,
+      "step_id": 29,
+      "step_type": 7,
+      "test_id": 2818574758,
+      "unit_id": 6
+    },
+    {
+      "Cycle [#]": 0,
+      "censored_after": false,
+      "censored_before": false,
+      "chl_id": 4,
+      "count": 3341,
+      "counts": {
+        "Current [A]": {
+          "finite": 3341,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Cycle [#]": {
+          "finite": 3341,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 3341,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "StepTime [s]": {
+          "finite": 3341,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 3341,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Time [datetime]": {
+          "finite": 3341,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 3341,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "chl_id": {
+          "finite": 3341,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "dev_uid": {
+          "finite": 3341,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "seq_id": {
+          "finite": 3341,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_changecount": {
+          "finite": 3341,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_id": {
+          "finite": 3341,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_type": {
+          "finite": 3341,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "test_id": {
+          "finite": 3341,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "unit_id": {
+          "finite": 3341,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "dev_uid": 240022,
+      "dt_max_ms": 1000,
+      "dt_min_ms": 1000,
+      "end_ms": 1611307287000,
+      "end_row": 349193,
+      "end_step_s": 3341.0,
+      "finite_electrical_rows": 3341,
+      "group": 0,
+      "max_abs_p_minus_vi": 4.440892098500626e-16,
+      "max_abs_p_plus_vi": 6.649825,
+      "null_mask_sha256": {
+        "Current [A]": "61308c587fa88ffa8d7e3efd29b77e7df0ce8fa0c37b41ae2f4247431840831a",
+        "Cycle [#]": "61308c587fa88ffa8d7e3efd29b77e7df0ce8fa0c37b41ae2f4247431840831a",
+        "Power [W]": "61308c587fa88ffa8d7e3efd29b77e7df0ce8fa0c37b41ae2f4247431840831a",
+        "StepTime [s]": "61308c587fa88ffa8d7e3efd29b77e7df0ce8fa0c37b41ae2f4247431840831a",
+        "Temperature [degC]": "61308c587fa88ffa8d7e3efd29b77e7df0ce8fa0c37b41ae2f4247431840831a",
+        "Time [datetime]": "61308c587fa88ffa8d7e3efd29b77e7df0ce8fa0c37b41ae2f4247431840831a",
+        "Voltage [V]": "61308c587fa88ffa8d7e3efd29b77e7df0ce8fa0c37b41ae2f4247431840831a",
+        "chl_id": "61308c587fa88ffa8d7e3efd29b77e7df0ce8fa0c37b41ae2f4247431840831a",
+        "dev_uid": "61308c587fa88ffa8d7e3efd29b77e7df0ce8fa0c37b41ae2f4247431840831a",
+        "seq_id": "61308c587fa88ffa8d7e3efd29b77e7df0ce8fa0c37b41ae2f4247431840831a",
+        "step_changecount": "61308c587fa88ffa8d7e3efd29b77e7df0ce8fa0c37b41ae2f4247431840831a",
+        "step_id": "61308c587fa88ffa8d7e3efd29b77e7df0ce8fa0c37b41ae2f4247431840831a",
+        "step_type": "61308c587fa88ffa8d7e3efd29b77e7df0ce8fa0c37b41ae2f4247431840831a",
+        "test_id": "61308c587fa88ffa8d7e3efd29b77e7df0ce8fa0c37b41ae2f4247431840831a",
+        "unit_id": "61308c587fa88ffa8d7e3efd29b77e7df0ce8fa0c37b41ae2f4247431840831a"
+      },
+      "start_ms": 1611303947000,
+      "start_row": 345853,
+      "start_step_s": 1.0,
+      "stats": {
+        "Current [A]": {
+          "finite": 3341,
+          "max": 0.8753,
+          "mean": 0.605244028733912,
+          "min": 0.0981,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 3341,
+          "max": 3.3249125,
+          "mean": 2.274008908638132,
+          "min": 0.37277019000000006,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 3341,
+          "max": 23.7,
+          "mean": 23.211733014067644,
+          "min": 22.7,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 3341,
+          "max": 3.8002,
+          "mean": 3.77040448967375,
+          "min": 3.6718,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "step_changecount": 29,
+      "step_id": 29,
+      "step_type": 7,
+      "test_id": 2818574758,
+      "unit_id": 6
+    },
+    {
+      "Cycle [#]": 0,
+      "censored_after": false,
+      "censored_before": false,
+      "chl_id": 4,
+      "count": 1,
+      "counts": {
+        "Current [A]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Cycle [#]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "StepTime [s]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Time [datetime]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "chl_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "dev_uid": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "seq_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_changecount": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_type": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "test_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "unit_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "dev_uid": 240022,
+      "dt_max_ms": null,
+      "dt_min_ms": null,
+      "end_ms": 1611307288000,
+      "end_row": 349194,
+      "end_step_s": 0.0,
+      "finite_electrical_rows": 1,
+      "group": 0,
+      "max_abs_p_minus_vi": 0.0,
+      "max_abs_p_plus_vi": 0.0,
+      "null_mask_sha256": {
+        "Current [A]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Cycle [#]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Power [W]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "StepTime [s]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Temperature [degC]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Time [datetime]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Voltage [V]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "chl_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "dev_uid": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "seq_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_changecount": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_type": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "test_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "unit_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+      },
+      "start_ms": 1611307288000,
+      "start_row": 349194,
+      "start_step_s": 0.0,
+      "stats": {
+        "Current [A]": {
+          "finite": 1,
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 1,
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 1,
+          "max": 23.1,
+          "mean": 23.1,
+          "min": 23.1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 1,
+          "max": 3.7965,
+          "mean": 3.7965,
+          "min": 3.7965,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "step_changecount": 30,
+      "step_id": 30,
+      "step_type": 4,
+      "test_id": 2818574758,
+      "unit_id": 6
+    },
+    {
+      "Cycle [#]": 0,
+      "censored_after": false,
+      "censored_before": false,
+      "chl_id": 4,
+      "count": 300,
+      "counts": {
+        "Current [A]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Cycle [#]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "StepTime [s]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Time [datetime]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "chl_id": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "dev_uid": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "seq_id": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_changecount": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_id": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_type": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "test_id": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "unit_id": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "dev_uid": 240022,
+      "dt_max_ms": 1000,
+      "dt_min_ms": 1000,
+      "end_ms": 1611307587000,
+      "end_row": 349494,
+      "end_step_s": 300.0,
+      "finite_electrical_rows": 300,
+      "group": 0,
+      "max_abs_p_minus_vi": 0.0,
+      "max_abs_p_plus_vi": 0.0,
+      "null_mask_sha256": {
+        "Current [A]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "Cycle [#]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "Power [W]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "StepTime [s]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "Temperature [degC]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "Time [datetime]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "Voltage [V]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "chl_id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "dev_uid": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "seq_id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "step_changecount": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "step_id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "step_type": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "test_id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "unit_id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66"
+      },
+      "start_ms": 1611307288000,
+      "start_row": 349195,
+      "start_step_s": 1.0,
+      "stats": {
+        "Current [A]": {
+          "finite": 300,
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 300,
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 300,
+          "max": 23.3,
+          "mean": 22.947333333333333,
+          "min": 22.7,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 300,
+          "max": 3.7965,
+          "mean": 3.792115666666667,
+          "min": 3.7906,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "step_changecount": 30,
+      "step_id": 30,
+      "step_type": 4,
+      "test_id": 2818574758,
+      "unit_id": 6
+    },
+    {
+      "Cycle [#]": 0,
+      "censored_after": false,
+      "censored_before": false,
+      "chl_id": 4,
+      "count": 1,
+      "counts": {
+        "Current [A]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Cycle [#]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "StepTime [s]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Time [datetime]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "chl_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "dev_uid": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "seq_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_changecount": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_type": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "test_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "unit_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "dev_uid": 240022,
+      "dt_max_ms": null,
+      "dt_min_ms": null,
+      "end_ms": 1611307588000,
+      "end_row": 349495,
+      "end_step_s": 0.0,
+      "finite_electrical_rows": 1,
+      "group": 0,
+      "max_abs_p_minus_vi": 0.0,
+      "max_abs_p_plus_vi": 6.37928928,
+      "null_mask_sha256": {
+        "Current [A]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Cycle [#]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Power [W]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "StepTime [s]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Temperature [degC]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Time [datetime]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Voltage [V]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "chl_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "dev_uid": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "seq_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_changecount": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_type": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "test_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "unit_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+      },
+      "start_ms": 1611307588000,
+      "start_row": 349495,
+      "start_step_s": 0.0,
+      "stats": {
+        "Current [A]": {
+          "finite": 1,
+          "max": -0.8484,
+          "mean": -0.8484,
+          "min": -0.8484,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 1,
+          "max": -3.18964464,
+          "mean": -3.18964464,
+          "min": -3.18964464,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 1,
+          "max": 22.9,
+          "mean": 22.9,
+          "min": 22.9,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 1,
+          "max": 3.7596,
+          "mean": 3.7596,
+          "min": 3.7596,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "step_changecount": 31,
+      "step_id": 31,
+      "step_type": 8,
+      "test_id": 2818574758,
+      "unit_id": 6
+    },
+    {
+      "Cycle [#]": 0,
+      "censored_after": false,
+      "censored_before": false,
+      "chl_id": 4,
+      "count": 2889,
+      "counts": {
+        "Current [A]": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Cycle [#]": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "StepTime [s]": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Time [datetime]": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "chl_id": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "dev_uid": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "seq_id": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_changecount": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_id": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_type": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "test_id": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "unit_id": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "dev_uid": 240022,
+      "dt_max_ms": 1000,
+      "dt_min_ms": 1000,
+      "end_ms": 1611310476000,
+      "end_row": 352384,
+      "end_step_s": 2889.0,
+      "finite_electrical_rows": 2889,
+      "group": 0,
+      "max_abs_p_minus_vi": 4.440892098500626e-16,
+      "max_abs_p_plus_vi": 6.3872965200000005,
+      "null_mask_sha256": {
+        "Current [A]": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "Cycle [#]": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "Power [W]": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "StepTime [s]": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "Temperature [degC]": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "Time [datetime]": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "Voltage [V]": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "chl_id": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "dev_uid": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "seq_id": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "step_changecount": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "step_id": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "step_type": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "test_id": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "unit_id": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb"
+      },
+      "start_ms": 1611307588000,
+      "start_row": 349496,
+      "start_step_s": 1.0,
+      "stats": {
+        "Current [A]": {
+          "finite": 2889,
+          "max": -0.8484,
+          "mean": -0.8789848044305988,
+          "min": -0.9004,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 2889,
+          "max": -3.1876561400000005,
+          "mean": -3.1907273267255105,
+          "min": -3.1936482600000002,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 2889,
+          "max": 23.4,
+          "mean": 22.925441329179648,
+          "min": 22.5,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 2889,
+          "max": 3.7596,
+          "mean": 3.6308473520249223,
+          "min": 3.5453,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "step_changecount": 31,
+      "step_id": 31,
+      "step_type": 8,
+      "test_id": 2818574758,
+      "unit_id": 6
+    },
+    {
+      "Cycle [#]": 0,
+      "censored_after": false,
+      "censored_before": false,
+      "chl_id": 4,
+      "count": 1,
+      "counts": {
+        "Current [A]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Cycle [#]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "StepTime [s]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Time [datetime]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "chl_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "dev_uid": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "seq_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_changecount": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_type": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "test_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "unit_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "dev_uid": 240022,
+      "dt_max_ms": null,
+      "dt_min_ms": null,
+      "end_ms": 1611310478000,
+      "end_row": 352385,
+      "end_step_s": 0.0,
+      "finite_electrical_rows": 1,
+      "group": 0,
+      "max_abs_p_minus_vi": 0.0,
+      "max_abs_p_plus_vi": 0.0,
+      "null_mask_sha256": {
+        "Current [A]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Cycle [#]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Power [W]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "StepTime [s]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Temperature [degC]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Time [datetime]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Voltage [V]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "chl_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "dev_uid": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "seq_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_changecount": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_type": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "test_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "unit_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+      },
+      "start_ms": 1611310478000,
+      "start_row": 352385,
+      "start_step_s": 0.0,
+      "stats": {
+        "Current [A]": {
+          "finite": 1,
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 1,
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 1,
+          "max": 23.4,
+          "mean": 23.4,
+          "min": 23.4,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 1,
+          "max": 3.5779,
+          "mean": 3.5779,
+          "min": 3.5779,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "step_changecount": 32,
+      "step_id": 32,
+      "step_type": 4,
+      "test_id": 2818574758,
+      "unit_id": 6
+    },
+    {
+      "Cycle [#]": 0,
+      "censored_after": false,
+      "censored_before": false,
+      "chl_id": 4,
+      "count": 300,
+      "counts": {
+        "Current [A]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Cycle [#]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "StepTime [s]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Time [datetime]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "chl_id": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "dev_uid": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "seq_id": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_changecount": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_id": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_type": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "test_id": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "unit_id": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "dev_uid": 240022,
+      "dt_max_ms": 1000,
+      "dt_min_ms": 1000,
+      "end_ms": 1611310777000,
+      "end_row": 352685,
+      "end_step_s": 300.0,
+      "finite_electrical_rows": 300,
+      "group": 0,
+      "max_abs_p_minus_vi": 0.0,
+      "max_abs_p_plus_vi": 0.0,
+      "null_mask_sha256": {
+        "Current [A]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "Cycle [#]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "Power [W]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "StepTime [s]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "Temperature [degC]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "Time [datetime]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "Voltage [V]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "chl_id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "dev_uid": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "seq_id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "step_changecount": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "step_id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "step_type": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "test_id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "unit_id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66"
+      },
+      "start_ms": 1611310478000,
+      "start_row": 352386,
+      "start_step_s": 1.0,
+      "stats": {
+        "Current [A]": {
+          "finite": 300,
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 300,
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 300,
+          "max": 23.4,
+          "mean": 23.14,
+          "min": 22.9,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 300,
+          "max": 3.6086,
+          "mean": 3.600385666666667,
+          "min": 3.5779,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "step_changecount": 32,
+      "step_id": 32,
+      "step_type": 4,
+      "test_id": 2818574758,
+      "unit_id": 6
+    },
+    {
+      "Cycle [#]": 1,
+      "censored_after": false,
+      "censored_before": false,
+      "chl_id": 4,
+      "count": 1,
+      "counts": {
+        "Current [A]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Cycle [#]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "StepTime [s]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Time [datetime]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "chl_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "dev_uid": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "seq_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_changecount": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_type": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "test_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "unit_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "dev_uid": 240022,
+      "dt_max_ms": null,
+      "dt_min_ms": null,
+      "end_ms": 1611310778000,
+      "end_row": 352686,
+      "end_step_s": 0.0,
+      "finite_electrical_rows": 1,
+      "group": 0,
+      "max_abs_p_minus_vi": 0.0,
+      "max_abs_p_plus_vi": 6.370552979999999,
+      "null_mask_sha256": {
+        "Current [A]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Cycle [#]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Power [W]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "StepTime [s]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Temperature [degC]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Time [datetime]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Voltage [V]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "chl_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "dev_uid": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "seq_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_changecount": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_type": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "test_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "unit_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+      },
+      "start_ms": 1611310778000,
+      "start_row": 352686,
+      "start_step_s": 0.0,
+      "stats": {
+        "Current [A]": {
+          "finite": 1,
+          "max": 0.8751,
+          "mean": 0.8751,
+          "min": 0.8751,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 1,
+          "max": 3.1852764899999997,
+          "mean": 3.1852764899999997,
+          "min": 3.1852764899999997,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 1,
+          "max": 23.0,
+          "mean": 23.0,
+          "min": 23.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 1,
+          "max": 3.6399,
+          "mean": 3.6399,
+          "min": 3.6399,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "step_changecount": 34,
+      "step_id": 29,
+      "step_type": 7,
+      "test_id": 2818574758,
+      "unit_id": 6
+    },
+    {
+      "Cycle [#]": 1,
+      "censored_after": false,
+      "censored_before": false,
+      "chl_id": 4,
+      "count": 3942,
+      "counts": {
+        "Current [A]": {
+          "finite": 3942,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Cycle [#]": {
+          "finite": 3942,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 3942,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "StepTime [s]": {
+          "finite": 3942,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 3942,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Time [datetime]": {
+          "finite": 3942,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 3942,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "chl_id": {
+          "finite": 3942,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "dev_uid": {
+          "finite": 3942,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "seq_id": {
+          "finite": 3942,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_changecount": {
+          "finite": 3942,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_id": {
+          "finite": 3942,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_type": {
+          "finite": 3942,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "test_id": {
+          "finite": 3942,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "unit_id": {
+          "finite": 3942,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "dev_uid": 240022,
+      "dt_max_ms": 1000,
+      "dt_min_ms": 1000,
+      "end_ms": 1611314719000,
+      "end_row": 356628,
+      "end_step_s": 3942.0,
+      "finite_electrical_rows": 3942,
+      "group": 0,
+      "max_abs_p_minus_vi": 4.440892098500626e-16,
+      "max_abs_p_plus_vi": 6.65058498,
+      "null_mask_sha256": {
+        "Current [A]": "b8be5da149efe6a9d154e8a22921df9b723b94fcaa109988e8266b70b65578fe",
+        "Cycle [#]": "b8be5da149efe6a9d154e8a22921df9b723b94fcaa109988e8266b70b65578fe",
+        "Power [W]": "b8be5da149efe6a9d154e8a22921df9b723b94fcaa109988e8266b70b65578fe",
+        "StepTime [s]": "b8be5da149efe6a9d154e8a22921df9b723b94fcaa109988e8266b70b65578fe",
+        "Temperature [degC]": "b8be5da149efe6a9d154e8a22921df9b723b94fcaa109988e8266b70b65578fe",
+        "Time [datetime]": "b8be5da149efe6a9d154e8a22921df9b723b94fcaa109988e8266b70b65578fe",
+        "Voltage [V]": "b8be5da149efe6a9d154e8a22921df9b723b94fcaa109988e8266b70b65578fe",
+        "chl_id": "b8be5da149efe6a9d154e8a22921df9b723b94fcaa109988e8266b70b65578fe",
+        "dev_uid": "b8be5da149efe6a9d154e8a22921df9b723b94fcaa109988e8266b70b65578fe",
+        "seq_id": "b8be5da149efe6a9d154e8a22921df9b723b94fcaa109988e8266b70b65578fe",
+        "step_changecount": "b8be5da149efe6a9d154e8a22921df9b723b94fcaa109988e8266b70b65578fe",
+        "step_id": "b8be5da149efe6a9d154e8a22921df9b723b94fcaa109988e8266b70b65578fe",
+        "step_type": "b8be5da149efe6a9d154e8a22921df9b723b94fcaa109988e8266b70b65578fe",
+        "test_id": "b8be5da149efe6a9d154e8a22921df9b723b94fcaa109988e8266b70b65578fe",
+        "unit_id": "b8be5da149efe6a9d154e8a22921df9b723b94fcaa109988e8266b70b65578fe"
+      },
+      "start_ms": 1611310778000,
+      "start_row": 352687,
+      "start_step_s": 1.0,
+      "stats": {
+        "Current [A]": {
+          "finite": 3942,
+          "max": 0.8756999999999999,
+          "mean": 0.6422313546423135,
+          "min": 0.1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 3942,
+          "max": 3.32529249,
+          "mean": 2.404504763074581,
+          "min": 0.38002,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 3942,
+          "max": 23.8,
+          "mean": 23.261897513952306,
+          "min": 22.7,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 3942,
+          "max": 3.8002,
+          "mean": 3.7589149416539827,
+          "min": 3.6399,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "step_changecount": 34,
+      "step_id": 29,
+      "step_type": 7,
+      "test_id": 2818574758,
+      "unit_id": 6
+    },
+    {
+      "Cycle [#]": 1,
+      "censored_after": false,
+      "censored_before": false,
+      "chl_id": 4,
+      "count": 1,
+      "counts": {
+        "Current [A]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Cycle [#]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "StepTime [s]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Time [datetime]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "chl_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "dev_uid": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "seq_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_changecount": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_type": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "test_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "unit_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "dev_uid": 240022,
+      "dt_max_ms": null,
+      "dt_min_ms": null,
+      "end_ms": 1611314720000,
+      "end_row": 356629,
+      "end_step_s": 0.0,
+      "finite_electrical_rows": 1,
+      "group": 0,
+      "max_abs_p_minus_vi": 0.0,
+      "max_abs_p_plus_vi": 0.0,
+      "null_mask_sha256": {
+        "Current [A]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Cycle [#]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Power [W]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "StepTime [s]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Temperature [degC]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Time [datetime]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Voltage [V]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "chl_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "dev_uid": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "seq_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_changecount": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_type": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "test_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "unit_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+      },
+      "start_ms": 1611314720000,
+      "start_row": 356629,
+      "start_step_s": 0.0,
+      "stats": {
+        "Current [A]": {
+          "finite": 1,
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 1,
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 1,
+          "max": 23.0,
+          "mean": 23.0,
+          "min": 23.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 1,
+          "max": 3.7965,
+          "mean": 3.7965,
+          "min": 3.7965,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "step_changecount": 35,
+      "step_id": 30,
+      "step_type": 4,
+      "test_id": 2818574758,
+      "unit_id": 6
+    },
+    {
+      "Cycle [#]": 1,
+      "censored_after": false,
+      "censored_before": false,
+      "chl_id": 4,
+      "count": 300,
+      "counts": {
+        "Current [A]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Cycle [#]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "StepTime [s]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Time [datetime]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "chl_id": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "dev_uid": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "seq_id": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_changecount": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_id": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_type": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "test_id": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "unit_id": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "dev_uid": 240022,
+      "dt_max_ms": 1000,
+      "dt_min_ms": 1000,
+      "end_ms": 1611315019000,
+      "end_row": 356929,
+      "end_step_s": 300.0,
+      "finite_electrical_rows": 300,
+      "group": 0,
+      "max_abs_p_minus_vi": 0.0,
+      "max_abs_p_plus_vi": 0.0,
+      "null_mask_sha256": {
+        "Current [A]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "Cycle [#]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "Power [W]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "StepTime [s]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "Temperature [degC]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "Time [datetime]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "Voltage [V]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "chl_id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "dev_uid": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "seq_id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "step_changecount": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "step_id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "step_type": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "test_id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "unit_id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66"
+      },
+      "start_ms": 1611314720000,
+      "start_row": 356630,
+      "start_step_s": 1.0,
+      "stats": {
+        "Current [A]": {
+          "finite": 300,
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 300,
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 300,
+          "max": 23.4,
+          "mean": 22.971333333333334,
+          "min": 22.8,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 300,
+          "max": 3.7965,
+          "mean": 3.7921913333333337,
+          "min": 3.7906,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "step_changecount": 35,
+      "step_id": 30,
+      "step_type": 4,
+      "test_id": 2818574758,
+      "unit_id": 6
+    },
+    {
+      "Cycle [#]": 1,
+      "censored_after": false,
+      "censored_before": false,
+      "chl_id": 4,
+      "count": 1,
+      "counts": {
+        "Current [A]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Cycle [#]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "StepTime [s]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Time [datetime]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "chl_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "dev_uid": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "seq_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_changecount": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_type": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "test_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "unit_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "dev_uid": 240022,
+      "dt_max_ms": null,
+      "dt_min_ms": null,
+      "end_ms": 1611315020000,
+      "end_row": 356930,
+      "end_step_s": 0.0,
+      "finite_electrical_rows": 1,
+      "group": 0,
+      "max_abs_p_minus_vi": 0.0,
+      "max_abs_p_plus_vi": 6.3795321,
+      "null_mask_sha256": {
+        "Current [A]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Cycle [#]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Power [W]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "StepTime [s]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Temperature [degC]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Time [datetime]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Voltage [V]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "chl_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "dev_uid": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "seq_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_changecount": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_type": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "test_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "unit_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+      },
+      "start_ms": 1611315020000,
+      "start_row": 356930,
+      "start_step_s": 0.0,
+      "stats": {
+        "Current [A]": {
+          "finite": 1,
+          "max": -0.8484999999999999,
+          "mean": -0.8484999999999999,
+          "min": -0.8484999999999999,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 1,
+          "max": -3.18976605,
+          "mean": -3.18976605,
+          "min": -3.18976605,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 1,
+          "max": 22.8,
+          "mean": 22.8,
+          "min": 22.8,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 1,
+          "max": 3.7593,
+          "mean": 3.7593,
+          "min": 3.7593,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "step_changecount": 36,
+      "step_id": 31,
+      "step_type": 8,
+      "test_id": 2818574758,
+      "unit_id": 6
+    },
+    {
+      "Cycle [#]": 1,
+      "censored_after": false,
+      "censored_before": false,
+      "chl_id": 4,
+      "count": 2889,
+      "counts": {
+        "Current [A]": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Cycle [#]": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "StepTime [s]": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Time [datetime]": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "chl_id": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "dev_uid": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "seq_id": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_changecount": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_id": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_type": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "test_id": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "unit_id": {
+          "finite": 2889,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "dev_uid": 240022,
+      "dt_max_ms": 1000,
+      "dt_min_ms": 1000,
+      "end_ms": 1611317908000,
+      "end_row": 359819,
+      "end_step_s": 2889.0,
+      "finite_electrical_rows": 2889,
+      "group": 0,
+      "max_abs_p_minus_vi": 0.0,
+      "max_abs_p_plus_vi": 6.38723456,
+      "null_mask_sha256": {
+        "Current [A]": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "Cycle [#]": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "Power [W]": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "StepTime [s]": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "Temperature [degC]": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "Time [datetime]": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "Voltage [V]": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "chl_id": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "dev_uid": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "seq_id": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "step_changecount": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "step_id": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "step_type": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "test_id": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb",
+        "unit_id": "32497f165f7cc3893fadbba116fd03111a91459d6b17d0332645a00bc89cadbb"
+      },
+      "start_ms": 1611315020000,
+      "start_row": 356931,
+      "start_step_s": 1.0,
+      "stats": {
+        "Current [A]": {
+          "finite": 2889,
+          "max": -0.8484999999999999,
+          "mean": -0.878947905849775,
+          "min": -0.9002000000000001,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 2889,
+          "max": -3.1878894900000003,
+          "mean": -3.190766196950502,
+          "min": -3.19361728,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 2889,
+          "max": 23.4,
+          "mean": 22.912461059190033,
+          "min": 22.6,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 2889,
+          "max": 3.7593,
+          "mean": 3.631038040844583,
+          "min": 3.5453,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "step_changecount": 36,
+      "step_id": 31,
+      "step_type": 8,
+      "test_id": 2818574758,
+      "unit_id": 6
+    },
+    {
+      "Cycle [#]": 1,
+      "censored_after": false,
+      "censored_before": false,
+      "chl_id": 4,
+      "count": 1,
+      "counts": {
+        "Current [A]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Cycle [#]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "StepTime [s]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Time [datetime]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "chl_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "dev_uid": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "seq_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_changecount": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_type": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "test_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "unit_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "dev_uid": 240022,
+      "dt_max_ms": null,
+      "dt_min_ms": null,
+      "end_ms": 1611317909000,
+      "end_row": 359820,
+      "end_step_s": 0.0,
+      "finite_electrical_rows": 1,
+      "group": 0,
+      "max_abs_p_minus_vi": 0.0,
+      "max_abs_p_plus_vi": 0.0,
+      "null_mask_sha256": {
+        "Current [A]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Cycle [#]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Power [W]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "StepTime [s]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Temperature [degC]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Time [datetime]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Voltage [V]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "chl_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "dev_uid": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "seq_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_changecount": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_type": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "test_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "unit_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+      },
+      "start_ms": 1611317909000,
+      "start_row": 359820,
+      "start_step_s": 0.0,
+      "stats": {
+        "Current [A]": {
+          "finite": 1,
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 1,
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 1,
+          "max": 23.0,
+          "mean": 23.0,
+          "min": 23.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 1,
+          "max": 3.5779,
+          "mean": 3.5779,
+          "min": 3.5779,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "step_changecount": 37,
+      "step_id": 32,
+      "step_type": 4,
+      "test_id": 2818574758,
+      "unit_id": 6
+    },
+    {
+      "Cycle [#]": 1,
+      "censored_after": false,
+      "censored_before": false,
+      "chl_id": 4,
+      "count": 300,
+      "counts": {
+        "Current [A]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Cycle [#]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "StepTime [s]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Time [datetime]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "chl_id": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "dev_uid": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "seq_id": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_changecount": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_id": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_type": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "test_id": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "unit_id": {
+          "finite": 300,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "dev_uid": 240022,
+      "dt_max_ms": 1000,
+      "dt_min_ms": 1000,
+      "end_ms": 1611318208000,
+      "end_row": 360120,
+      "end_step_s": 300.0,
+      "finite_electrical_rows": 300,
+      "group": 0,
+      "max_abs_p_minus_vi": 0.0,
+      "max_abs_p_plus_vi": 0.0,
+      "null_mask_sha256": {
+        "Current [A]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "Cycle [#]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "Power [W]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "StepTime [s]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "Temperature [degC]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "Time [datetime]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "Voltage [V]": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "chl_id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "dev_uid": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "seq_id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "step_changecount": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "step_id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "step_type": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "test_id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66",
+        "unit_id": "d13d4a8b3b8add19b5970157f09d00c12cbda4fed4d74d8493156523f7069b66"
+      },
+      "start_ms": 1611317909000,
+      "start_row": 359821,
+      "start_step_s": 1.0,
+      "stats": {
+        "Current [A]": {
+          "finite": 300,
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 300,
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 300,
+          "max": 23.2,
+          "mean": 22.993333333333332,
+          "min": 22.8,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 300,
+          "max": 3.608,
+          "mean": 3.600119,
+          "min": 3.5779,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "step_changecount": 37,
+      "step_id": 32,
+      "step_type": 4,
+      "test_id": 2818574758,
+      "unit_id": 6
+    },
+    {
+      "Cycle [#]": 2,
+      "censored_after": false,
+      "censored_before": false,
+      "chl_id": 4,
+      "count": 1,
+      "counts": {
+        "Current [A]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Cycle [#]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "StepTime [s]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Time [datetime]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "chl_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "dev_uid": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "seq_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_changecount": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_type": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "test_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "unit_id": {
+          "finite": 1,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "dev_uid": 240022,
+      "dt_max_ms": null,
+      "dt_min_ms": null,
+      "end_ms": 1611318209000,
+      "end_row": 360121,
+      "end_step_s": 0.0,
+      "finite_electrical_rows": 1,
+      "group": 0,
+      "max_abs_p_minus_vi": 0.0,
+      "max_abs_p_plus_vi": 6.3693,
+      "null_mask_sha256": {
+        "Current [A]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Cycle [#]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Power [W]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "StepTime [s]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Temperature [degC]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Time [datetime]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "Voltage [V]": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "chl_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "dev_uid": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "seq_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_changecount": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "step_type": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "test_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "unit_id": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+      },
+      "start_ms": 1611318209000,
+      "start_row": 360121,
+      "start_step_s": 0.0,
+      "stats": {
+        "Current [A]": {
+          "finite": 1,
+          "max": 0.875,
+          "mean": 0.875,
+          "min": 0.875,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 1,
+          "max": 3.18465,
+          "mean": 3.18465,
+          "min": 3.18465,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 1,
+          "max": 23.0,
+          "mean": 23.0,
+          "min": 23.0,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 1,
+          "max": 3.6396,
+          "mean": 3.6396,
+          "min": 3.6396,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "step_changecount": 39,
+      "step_id": 29,
+      "step_type": 7,
+      "test_id": 2818574758,
+      "unit_id": 6
+    },
+    {
+      "Cycle [#]": 2,
+      "censored_after": true,
+      "censored_before": false,
+      "chl_id": 4,
+      "count": 2113,
+      "counts": {
+        "Current [A]": {
+          "finite": 2113,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Cycle [#]": {
+          "finite": 2113,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 2113,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "StepTime [s]": {
+          "finite": 2113,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 2113,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Time [datetime]": {
+          "finite": 2113,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 2113,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "chl_id": {
+          "finite": 2113,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "dev_uid": {
+          "finite": 2113,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "seq_id": {
+          "finite": 2113,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_changecount": {
+          "finite": 2113,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_id": {
+          "finite": 2113,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "step_type": {
+          "finite": 2113,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "test_id": {
+          "finite": 2113,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "unit_id": {
+          "finite": 2113,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "dev_uid": 240022,
+      "dt_max_ms": 1000,
+      "dt_min_ms": 1000,
+      "end_ms": 1611320321000,
+      "end_row": 362234,
+      "end_step_s": 2113.0,
+      "finite_electrical_rows": 2113,
+      "group": 0,
+      "max_abs_p_minus_vi": 4.440892098500626e-16,
+      "max_abs_p_plus_vi": 6.6353582399999995,
+      "null_mask_sha256": {
+        "Current [A]": "3b629c25c8802fa138e3b5a4d478cabb1da26b8052036b06c5eb669f10f450c9",
+        "Cycle [#]": "3b629c25c8802fa138e3b5a4d478cabb1da26b8052036b06c5eb669f10f450c9",
+        "Power [W]": "3b629c25c8802fa138e3b5a4d478cabb1da26b8052036b06c5eb669f10f450c9",
+        "StepTime [s]": "3b629c25c8802fa138e3b5a4d478cabb1da26b8052036b06c5eb669f10f450c9",
+        "Temperature [degC]": "3b629c25c8802fa138e3b5a4d478cabb1da26b8052036b06c5eb669f10f450c9",
+        "Time [datetime]": "3b629c25c8802fa138e3b5a4d478cabb1da26b8052036b06c5eb669f10f450c9",
+        "Voltage [V]": "3b629c25c8802fa138e3b5a4d478cabb1da26b8052036b06c5eb669f10f450c9",
+        "chl_id": "3b629c25c8802fa138e3b5a4d478cabb1da26b8052036b06c5eb669f10f450c9",
+        "dev_uid": "3b629c25c8802fa138e3b5a4d478cabb1da26b8052036b06c5eb669f10f450c9",
+        "seq_id": "3b629c25c8802fa138e3b5a4d478cabb1da26b8052036b06c5eb669f10f450c9",
+        "step_changecount": "3b629c25c8802fa138e3b5a4d478cabb1da26b8052036b06c5eb669f10f450c9",
+        "step_id": "3b629c25c8802fa138e3b5a4d478cabb1da26b8052036b06c5eb669f10f450c9",
+        "step_type": "3b629c25c8802fa138e3b5a4d478cabb1da26b8052036b06c5eb669f10f450c9",
+        "test_id": "3b629c25c8802fa138e3b5a4d478cabb1da26b8052036b06c5eb669f10f450c9",
+        "unit_id": "3b629c25c8802fa138e3b5a4d478cabb1da26b8052036b06c5eb669f10f450c9"
+      },
+      "start_ms": 1611318209000,
+      "start_row": 360122,
+      "start_step_s": 1.0,
+      "stats": {
+        "Current [A]": {
+          "finite": 2113,
+          "max": 0.8756999999999999,
+          "mean": 0.8750720776147657,
+          "min": 0.8746,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Power [W]": {
+          "finite": 2113,
+          "max": 3.3176791199999998,
+          "mean": 3.2582147856507335,
+          "min": 3.18465,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Temperature [degC]": {
+          "finite": 2113,
+          "max": 23.7,
+          "mean": 23.358920965451965,
+          "min": 22.8,
+          "nonfinite": 0,
+          "null": 0
+        },
+        "Voltage [V]": {
+          "finite": 2113,
+          "max": 3.7912,
+          "mean": 3.723367912920019,
+          "min": 3.6396,
+          "nonfinite": 0,
+          "null": 0
+        }
+      },
+      "step_changecount": 39,
+      "step_id": 29,
+      "step_type": 7,
+      "test_id": 2818574758,
+      "unit_id": 6
+    }
+  ],
+  "selected_rows": 16383,
+  "specimen": "MJ1-028",
+  "stop": "witness_cap",
+  "suffix_sha256": "c893ebaaf6e81c17311730260853e6f556bd8711b942d07811c727b2b4b96f68",
+  "target": [
+    240022,
+    6,
+    4,
+    2818574758
+  ],
+  "url": "https://zenodo.org/records/13318553/files/INR18650_MJ1_12.parquet?download=1",
+  "utc": "2026-12-12T11:23:27.796976+00:00",
+  "witness_sha256": "c8068f99837196c5f937365c3e161efb6463c2ad047432d1c84b4fed4f8c5a42"
+}

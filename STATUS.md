@@ -10,6 +10,8 @@ Version 0.1.0-draft. Scientific progress **3/12 accepted stages**. [R00](experim
 
 [I-0012](experiments/R03/I-0012/RESULT.md) found an M1B archive lineage and specimen paths. Raw traces, matching conditions and maximum dimensions remain unverified.
 
+[I-0021](experiments/R03/I-0021/RESULT.md) decoded and cross-checked a bounded HYDRA-MJ1 sample. Two step-31 plateaus are close to −3.19 W. Setpoint normalization and comparable service remain unverified.
+
 [I-0016](experiments/R02/I-0016/RESULT.md) showed that an independent-rate passive control can complete a synthetic duty missed by two switched designs. Any physical exclusion requires sourced joint constraints.
 
 [R03 is blocked](experiments/R03/I-0004/RESULT.md). Arithmetic checks passed. None of the screened candidates supplied an eligible 2.16 W trace at 25 °C. [M35A fits the bare-cell envelope](experiments/R03/I-0005/RESULT.md). Its exact rating depends on the edition. Q-0006 and T-0004 remain open. R04 cannot begin. Actual rate laws, switching costs and H6 originality remain open.

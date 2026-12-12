@@ -1,0 +1,30 @@
+{
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "commands": {
+    "primary": {
+      "args": [
+        "-B",
+        "decode.py",
+        "<temporary-witness>"
+      ],
+      "exit": 0,
+      "streams": {
+        "primary.stdout": "60c18f2881b15bb4a583348c89d52b0d46a56eaf319795992c8e4a518da0ac45",
+        "primary.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "repeat": {
+      "args": [
+        "-B",
+        "repeat.py",
+        "<temporary-witness>"
+      ],
+      "exit": 0,
+      "streams": {
+        "repeat.stdout": "62a3bd93d9319d3a2a2ed90e2ef4d7b31e9defbb6b2081c50a01446d4129668c",
+        "repeat.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "witness_sha256": "c8068f99837196c5f937365c3e161efb6463c2ad047432d1c84b4fed4f8c5a42"
+}
