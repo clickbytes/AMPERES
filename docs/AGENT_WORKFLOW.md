@@ -40,6 +40,8 @@ Only dispatch tasks covered by the frozen protocol. In a source-only screen B ma
 
 ## First dispatch while R03 is blocked
 
+The [draft reference model](REFERENCE_MODEL_DRAFT.md) specifies the boundaries, analytic controls and requirements for held-out validation.
+
 Start from the [original screen](../experiments/R03/I-0004/PROTOCOL.md), [M35A follow-up](../experiments/R03/I-0005/RESULT.md) and [service contract](BENCHMARK.md). The next screen needs a new source lead or search strategy. Record the added coverage before searching.
 
 | Owner | Assignment | Required handoff |
