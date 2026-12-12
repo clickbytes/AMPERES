@@ -1,13 +1,15 @@
 {
   "schema": "amperes-research-graph/1",
-  "status": "planned",
+  "status": "in_progress",
   "stages": [
     {
       "id": "R00",
       "title": "Prior-art and patent audit",
       "depends_on": [],
       "acceptance": "Search logs, comparison matrix, source records; narrow at least one testable unresolved question or stop novelty branch.",
-      "status": "planned"
+      "status": "accepted",
+      "decision": "D-0003",
+      "iteration": "I-0001"
     },
     {
       "id": "R01",

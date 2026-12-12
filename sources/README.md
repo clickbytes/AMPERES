@@ -23,3 +23,10 @@ These leads inform the [draft simulation plan](../docs/SIMULATION.md). Formal R0
 - [S-0014](S-0014.md) — Bayesian selection of charging protocols, Attia et al. (2020), extract
 - [S-0015](S-0015.md) — Optimal control and reinforcement learning, Rauh et al. (2022), extract
 - [S-0016](S-0016.md) — Cantera 3.2 open-circuit voltage example, extract
+
+## R00 records by lane
+
+- [Molecular and control studies](../experiments/R00/I-0001/A/sources.md) — S-0017 through S-0036. S-0027 excluded from dated inference.
+- [Patent families](../experiments/R00/I-0001/B/sources.md) — S-0037 through S-0056 and S-0077 through S-0090.
+- [Inverse and system models](../experiments/R00/I-0001/C/sources.md) — S-0057 through S-0070. S-0071 through S-0076 unused in this allocation.
+- [Repeat identities](../experiments/R00/I-0001/repeat/sources.md) — X01 through X21 with [crosswalk](../experiments/R00/I-0001/crosswalk.csv).

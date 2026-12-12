@@ -4,7 +4,7 @@
 
 *Do not assume the battery. Deduce the energy-storage cycle, the matter that realizes it, and the complete device that can deliver useful electricity within a fixed physical envelope.*
 
-**Status:** concept and research initialization (2026-12-12). No new material, device, scientific priority, laboratory safety certification or performance advantage has been established. No prototype is claimed.
+**Status** · [R00 narrowed the question](experiments/R00/I-0001/RESULT.md). See [current progress](STATUS.md). No prototype, scientific priority or performance advantage established.
 
 ## Research question
 
