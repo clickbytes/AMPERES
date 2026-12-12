@@ -1,0 +1,22 @@
+# Reference evidence handoff
+
+The [R03 gate](../ROADMAP.md) requires matched measured traces. The [trace draft](TRACE_VALIDATION_DRAFT.md) sets out the data needed before a validation freeze. The following requests can be used to identify existing records. No requests have been sent.
+
+| Candidate | Direct question for the data holder | Evidence already inspected |
+|---|---|---|
+| REF-01 Molicel P30B | Are complete constant-power discharge time series at 2.16 W and nominal ambient 25 °C available with reuse terms? If not, what measured powers and ambient conditions are available? | [Reference screen](../experiments/R03/I-0004/RESULT.md) and [repository-first screen](../experiments/R03/I-0006/RESULT.md) |
+| High-energy Molicel M35A | Is there a raw companion to test #06T05, or a separately documented constant-power programme? Is the sample tied to a manufacturer revision and drawing? | [M35A dimensions](../experiments/R03/I-0005/RESULT.md) and [NASA record](../experiments/R03/I-0009/RESULT.md) |
+| Alternative Lithium Werks M1B | Is there a direct condition-to-run map for the cited specimen files with ambient, test mode and access through the original release? | [UConn lineage](../experiments/R03/I-0012/RESULT.md) |
+| Alternative LG MJ1 HYDRA | What numeric nominal energy and time convention define 0.25P for MJ1-028? Which settings map to step type 8 and step 31, what terminates that step, and what temperature does the recorder channel measure? | [Sample decode](../experiments/R03/I-0021/RESULT.md) and [programme definition](../experiments/R03/I-0022/RESULT.md) |
+
+For any available data, request the immutable file or release, matching model/revision, specimen and lot IDs, ambient setpoint, conditioning and state of health, start and stop definitions, terminal boundary, timestamps and power or synchronized voltage/current, instrument uncertainty or repeats, and reuse permission. Keep the two existing alternatives as sourcing leads. Existing recorded nonmatching profiles can assist with method checks in a separately frozen study.
+
+## Draft message for the anchor
+
+Hello,
+
+We are looking for existing discharge records for the INR18650-P30B for a computational comparison. Do you have a complete discharge time series at constant 2.16 W and nominal ambient temperature of 25 °C? If no record matches those conditions, a list of the power profiles and temperatures you have measured would help us decide whether another published record is relevant.
+
+For a candidate dataset, could you share the file or a stable link, specimen and datasheet revision, conditioning and state of health, terminal boundary, cutoff, time and voltage/current or power, uncertainty or replicate information, and terms for computational reuse? We are requesting existing records only.
+
+Thank you.

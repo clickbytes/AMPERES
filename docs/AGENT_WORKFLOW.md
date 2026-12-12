@@ -42,6 +42,7 @@ Only dispatch tasks covered by the frozen protocol. In a source-only screen B ma
 
 The [draft reference model](REFERENCE_MODEL_DRAFT.md) specifies the boundaries, analytic controls and requirements for held-out validation.
 The [draft trace contract](TRACE_VALIDATION_DRAFT.md) describes the input records, specimen-level split and independent scoring.
+The [reference evidence handoff](REFERENCE_EVIDENCE_HANDOFF.md) lists the unresolved fields to request from each data holder.
 
 Start from the [original screen](../experiments/R03/I-0004/PROTOCOL.md), [M35A follow-up](../experiments/R03/I-0005/RESULT.md) and [service contract](BENCHMARK.md). The next screen needs a new source lead or search strategy. Record the added coverage before searching.
 
