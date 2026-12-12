@@ -1,0 +1,85 @@
+{
+  "comparison": {
+    "first": {
+      "controls": 18,
+      "max_errors": {
+        "gain": 4.897312841288832e-13,
+        "high": 5.229150445984487e-14,
+        "k_s": 3.610523750126674e-13,
+        "low": 5.262457136723242e-14,
+        "net": 5.229150445984487e-14,
+        "passive": 2.7755575615628914e-17
+      },
+      "pairs": 12
+    },
+    "repeat": {
+      "controls": 18,
+      "max_errors": {
+        "gain": 4.897312841288832e-13,
+        "high": 5.229150445984487e-14,
+        "k_s": 3.610523750126674e-13,
+        "low": 5.262457136723242e-14,
+        "net": 5.229150445984487e-14,
+        "passive": 2.7755575615628914e-17
+      },
+      "pairs": 12
+    }
+  },
+  "identical": true,
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "revision": "4979bd9cf490b37bb7cc73ffdb5ce4eb6608bf21",
+  "runs": {
+    "first": {
+      "analytic": {
+        "command": "python analytic.py",
+        "exit": 0,
+        "stderr": "0dee5f62c60e64ff9f4bc10bf6d63f08a3b49f1ae09b344dca762f915666e170",
+        "stdout": "2e7d39479538aa4481a2023d5969e9b8c31d5c7e16d3e03ab797d3d13a06ef64",
+        "utc": "2026-12-12T10:14:19.825166+00:00"
+      },
+      "controls": {
+        "command": "python controls.py",
+        "exit": 0,
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "74aee1b97bc893b1f58a4c3e513583aa1b0df9f279e581b1a2d2572f45fc5c8a",
+        "utc": "2026-12-12T10:14:21.485786+00:00"
+      },
+      "numeric": {
+        "command": "python numeric.py",
+        "exit": 0,
+        "stderr": "c7ce4aac8202655ce6ffdf76d2cf557f50e7f438268811b9d9d2a203bdb0d4ac",
+        "stdout": "2fbd264e0bca9368bfafb70de6eedc8c6c76281a38af5e368d6aceeb81b82ad2",
+        "utc": "2026-12-12T10:14:19.853146+00:00"
+      }
+    },
+    "repeat": {
+      "analytic": {
+        "command": "python analytic.py",
+        "exit": 0,
+        "stderr": "0dee5f62c60e64ff9f4bc10bf6d63f08a3b49f1ae09b344dca762f915666e170",
+        "stdout": "2e7d39479538aa4481a2023d5969e9b8c31d5c7e16d3e03ab797d3d13a06ef64",
+        "utc": "2026-12-12T10:14:21.520664+00:00"
+      },
+      "controls": {
+        "command": "python controls.py",
+        "exit": 0,
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "74aee1b97bc893b1f58a4c3e513583aa1b0df9f279e581b1a2d2572f45fc5c8a",
+        "utc": "2026-12-12T10:14:23.178803+00:00"
+      },
+      "numeric": {
+        "command": "python numeric.py",
+        "exit": 0,
+        "stderr": "c7ce4aac8202655ce6ffdf76d2cf557f50e7f438268811b9d9d2a203bdb0d4ac",
+        "stdout": "2fbd264e0bca9368bfafb70de6eedc8c6c76281a38af5e368d6aceeb81b82ad2",
+        "utc": "2026-12-12T10:14:21.548618+00:00"
+      }
+    }
+  },
+  "seal_sha256": "3f5852df8cc4ee6c3adc55f3443314f479efcaf34382c2f1fb0ab7419267575e",
+  "system": [
+    "Windows",
+    "10",
+    "AMD64"
+  ]
+}
