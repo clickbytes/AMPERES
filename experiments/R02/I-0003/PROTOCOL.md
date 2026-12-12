@@ -1,0 +1,25 @@
+# R02 · I-0003 · Frozen test of a first-order retention and release bound
+
+2026-12-12 UTC, before implementation or calculation. Q-0003. Parent f551f7d771b6338645b8a5916592181546b15518. CPU, Python standard library, deterministic, no random seed, no external retrieval. All inputs are here. Git blob SHA-1 IDs at parent for interpretation are docs/PHYSICS.md 401643b3dc3094a9a4e22f3a31ece5982fe86cd4, docs/SIMULATION.md 581c803a5d566b83dcb3657a3dca6bb0dd39a744, docs/BENCHMARK.md d382bd5d4d183f8e7c6cfc4773c0a26e360455be and experiments/R01/I-0002/RESULT.md e8649a9fa2a0c5711a4ec6fff0fe9e58cfb28bd1. Record SHA-256 for protocol and all implementations before running.
+
+## Hypotheses and estimand
+
+For a fixed inventory with initial reversible work W0 > 0 J, assume homogeneous first-order survival during a hold h with leakage rate k, followed by a delivery window d with useful depletion rate g k. k ≥ 0 in s⁻¹, g ≥ 1 dimensionless. During discharge neglect all other losses and collect every released joule ideally. Unused inventory yields no late credit. Subtract switching, reset and auxiliary work c W0 once, apart from initial charging. The fraction of initial work delivered net is bounded above by
+
+`f(k,h,d,g,c) = exp(-k h) (1 - exp(-g k d)) - c`.
+
+This is a finite-window upper envelope for this specified class. It is not efficiency at the charger, a constant-power guarantee, proof of a physical switch or an equilibrium kinetic law. g=1 ties the two effective rates. Conventional cells need not satisfy this relation. H0: some tied rate reaches the target for a hold of at least one discharge window. H1 prediction: none does in this model, and the minimum ratio rises with hold length and switching cost. H2: disagreement or nonconvergence precludes a numerical conclusion.
+
+## All cases and outputs
+
+Use d=3600 s. Cartesian product h/d in [1,24,168,720], c in [0,0.05,0.15], target T=0.80. No fitted values. Report the maximum over k for g=1 at the row cost, the least continuous g attaining the target after optimization over k, the optimizing k at that g and the resulting f. For the actual passive comparator use c=0. For a fixed installed k interval [0.9 k*, 1.1 k*] at the row's nominal minimum g, and c in [c, c+0.01], report the minimum and maximum f over this rectangle and classify. These ranges are synthetic uncertainty challenges, without probabilities. No reoptimization of g or installed design within the rectangle. Check the critical point when computing the maximum.
+
+Both implementations write JSON to stdout only, an array of 12 objects ordered by increasing h/d then c with keys ratio, cost, passive, gain, k_s, net, low, high, verdict. For verdict use excluded if high < T - 1e-9, robust if low >= T + 1e-9, else unresolved. This guard band is for comparison only. No classification from an unverified heuristic extremum. Unknown inputs or unconverged bounds remain unknown. Preserve algorithm details, residuals, iteration caps and failure signals in code. Reject nonfinite or missing results.
+
+## Independent checks
+
+One analyst derives the analytic optimum and proves coverage for all k and monotonicity in g, then uses a bracketed root for g. Another independently maximizes the original objective numerically without the analytic optimum, searches g, and verifies interval extrema. Neither sees the other's implementation or results before submission. A third reviewer derives dimensional, material, charge, thermodynamic and kinetic controls independently. Use a separate abstract one-electron reaction X + Y⁺ ⇌ X⁺ + Y with X and Y different conserved cores. Include an unbalanced core mutation and a charge-only mutation. Test J versus W, counted work versus the free energy cap at fixed temperature and pressure, nonnegative full-cycle dissipation for a single bath, equilibrium forward/reverse rate ratio at ΔG/(RT)=ln 2 with equal standard-state factors, and s versus h consistency. Require a positive and a violating example in every category and explicit expected judgments. Keep complete control labels and code separate from the blind optimization authors.
+
+## Acceptance and failure handling
+
+Commit the three scripts and coordinator harness before any calculation. From this directory use `python analytic.py`, `python numeric.py`, `python controls.py` via a capture harness. Save each stdout, stderr, status, environment, solver diagnostics and digests, including failed cases. Repeat once and require deterministic results. Controls must pass all preregistered checks and manual independent review. Require all twelve rows in both tables, exact case keys and verdict agreement, absolute error ≤ 1e-9 between methods on passive, net, low and high and from net to T, relative error ≤ 1e-7 for gain and ≤ 1e-5 for k_s. Denominators are analytic results. Require positive rates, g ≥ 1, ordered bounds, convergence and no omitted rows. Any failure blocks this iteration. No post-result threshold changes. Independent review must assess model assumptions and the proof, and cannot infer a bound for unrestricted matter. This pilot addresses R02 for this class only. No materials ranking or performance claim.
