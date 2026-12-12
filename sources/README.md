@@ -1,0 +1,15 @@
+# Source register
+
+Initial scoping only. Reading levels refer to material actually inspected, not the availability of full text. See R00 for formal audit.
+
+- [S-0001](S-0001.md): Molicel INR-18650-P30B — extract
+- [S-0002](S-0002.md): Nguyen et al., Science 392, eaec6413 (2026) — abstract
+- [S-0003](S-0003.md): Status and challenges for MOST-based devices (2022) — extract
+- [S-0004](S-0004.md): State-of-the-art and challenges towards a MOST energy storage device (2024) — extract
+- [S-0005](S-0005.md): Hybridizing Energy Conversion and Storage in a Mechanical-to-Electrochemical Process for Self-Charging Power Cell (2012) — abstract
+- [S-0006](S-0006.md): Redox targeting of energy materials (2021) — extract
+- [S-0007](S-0007.md): O'Kane et al., Lithium-ion battery degradation: how to model it (2022) — abstract
+- [S-0008](S-0008.md): Parametrization of physics-based battery models from input–output data (2022) — abstract
+- [S-0009](S-0009.md): Argonne BatPaC — extract
+- [S-0010](S-0010.md): USGS Mineral Commodity Summaries 2026 — extract
+- [S-0011](S-0011.md): IEA Global Critical Minerals Outlook 2026 — extract

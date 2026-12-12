@@ -1,0 +1,87 @@
+{
+  "schema": "amperes-dependencies/1",
+  "initialization": "selective only; no recursive checkout",
+  "dependencies": [
+    {
+      "name": "research-boilerplate",
+      "path": "related/research-boilerplate",
+      "url": "https://github.com/clickbytes/research-boilerplate.git",
+      "commit": "6a4b5c47813bae2562486289996d2f348b4a77fe",
+      "role": "record discipline; reference only",
+      "first_stage": "R00",
+      "required_at_bootstrap": false
+    },
+    {
+      "name": "PRISM",
+      "path": "related/PRISM",
+      "url": "https://github.com/clickbytes/PRISM.git",
+      "commit": "0e1f9429df6359a77e59238c7598cd3512f067af",
+      "role": "identifiability and experiment design; synthetic evidence only",
+      "first_stage": "R02",
+      "required_at_bootstrap": false
+    },
+    {
+      "name": "SEED-G",
+      "path": "related/SEED-G",
+      "url": "https://github.com/clickbytes/SEED-G.git",
+      "commit": "c0584e7f0e127f667127c2bdbb1712d8582d86e6",
+      "role": "typed dependencies and independent inputs; draft",
+      "first_stage": "R02",
+      "required_at_bootstrap": false
+    },
+    {
+      "name": "FRACTALS",
+      "path": "related/FRACTALS",
+      "url": "https://github.com/clickbytes/FRACTALS.git",
+      "commit": "f59bb59a7b71c535f92929d85f6b4ef9fb8d7293",
+      "role": "conservation-aware scale interfaces; specification, not validated solver",
+      "first_stage": "R07",
+      "required_at_bootstrap": false
+    },
+    {
+      "name": "MATTER",
+      "path": "related/MATTER",
+      "url": "https://github.com/clickbytes/MATTER.git",
+      "commit": "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
+      "role": "context and source lineage; no electrochemical solver",
+      "first_stage": "R01",
+      "required_at_bootstrap": false
+    },
+    {
+      "name": "origins-of-organization",
+      "path": "related/origins-of-organization",
+      "url": "https://github.com/clickbytes/origins-of-organization.git",
+      "commit": "d70736dcb35847bbc6f27a1c825be9a5d55b1ef1",
+      "role": "transport and path dependence concepts; conditional reuse",
+      "first_stage": "R07",
+      "required_at_bootstrap": false
+    },
+    {
+      "name": "TRUTH",
+      "path": "related/TRUTH",
+      "url": "https://github.com/clickbytes/TRUTH.git",
+      "commit": "fd136de73c56f5c652c0d8c9f3189bf4a91003b5",
+      "role": "measurement and independent controls; not battery validation",
+      "first_stage": "R10",
+      "required_at_bootstrap": false
+    },
+    {
+      "name": "ASAP",
+      "path": "related/ASAP",
+      "url": "https://github.com/clickbytes/ASAP.git",
+      "commit": "6d6c13436f10b9c886d2e9b2012d045adb5c9be1",
+      "role": "measurement distortion and observation model",
+      "first_stage": "R10",
+      "required_at_bootstrap": false
+    },
+    {
+      "name": "MOSAIC",
+      "path": "related/MOSAIC",
+      "url": "https://github.com/clickbytes/MOSAIC.git",
+      "commit": "f60a9ca472b1fc8933517e81327eaaad5b92ad79",
+      "role": "partition and integration tradeoff methodology; synthetic hardware pilot",
+      "first_stage": "R08",
+      "required_at_bootstrap": false
+    }
+  ]
+}

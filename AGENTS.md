@@ -1,0 +1,16 @@
+# Agent and contributor contract
+
+Start with STATUS.md, HYPOTHESIS.md, ROADMAP.md, research/graph.json and the active experiment protocol. Check git status and HEAD; preserve existing contributions. Read only the pinned dependency files relevant to the task. This is an adapted research-boilerplate scaffold; no claim that its full build/release tooling is installed.
+
+1. Select the first dependency-ready planned stage. If blocked, record the missing data or decision and choose another ready bounded task. Reserve record IDs before parallel changes.
+2. Write an immutable protocol/prediction before seeing results. Specify competing hypotheses, inclusion criteria, units, assumptions, source versions, input hashes, commands, seed, independent comparator, expected failure modes and acceptance thresholds. Mark draft until frozen.
+3. Execute only approved computational work; no hazardous physical experiments. Preserve raw outputs, environment, solver convergence and failed cases. Report both successes and nulls. Never change thresholds after seeing results; new protocol means a new iteration.
+4. Evidence append-only. Claims retain their exact statement, status changes only with evidence. New statement = new claim. Unknown ≠ zero; model ≠ observation; thermal energy ≠ electrical work; nominal rating ≠ matched measurement. No novel physics by assumption. Report evidence levels and reading levels (fulltext, extract, abstract, secondary, not read).
+5. Update question, claim, task, decision, source and iteration records; update STATUS and graph only after evidence and review. For every stage report what works, what does not, gaps, progress accepted/12, next highest-priority task and limitations. Do not inflate progress for documentation.
+6. Scope: AMPERES only. Do not mutate sibling repositories or recurse submodules. Review licenses before vendoring. Use main for authorized bootstrap and repository coordination; future scientific iterations should freeze protocol in its own commit and maintain traceable reviewed changes. Do not publish a release or assert a scientific priority without evidence and owner authorization.
+7. Before a change, check source links, unit/dimension consistency, graph DAG, all record IDs and dependency pins. No force pushes, no secrets. Prefer minimal coherent commits; if source has moved, inspect before retrying. Any generated file must be regenerated from its sources once generation is implemented.
+
+Claim records: ID, title, type (assumption/conjecture/computation/observation/theorem), status (assumed/open/computed/reported/checked/derived/refuted/withdrawn), novelty (known/reformulation/unknown), statement, scope, sources, assumptions, evidence, alternatives, falsifier. Questions contain what closes them and dependencies. Decisions dated and immutable. Source records specify level actually read and what is not supported. Iterations separate prediction, method, result, decision and next task. Follow upstream research-boilerplate when its engine is explicitly adopted.
+
+## First task
+Run R00 as specified. Check the nearest redox/configurational and energy-storage cycle literature and patent claims. If a direction is duplicated, cite and stop/narrow, not rename. No material ranking until the state graph and reference controls are valid.

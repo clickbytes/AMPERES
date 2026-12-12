@@ -1,0 +1,27 @@
+[submodule "related/research-boilerplate"]
+	path = related/research-boilerplate
+	url = https://github.com/clickbytes/research-boilerplate.git
+[submodule "related/PRISM"]
+	path = related/PRISM
+	url = https://github.com/clickbytes/PRISM.git
+[submodule "related/SEED-G"]
+	path = related/SEED-G
+	url = https://github.com/clickbytes/SEED-G.git
+[submodule "related/FRACTALS"]
+	path = related/FRACTALS
+	url = https://github.com/clickbytes/FRACTALS.git
+[submodule "related/MATTER"]
+	path = related/MATTER
+	url = https://github.com/clickbytes/MATTER.git
+[submodule "related/origins-of-organization"]
+	path = related/origins-of-organization
+	url = https://github.com/clickbytes/origins-of-organization.git
+[submodule "related/TRUTH"]
+	path = related/TRUTH
+	url = https://github.com/clickbytes/TRUTH.git
+[submodule "related/ASAP"]
+	path = related/ASAP
+	url = https://github.com/clickbytes/ASAP.git
+[submodule "related/MOSAIC"]
+	path = related/MOSAIC
+	url = https://github.com/clickbytes/MOSAIC.git

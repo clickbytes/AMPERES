@@ -1,0 +1,143 @@
+{
+  "schema": "amperes-research-graph/1",
+  "status": "planned",
+  "stages": [
+    {
+      "id": "R00",
+      "title": "Prior-art and patent audit",
+      "depends_on": [],
+      "acceptance": "Search logs, comparison matrix, source records; narrow at least one testable unresolved question or stop novelty branch.",
+      "status": "planned"
+    },
+    {
+      "id": "R01",
+      "title": "State, reservoir and property atlas",
+      "depends_on": [
+        "R00"
+      ],
+      "acceptance": "Versioned schema and at least one sourced example per admitted mechanism; units, context, external ports and unknowns explicit.",
+      "status": "planned"
+    },
+    {
+      "id": "R02",
+      "title": "Physics and achievable-property bounds",
+      "depends_on": [
+        "R01"
+      ],
+      "acceptance": "Independent dimensional, stoichiometric, charge, thermodynamic and kinetic checks; counterexample suite and uncertainty rules.",
+      "status": "planned"
+    },
+    {
+      "id": "R03",
+      "title": "Reference reconstruction",
+      "depends_on": [
+        "R02"
+      ],
+      "acceptance": "Reproduce analytic controls and measured benchmark curves within frozen tolerances; high-energy and alternative controls included.",
+      "status": "planned"
+    },
+    {
+      "id": "R04",
+      "title": "Graph generation and counterfactual optimization",
+      "depends_on": [
+        "R02",
+        "R03"
+      ],
+      "acceptance": "Enumerate bounded cycle classes; compare exact oracle and conventional optimizers, no duplicate paths or hidden reservoirs.",
+      "status": "planned"
+    },
+    {
+      "id": "R05",
+      "title": "Physical exclusion and ranking",
+      "depends_on": [
+        "R04"
+      ],
+      "acceptance": "Certify bounded infeasibility or retain uncertain cases; report sensitivity, necessary property changes and assumptions.",
+      "status": "planned"
+    },
+    {
+      "id": "R06",
+      "title": "Materials realization",
+      "depends_on": [
+        "R05"
+      ],
+      "acceptance": "Candidate species and transitions with sourced structure, joint parameter ranges, feasible synthesis evidence or explicit unknown.",
+      "status": "planned"
+    },
+    {
+      "id": "R07",
+      "title": "Kinetic and multiscale validation",
+      "depends_on": [
+        "R06"
+      ],
+      "acceptance": "Converged or bounded free energies, rates, retention, transport and side reactions against independent controls.",
+      "status": "planned"
+    },
+    {
+      "id": "R08",
+      "title": "Complete device and production model",
+      "depends_on": [
+        "R07"
+      ],
+      "acceptance": "Closed mass/volume ledger, converter, duty cycle, BOM, process yield, lifecycle and supply scenarios.",
+      "status": "planned"
+    },
+    {
+      "id": "R09",
+      "title": "Safety-gated Pareto comparison",
+      "depends_on": [
+        "R08"
+      ],
+      "acceptance": "Matched geometry and service; uncertainty-aware frontier; reject unsafe, segregate unqualified and external-resource candidates.",
+      "status": "planned"
+    },
+    {
+      "id": "R10",
+      "title": "Independent replication and novelty recheck",
+      "depends_on": [
+        "R09"
+      ],
+      "acceptance": "Independent solver or held-out empirical evidence, repeated literature/patent audit, reproducibility packet.",
+      "status": "planned"
+    },
+    {
+      "id": "R11",
+      "title": "Laboratory validation proposal or closure",
+      "depends_on": [
+        "R10"
+      ],
+      "acceptance": "Qualified-lab review and high-level measurement plan with stop conditions, or documented negative result; no physical work implied.",
+      "status": "planned"
+    }
+  ],
+  "branches": [
+    {
+      "id": "H1",
+      "title": "Redox-coupled configurational cycle"
+    },
+    {
+      "id": "H2",
+      "title": "Multi-state gated cycle"
+    },
+    {
+      "id": "H3",
+      "title": "Mechanochemical coupling"
+    },
+    {
+      "id": "H4",
+      "title": "Controlled metastability"
+    },
+    {
+      "id": "H5",
+      "title": "Reconfigurable device"
+    },
+    {
+      "id": "H6",
+      "title": "Conventional or nonchemical controls"
+    }
+  ],
+  "rules": {
+    "acceptance": "Independent review, frozen protocol, raw outputs and decision required; no stage accepted merely by documentation.",
+    "stop": "If no discriminating gap remains, close or narrow the candidate, retaining negative evidence."
+  }
+}

@@ -1,0 +1,11 @@
+# Safety and qualification policy
+
+AMPERES is computational/documentation research. No home-built, high-energy, high-pressure, reactive-metal or hazardous-material cell construction instructions. Real synthesis, abuse tests and device integration require qualified personnel, facility controls, applicable regulations and independent hazard review. The repository does not certify anything.
+
+Safety is a mandatory non-compensatory gate. A candidate is rejected (known unacceptable risk), unqualified (missing evidence), or qualified only for the precise evaluated context (independent evidence). Never assign an arbitrary safety percentage, infer safety from natural abundance, or allow higher energy/cost benefit to erase a hazard.
+
+Hazard register: material toxicity and exposure, flammability, reactivity and incompatibility, short circuit and electrical shock, stored mechanical pressure/strain and rupture, thermal runaway, gas release and pressure, decomposition/side products, transport and environmental contamination, failure propagation, control malfunction, ageing, recycling/disposal. For each: initiating condition, mechanism, consequences, uncertainty, detection, prevention/containment, applicable test or source, residual risk, independent reviewer, decision. Compare all classes at matched energy and geometry.
+
+Screen at conceptual stage with published hazard records and material safety information; carry uncertainties and conservative bounds. Model operating envelopes, energy and heat release bounds and fault scenarios before physical validation. Do not design tests to maximize destructive effects; only define professional validation objectives. Unknown hazards block deployment qualification, not exploratory mathematical study.
+
+Standards queue (confirm editions, jurisdiction and applicability in R00/R09): IEC 62133-2 for applicable portable secondary lithium cells, IEC 62619 for applicable industrial secondary lithium cells, UN Manual of Tests and Criteria section 38.3 for relevant transport, and applicable local chemical/environmental/occupational rules. Non-lithium and nonchemical architectures may need different standards. Neither publication nor simulation is conformity evidence. Independent lab determines required testing and safe handling. Keep transport, product safety, occupational safety and lifecycle risks separate.
