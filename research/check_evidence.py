@@ -547,6 +547,199 @@ def check_hydra():
     print("I-0018 partial lineage and I-0020 bounded footer logs verified. Two candidate groups only.")
 
 
+def paired_reports(iteration, frozen, sealed, archived, *, witness=False):
+    root = ROOT / "experiments/R03" / iteration
+    programs = ("decode.py", "range_reader.py", "repeat.py") if witness else ("primary.py", "repeat.py")
+    inputs, manifest = sealed_archive(root, frozen, sealed, archived, programs)
+    commands = manifest["commands" if witness else "runs"]
+    require(set(commands) == {"primary", "repeat"} and manifest["python"], f"{iteration} commands")
+    reports = []
+    for lane, script in (("primary", programs[0]), ("repeat", "repeat.py")):
+        command = commands[lane]
+        args = ["-B", script] + (["<temporary-witness>"] if witness else [])
+        require(command["exit"] == 0 and command["args"] == args, f"{iteration} {lane} execution")
+        for ext in ("stdout", "stderr"):
+            name = f"{lane}.{ext}"
+            raw = archived_file(root / "runs" / name, archived)
+            require(digest(raw) == command["streams"][name], f"{iteration} {name} digest")
+            if ext == "stdout":
+                reports.append(json.loads(raw))
+            else:
+                require(not raw, f"{iteration} {lane} diagnostics")
+    if witness:
+        require(inputs["range_reader.py"] == (root.parent / "I-0020/range_reader.py").read_bytes(),
+                f"{iteration} changed range reader")
+    return manifest, *reports
+
+
+def hydra_reports(iteration, frozen, sealed, archived):
+    manifest, a, b = paired_reports(iteration, frozen, sealed, archived, witness=True)
+    # These are commitments to the discarded witness and range logs. The
+    # verifier neither reconstructs samples nor authenticates a whole file.
+    footer = read(ROOT / "experiments/R03/I-0020/runs/decode.stdout")
+    require(manifest["witness_sha256"] == a["witness_sha256"] == b["witness_sha256"]
+            and re.fullmatch("[0-9a-f]{64}", a["witness_sha256"])
+            and b["shared_decoder"] == "PyArrow" and manifest["python"] == a["python"]
+            and not a["errors"] and a["group"] == 0 and 0 < a["decoded_rows"] <= 1048576
+            and all(a[k] == footer[k] for k in ("python", "machine", "pyarrow", "url", "length", "specimen")),
+            f"{iteration} witness, environment or identity")
+    audit = a["audit"]
+    require(0 < len(audit) == a["requests"] <= 160
+            and sum(r["bytes"] for r in audit) == a["bytes_read"] <= 48 << 20
+            and audit[0]["start"] == footer["suffix"]["start"]
+            and audit[0]["end"] == a["length"] - 1
+            and audit[0]["sha256"] == a["suffix_sha256"] == footer["suffix"]["sha256"],
+            f"{iteration} range budget or suffix")
+    for number, request in enumerate(audit, 1):
+        start, end = request["start"], request["end"]
+        require(request["request"] == number and request["attempt"] == 1 and request["status"] == 206
+                and 0 <= start <= end < a["length"] and request["bytes"] == end - start + 1 <= 1 << 20
+                and request["content_range"] == f"bytes {start}-{end}/{a['length']}"
+                and request["range_sha256"] == request["sha256"]
+                and re.fullmatch("[0-9a-f]{64}", request["sha256"]),
+                f"{iteration} range {number}")
+    return manifest, a, b
+
+
+def check_hydra_samples():
+    _, a, b = hydra_reports("I-0021", "eac7387", "fe6259c", "eedc1e8")
+    identity = dict(dev_uid=240022, unit_id=6, chl_id=4, test_id=2818574758)
+    require(a["target"] == list(identity.values()) and a["stop"] == "witness_cap"
+            and a["selected_rows"] == b["selected_rows"] == 16383
+            and a["censored_after"] and b["censored_after"] and not a["censored_before"]
+            and not b["censored_before"] and a["eligibility"] == b["ambient"] == "unknown"
+            and not any((a["normalization_025P_verified"], b["normalization_verified"],
+                         b["A_verified"], b["B_verified"]))
+            and len(a["runs"]) == len(b["runs"]) == 18, "I-0021 coverage or eligibility")
+    exact = ("group", "Cycle [#]", "step_id", "step_type", "step_changecount", "count",
+             "start_row", "end_row", "start_ms", "end_ms", "start_step_s", "end_step_s",
+             "dt_min_ms", "dt_max_ms", "censored_before", "censored_after", "null_mask_sha256")
+    cursor = 345852
+    windows = []
+    for x, y in zip(a["runs"], b["runs"]):
+        require(all(x[k] == y[k] == value for k, value in identity.items())
+                and all(x[k] == y[k] for k in exact) and x["group"] == 0
+                and x["start_row"] == cursor and x["end_row"] == cursor + x["count"] - 1
+                and 29 <= x["step_id"] <= 32 and len(x["null_mask_sha256"]) == 15
+                and x["finite_electrical_rows"] == y["finite_triples"]
+                and x["stats"].keys() == y["stats"].keys() and len(x["stats"]) == 4,
+                f"I-0021 identity or masks at {cursor}")
+        values = [(x[k], y[k]) for k in ("max_abs_p_minus_vi", "max_abs_p_plus_vi")]
+        for name, stats in x["stats"].items():
+            other = y["stats"][name]
+            counts = ("finite", "null", "nonfinite")
+            require(sum(stats[k] for k in counts) == x["count"]
+                    and all(stats[k] == other[k] for k in counts), f"I-0021 counts: {name}")
+            values.extend((stats[k], other[k]) for k in ("min", "max", "mean"))
+        require(all(abs(v - ref) <= 1e-10 * max(1, abs(ref)) for v, ref in values),
+                f"I-0021 numerical summaries at {cursor}")
+        if x["step_id"] == 31 and x["count"] > 1:
+            windows.append(x)
+        cursor = x["end_row"] + 1
+    require(cursor == 362235 and [w["start_row"] for w in windows] == [349496, 356931],
+            "I-0021 step-31 intervals")
+
+    manifest, p, q = hydra_reports("I-0024", "6bfe222", "8ff8efe", "73d7665")
+    require(p["identity"] == dict(identity, step_id=31) and p["passed"] and q["passed"]
+            and manifest["agreement"] and all(manifest["checks"].values()), "I-0024 identity")
+    for source, x, y in zip(windows, p["windows"], q["windows"], strict=True):
+        require(all(source[k] == x[k] == y[k] for k in ("start_row", "end_row", "count"))
+                and source["count"] == 2889 and source["dt_min_ms"] == source["dt_max_ms"] == 1000
+                and source["start_step_s"] == 1 and source["end_step_s"] == 2889
+                and all(source[k] == y[k] for k in ("start_ms", "end_ms"))
+                and y["end_ms"] - y["start_ms"] == 2888000, "I-0024 source window alignment")
+        for row in (x, y):
+            utc = row["utc_Wh"]
+            require(row["status"] == "resolved" and row["passed"] and utc < 0 and row["delta_Wh"] < 0
+                    and row["utc_span_s"] == row["step_span_s"] == 2888
+                    and abs(utc - row["step_Wh"]) <= 1e-10
+                    and abs(abs(row["delta_Wh"]) - abs(utc)) / abs(utc) <= 0.005,
+                    "I-0024 clock or recorder consistency")
+        require(all(abs(x[k] - y[k]) <= 1e-10
+                    for k in ("utc_Wh", "step_Wh", "delta_Wh", "relative_mag_error")),
+                "I-0024 paired numerical summaries")
+    print("I-0021 and I-0024 witness digests, range logs, 18 runs and two partial windows verified.")
+
+
+def check_hydra_codebook():
+    root = ROOT / "experiments/R03/I-0022"
+    protocol = archived_protocol("R03", "I-0022", "PROTOCOL.md", "c65c7f0")
+    queries = re.findall(r"^- `([^`]+)`$", protocol, re.MULTILINE)
+    result = archived_file(root / "RESULT.md", "cfeada6", text=True).decode("utf-8")
+    seals = dict(re.findall(r"^\| \[[^]]+\]\(([^)]+)\) \| ([0-9a-f]{64}) \|$", result, re.MULTILINE))
+    codebook = "1f37003f104dc840f75ae6f93acd973493108472607507235f2af803d71d1a08"
+    require(len(queries) == 2 and len(seals) == 4 and codebook in result
+            and "outstanding B fields" in result, "I-0022 evidence scope")
+    urls = []
+    for lane in ("primary", "repeat"):
+        for filename in ("hits.csv", "sources.md"):
+            name = f"{lane}/{filename}"
+            raw = archived_file(root / name, "cfeada6", text=True)
+            require(digest(raw) == seals[name], f"I-0022 report hash: {name}")
+        notes = (root / lane / "sources.md").read_text(encoding="utf-8")
+        with (root / lane / "hits.csv").open(encoding="utf-8", newline="") as src:
+            rows = list(csv.DictReader(src))
+        require([(r["query"], r["rank"]) for r in rows] ==
+                [(queries[0], "1"), (queries[1], "1"), (queries[1], "2")]
+                and codebook in notes and "discharge_prate" in notes and "exhausted" in notes,
+                f"I-0022 query or codebook: {lane}")
+        urls.append([r["url"] for r in rows])
+    require(urls[0] == urls[1], "I-0022 ranked URLs")
+    print("I-0022 programme provenance verified. Numeric setpoint remains open.")
+
+
+def check_work_bounds():
+    _, reports = discharge_archive("I-0023", "9d1741f", "92e0194", "6bfe222")
+    expected = {"sparse": ("41.2", "45.2"), "noisy": ("41", "45.4"),
+                "bracket": ("41.2", "49.56"), "rectangle": ("38469.816", "39290.616")}
+    for report in reports.values():
+        rows = report["cases"]
+        require(report["passed"] and set(rows) == set(expected) | {"unknown", "inconsistent"},
+                "I-0023 cases")
+        for name, bounds in expected.items():
+            row = rows[name]
+            lo, hi = map(Fraction, bounds)
+            require(row["status"] == "bounded" and Fraction(row["lo_J"]) == lo
+                    and Fraction(row["hi_J"]) == hi and Fraction(row["width_J"]) == hi - lo,
+                    f"I-0023 work interval: {name}")
+        require(Fraction(rows["sparse"]["central_trapezoid_J"]) == Fraction("43.2"),
+                "I-0023 sampled central estimate")
+        for name, status in (("unknown", "abstain"), ("inconsistent", "inconsistent")):
+            row = rows[name]
+            require(row["status"] == status and row["reason"]
+                    and row["lo_J"] is row["hi_J"] is row["width_J"] is None,
+                    f"I-0023 missing or inconsistent evidence: {name}")
+    print("I-0023 sharp work intervals, inconsistency and abstention verified.")
+
+
+def check_sequential():
+    manifest, a, b = paired_reports("I-0025", "73d7665", "d0189d4", "4e6de2f")
+    require(manifest["agreement"] and a["passed"] and b["passed"]
+            and not any(manifest["differences"].values()), "I-0025 manifest")
+    costs = {"shared-005": "3/20", "shared-010": "9/50", "shared-015": None,
+             "independent-005": None, "narrow-005": "9/100"}
+    x, y = (indexed(r["scenarios"], "case", {(c,) for c in costs}) for r in (a, b))
+    actions = {"3/5", "9/10", "6/5"}
+    for case, cost in costs.items():
+        p, q = x[case,], y[case,]
+        require(p["one"].keys() == actions and p["pairs"].keys() ==
+                {f"{i},{j}" for i, j in product(actions, repeat=2)}
+                and p["one"] == q["one"] and p["pairs"] == q["pairs"]
+                and p["adaptive_cost"] == cost and p["adaptive_gain"] == "0"
+                and not q["adaptive_improves"] and
+                p["adaptive_early_possible"] == q["adaptive_early_possible"] == (case == "narrow-005"),
+                f"I-0025 guarantees or worst-case gain: {case}")
+        for policy in ("one", "fixed", "adaptive"):
+            require(all(p[policy + suffix] == q[policy + suffix]
+                        for suffix in ("_policy", "_cost", "_score")), f"I-0025 policy: {case}")
+        for i in actions:
+            for left, right in zip(p["adaptive_cells"][i], q["adaptive_cells"][i], strict=True):
+                require((Fraction(left["lo"]) + Fraction(left["hi"])) / 2 == Fraction(right["x"])
+                        and left["point"] == right["endpoint"] and left["second"] == right["second"],
+                        f"I-0025 adaptive cell: {case} {i}")
+    print("I-0025 projections and contingent decisions verified. No gain in the five synthetic cases.")
+
+
 def check_run(stage, protocol_revision, sealed_revision, files):
     folder = ROOT / "experiments" / stage / f"I-{int(stage[1:]) + 1:04d}"
     manifest = read(folder / "runs/manifest.json")
@@ -589,6 +782,10 @@ if __name__ == "__main__":
     check_passive_retry()
     check_architecture()
     check_hydra()
+    check_hydra_samples()
+    check_hydra_codebook()
+    check_work_bounds()
+    check_sequential()
     for script in ("research/simulation_plan.py", "experiments/R00/I-0001/assemble.py"):
         subprocess.run([sys.executable, "-B", script], cwd=ROOT, check=True)
     check_run("R01", "1019bcf", "486f193", ["check"])
