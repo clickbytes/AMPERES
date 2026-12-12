@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0051\predict_duration.py", line 114, in <module>
+    main()
+    ~~~~^^
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0051\predict_duration.py", line 110, in main
+    read(cell, process)
+    ~~~~^^^^^^^^^^^^^^^
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0051\predict_duration.py", line 82, in read
+    runner()
+    ~~~~~~^^
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0049\retry.py", line 72, in main
+    end = get(start, nasa["TOTAL"] - 1)
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0049\retry.py", line 64, in get
+    raise ValueError(f"Archive transport failed: {type(exc).__name__}") from None
+ValueError: Archive transport failed: URLError
