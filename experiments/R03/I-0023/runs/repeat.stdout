@@ -1,0 +1,89 @@
+{
+  "cases": {
+    "bracket": {
+      "hi_J": "1239/25",
+      "hi_cuts_s": [
+        "0",
+        "10",
+        "20",
+        "22"
+      ],
+      "lo_J": "206/5",
+      "lo_cuts_s": [
+        "0",
+        "10",
+        "20"
+      ],
+      "status": "bounded",
+      "width_J": "209/25"
+    },
+    "inconsistent": {
+      "hi_J": null,
+      "hi_cuts_s": null,
+      "lo_J": null,
+      "lo_cuts_s": null,
+      "reason": "lower constraint at 10 s exceeds upper propagated from 0 s",
+      "status": "inconsistent",
+      "width_J": null
+    },
+    "noisy": {
+      "hi_J": "227/5",
+      "hi_cuts_s": [
+        "0",
+        "10",
+        "20"
+      ],
+      "lo_J": "41",
+      "lo_cuts_s": [
+        "0",
+        "10",
+        "20"
+      ],
+      "status": "bounded",
+      "width_J": "22/5"
+    },
+    "rectangle": {
+      "hi_J": "4911327/125",
+      "hi_cuts_s": [
+        "0",
+        "18010"
+      ],
+      "lo_J": "4808727/125",
+      "lo_cuts_s": [
+        "0",
+        "17990"
+      ],
+      "status": "bounded",
+      "width_J": "4104/5"
+    },
+    "sparse": {
+      "central_trapezoid_J": "216/5",
+      "certifies_target": false,
+      "hi_J": "226/5",
+      "hi_cuts_s": [
+        "0",
+        "10",
+        "20"
+      ],
+      "lo_J": "206/5",
+      "lo_cuts_s": [
+        "0",
+        "10",
+        "20"
+      ],
+      "status": "bounded",
+      "width_J": "4"
+    },
+    "unknown": {
+      "hi_J": null,
+      "hi_cuts_s": null,
+      "lo_J": null,
+      "lo_cuts_s": null,
+      "reason": "unsupported between-sample guarantee or clock",
+      "status": "abstain",
+      "width_J": null
+    }
+  },
+  "failures": [],
+  "passed": true
+}
