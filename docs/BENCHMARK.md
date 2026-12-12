@@ -30,4 +30,6 @@ For balanced active electrode capacities qa and qc in mAh/g, q_pair=qa qc/(qa+qc
 These are arithmetic examples, not Molicel costs/life. Real cost includes degradation, charging, replacements, end of life, time discount if relevant, and uncertainty. Compare Pareto frontiers rather than one arbitrary weighted total.
 
 ## Validation
+The [draft reference model](REFERENCE_MODEL_DRAFT.md) specifies the cell and regulated-device boundaries, analytic controls and requirements for held-out validation.
+
 Prespecify tolerances from actual dataset uncertainty, repeat independent measurements or calibrate from published curves, identify protocol mismatch, test volume/mass closure and missing data, compare model versus measurement; no nominal-vs-measured mixing. Report conservative intervals and probability of dominance with sensitivity to reference choice. Data extraction scripts, versioned curves, instrument uncertainty, raw results and independent review are mandatory for a validated performance claim.
