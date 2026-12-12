@@ -1,7 +1,9 @@
 """Check the archived R00–R03 evidence from Git and disk without rerunning solvers."""
 
 import csv
+from fractions import Fraction
 from hashlib import sha256
+from itertools import product
 import json
 from pathlib import Path
 import re
@@ -215,31 +217,36 @@ def check_two_load():
     print("I-0008 sealed inputs, paired streams, 16 interior cases and 4 no-start controls verified")
 
 
-def discharge_archive(iteration, frozen, sealed, archived, failed=False):
-    root = ROOT / "experiments/R03" / iteration
+def sealed_archive(root, frozen, sealed, archived, programs):
+    archived_file(root / "RESULT.md", archived, text=True)
     hashes = json.loads(archived_file(root / "sealed.json", sealed))
-    require(set(hashes) == {"PROTOCOL.md", "capture.py", "primary.py", "repeat.py"},
-            f"{iteration} seal incomplete")
-    # All four inputs were sealed as LF, including the I-0013 protocol.
+    require(set(hashes) == {"PROTOCOL.md", "capture.py", *programs}, f"{root.name} seal incomplete")
     original_bytes(root / "PROTOCOL.md", frozen, hashes["PROTOCOL.md"])
     inputs = {name: original_bytes(root / name, sealed, sha) for name, sha in hashes.items()}
+    manifest = json.loads(archived_file(root / "runs/manifest.json", archived, text=True))
+    return inputs, manifest
+
+
+def discharge_archive(iteration, frozen, sealed, archived, *, stage="R03", failed_lane=None):
+    root = ROOT / "experiments" / stage / iteration
+    inputs, manifest = sealed_archive(root, frozen, sealed, archived, ("primary.py", "repeat.py"))
     runs = root / "runs"
-    manifest = json.loads(archived_file(runs / "manifest.json", archived, text=True))
-    require(manifest["passed"] is (not failed) and manifest["python"]
+    success = "computational_agreement" if iteration == "I-0017" else "passed"
+    require(manifest[success] is (failed_lane is None) and manifest["python"]
             and set(manifest["runs"]) == {"primary", "repeat"}, f"{iteration} manifest")
-    if not failed:
+    if iteration in ("I-0011", "I-0013"):
         require(manifest["checks"] and all(row and all(v is True for v in row.values())
                                            for row in manifest["checks"].values()),
                 f"{iteration} manifest checks")
     reports = {}
     for lane, record in manifest["runs"].items():
-        failure = failed and lane == "repeat"
-        status = "exit" if iteration == "I-0013" else "status"
+        failure = lane == failed_lane
+        status = "status" if iteration in ("I-0010", "I-0011") else "exit"
         require(record == {"args": ["-B", f"{lane}.py"], status: int(failure)},
                 f"{iteration} process record: {lane}")
         stdout = archived_file(runs / f"{lane}.stdout", archived)
         stderr = archived_file(runs / f"{lane}.stderr", archived)
-        if failure:
+        if failure and iteration == "I-0010":
             require(not stdout and stderr.rstrip().endswith(
                 b"TypeError: solve() missing 1 required positional argument: 'aux'"),
                 "I-0010 missing original failure")
@@ -250,7 +257,7 @@ def discharge_archive(iteration, frozen, sealed, archived, failed=False):
 
 
 def check_discharge_retry():
-    old, failed = discharge_archive("I-0010", "3e3a601", "7b709af", "57b45dc", failed=True)
+    old, failed = discharge_archive("I-0010", "3e3a601", "7b709af", "57b45dc", failed_lane="repeat")
     new, runs = discharge_archive("I-0011", "57b45dc", "425d0f3", "1380c10")
     require(old["capture.py"] == new["capture.py"] and old["primary.py"] == new["primary.py"]
             and failed["primary"] == runs["primary"]
@@ -290,20 +297,24 @@ def check_discharge_retry():
     print("I-0010 archived TypeError verified. I-0011 fixture correction and eight case pairs verified.")
 
 
+def lineage_screen(root, archived):
+    result = archived_file(root / "RESULT.md", archived, text=True).decode("utf-8")
+    seals = re.findall(r"^\| \[[^]]+\]\(([^)]+)\) \| ([0-9a-f]{64}) \|$", result, re.MULTILINE)
+    require([name for name, _ in seals] == ["primary/hits.csv", "primary/sources.md",
+                                             "repeat/sources.md"], f"{root.name} report set")
+    for name, sha in seals:
+        require(digest(archived_file(root / name, archived, text=True)) == sha,
+                f"{root.name} report hash: {name}")
+    with (root / "primary/hits.csv").open(encoding="utf-8", newline="") as src:
+        rows = list(csv.DictReader(src))
+    return result, [row["url"] for row in rows]
+
+
 def check_m1b_screen():
     root = ROOT / "experiments/R03/I-0012"
     protocol = archived_protocol("R03", "I-0012", "PROTOCOL.md", "17a8fcd")
     anchors = re.findall(r"^- `(https://[^`]+)`$", protocol, re.MULTILINE)
-    result = archived_file(root / "RESULT.md", "2b3a0e3", text=True).decode("utf-8")
-    seals = re.findall(r"^\| \[[^]]+\]\(([^)]+)\) \| ([0-9a-f]{64}) \|$", result, re.MULTILINE)
-    require([name for name, _ in seals] == ["primary/hits.csv", "primary/sources.md",
-                                             "repeat/sources.md"], "I-0012 report set")
-    for name, sha in seals:
-        require(digest(archived_file(root / name, "2b3a0e3", text=True)) == sha,
-                f"I-0012 report hash: {name}")
-    with (root / "primary/hits.csv").open(encoding="utf-8", newline="") as src:
-        rows = list(csv.DictReader(src))
-    urls = [row["url"] for row in rows]
+    result, urls = lineage_screen(root, "2b3a0e3")
     require(len(urls) == 9 and urls[:2] == anchors and urls[2] == anchors[1]
             and urls[5:7] == urls[7:] and len(set(urls)) == 6, "I-0012 primary access log")
     repeat = (root / "repeat/sources.md").read_text(encoding="utf-8")
@@ -355,6 +366,187 @@ def check_current_transfer():
     print("I-0013 sealed streams, current grid, power comparison, recovery and abstentions verified")
 
 
+def indexed(rows, fields, expected):
+    table = {tuple(row[k] for k in fields.split()): row for row in rows}
+    require(len(rows) == len(table) and table.keys() == expected, f"Coverage mismatch: {fields}")
+    return table
+
+
+def check_observation_choice():
+    _, lanes = discharge_archive("I-0014", "1aac6e8", "5082fd9", "526175f")
+    scenarios = set(product(("1/200", "3/100", "2/25"), ("0", "1/40", "1/10"), ("1", "8")))
+    actions = {(f"{z},{i}",) for z, i in product(("1/4", "1/2", "3/4"),
+                                               ("3/5", "9/10", "6/5", "3/2", "9/5"))}
+    actions.add(("abstain",))
+    tables = []
+    for data in lanes.values():
+        require(data["passed"] and all(data["checks"].values()), "I-0014 unit controls")
+        tables.append(indexed(data["scenarios"], "sigma epsilon lambda", scenarios))
+    improved = skipped = 0
+    for key, a in tables[0].items():
+        b = tables[1][key]
+        x, y = (indexed(row["actions"], "action", actions) for row in (a, b))
+        require(all(x[k][v] == y[k][v] for k in x for v in ("feasible", "guarantee", "cost", "score"))
+                and all(a[v] == b[v] for v in ("winner", "ties", "score", "fixed_score",
+                                               "optional_score", "regret", "fixed_regret")),
+                f"I-0014 method disagreement: {key}")
+        scores = {k[0]: Fraction(v["score"]) for k, v in x.items() if v["feasible"]}
+        best, fixed = max(scores.values()), scores["1/2,6/5"]
+        require(a["ties"] == [a["winner"]] == [k for k, v in scores.items() if v == best]
+                and Fraction(a["score"]) == best and Fraction(a["fixed_score"]) == fixed
+                and Fraction(a["optional_score"]) == max(0, fixed)
+                and Fraction(a["regret"]) == best - max(0, fixed)
+                and Fraction(a["fixed_regret"]) == best - fixed, f"I-0014 baseline: {key}")
+        improved += best > max(0, fixed)
+        skipped += a["winner"] == "abstain"
+    require((improved, skipped) == (4, 14), "I-0014 observation choices")
+    print("I-0014 exact observation scores verified across 18 synthetic scenarios")
+
+
+def check_passive_retry():
+    old, failed = discharge_archive("I-0015", "8332e72", "a5a5a63", "eff1613",
+                                    stage="R02", failed_lane="primary")
+    new, runs = discharge_archive("I-0016", "eff1613", "580cd26", "6ca8f12", stage="R02")
+    require(not failed["primary"]["passed"] and failed["primary"]["failures"] ==
+            [[["M", 0, 8, 0, "onset"], "no-start probe"]] and failed["repeat"] == runs["repeat"]
+            and failed["primary"]["cases"] == runs["primary"]["cases"]
+            and all(old[k] == new[k] for k in ("repeat.py", "capture.py"))
+            and old["primary.py"].replace(b"gap < 0 and t", b'(gap == 0 if row["scheme"] == "M" '
+                                          b'else gap < 0) and t') == new["primary.py"],
+            "I-0015 failure or I-0016 correction changed")
+    keys = set(product("TUMABC", (0, 0.25), (1, 0.5), (0, 0.1), ("grid",)))
+    keys.update((s, 0, 8, 0, "onset") for s in "TUMABC")
+    keys.add(("T", 0, 1, 0, "equality"))
+    a, b = (indexed(data["cases"], "scheme h_ratio p_ratio m probe", keys) for data in runs.values())
+    for key, x in a.items():
+        y = b[key]
+        require(x["full"] == y["full"] and abs(x["duration_s"] - y["duration_s"]) <= 0.1
+                and all(abs(sum(r[k] for k in ("out_J", "loss_J", "residual_J", "hold_loss_J",
+                                                "debit_J")) - 15552) <= 0.5 for r in (x, y)),
+                f"I-0016 service or ledger: {key}")
+        if key[-1] == "onset":
+            require(all(r["duration_s"] == r["out_J"] == r["loss_J"] == 0 and not r["full"]
+                        for r in (x, y)), "I-0016 onset")
+        elif key[-1] == "equality":
+            require(x["full"] and x["duration_s"] == 3600, "I-0016 deadline equality")
+        elif key[0] in "ABC":
+            require(a[("M", *key[1:])]["out_J"] >= x["out_J"], "I-0016 relaxed upper bound")
+    print("I-0015 onset failure retained. I-0016 corrected assertion and 55 pairs verified.")
+
+
+def check_architecture():
+    _, lanes = discharge_archive("I-0017", "92c3443", "c88b0a1", "33c502e", stage="R02")
+    p, r = lanes["primary"], lanes["repeat"]
+    require(p["computation_complete"] and r["arithmetic_ok"] and not r["passed"]
+            and not p["predictions_passed"] and p["failed_predictions"] ==
+            ["half_extended_excluded_by_gross_bound"]
+            and not r["predictions"]["expanded_excluded_by_gross_bound_1/2"],
+            "I-0017 failed gross prediction missing")
+    keys = {(h, l, b) for h in (0.25, 0.5) for l, b in ((1, 1), (4, 4), (1, 4), (1, 2))}
+    x, y = (indexed(t["cases"], "h_ratio l b", keys) for t in (p, r))
+    for k in keys:
+        for field, interval in (("upper", "upper"), ("full_margin", "margin")):
+            low, high = (Fraction(y[k][interval + suffix]) for suffix in ("_lo", "_hi"))
+            require(0 <= high - low <= Fraction(1, 10**8)
+                    and float(low) - 1e-12 <= x[k][field] <= float(high) + 1e-12,
+                    f"I-0017 rational enclosure: {k} {field}")
+        require(x[k]["strict_exclusion"] == y[k]["excluded"] == (k[1] == k[2])
+                and x[k]["witness"] == y[k]["witness"] == (k[0] == 0.25 and k[1] != k[2]),
+                f"I-0017 exclusion or witness: {k}")
+
+    _, lanes = discharge_archive("I-0019", "d429905", "4a9fac2", "8729904", stage="R02")
+    keys = {(v,) for v in ("0", "0.25", "0.5", "0.75", "1", "equality", "insufficient")}
+    x, y = (indexed(t["cases"], "case", keys) for t in lanes.values())
+    require(all(t["passed"] and t["extended_margin"] < 0 for t in lanes.values())
+            and lanes["repeat"]["survival_strict_upper"] == "5/8"
+            and abs(lanes["primary"]["extended_margin"] - lanes["repeat"]["extended_margin"]) <= 1e-6,
+            "I-0019 separate endpoint bound")
+    for k, row in x.items():
+        fine, coarse = y[k], y[k]["coarse"]
+        require(row["full"] == fine["full"] == coarse["full"] ==
+                (k[0] in ("0.25", "0.5", "0.75", "equality"))
+                and coarse["steps"] < fine["steps"] and abs(row["closure"]) <= 1e-10
+                and all(t["conservation"] <= 1e-10 and t["hypothetical"] != t["full"]
+                        for t in (fine, coarse))
+                and all(abs(t[v] - fine[v]) <= 1e-6 for t in (row, coarse)
+                        for v in ("low_end", "high_end", "margin")), f"I-0019 sharing: {k}")
+    print("I-0017 failed gross prediction preserved. I-0019 endpoint exclusion and sharing verified.")
+
+
+def check_hydra():
+    root = ROOT / "experiments/R03"
+    protocol = archived_protocol("R03", "I-0018", "PROTOCOL.md", "79c89f6")
+    result, urls = lineage_screen(root / "I-0018", "4a9fac2")
+    anchor = "https://lemonergy.com/data/ageing/hydra-mj1-2024/"
+    release = "https://zenodo.org/records/13318553"
+    name = "INR18650_MJ1_12.parquet"
+    file_url = f"{release}/files/{name}?download=1"
+    require(anchor in protocol and urls == [anchor, release, anchor + "manifest.json", release,
+            release + "/files/metadata.csv?download=1", file_url]
+            and "one inspection" in result and "eligibility unconfirmed" in result,
+            "I-0018 access scope or eligibility")
+    notes = (root / "I-0018/primary/sources.md").read_text(encoding="utf-8")
+    repeat = (root / "I-0018/repeat/sources.md").read_text(encoding="utf-8")
+    require("One focused retry returned inaccessible" in repeat and
+            all(v in notes and v in repeat for v in (name, "MJ1-028", "2818574758")),
+            "I-0018 incomplete specimen lineage")
+
+    folder = root / "I-0020"
+    _, manifest = sealed_archive(folder, "8729904", "68a56c3", "07dc0ba",
+                                 ("decode.py", "range_reader.py"))
+    streams = {n: archived_file(folder / "runs" / n, "07dc0ba")
+               for n in ("decode.stdout", "decode.stderr")}
+    require(manifest["exit"] == 0 and manifest["args"] == ["-B", "decode.py"]
+            and not streams["decode.stderr"] and manifest["streams"] ==
+            {n: digest(data) for n, data in streams.items()}, "I-0020 decoder streams")
+    report = json.loads(streams["decode.stdout"])
+    require(report["status"] == "potential" and not report["failures"]
+            and report["python"] == manifest["python"] and report["python"].startswith("3.14.7 ")
+            and report["machine"] == "AMD64" and report["pyarrow"] == "23.0.1"
+            and [report[k] for k in ("specimen", "device", "unit", "channel", "test", "steps")] ==
+            ["MJ1-028", 240022, 6, 4, 2818574758, [29, 32]], "I-0020 context")
+    # This capture used one suffix and one catalogue request. No full-file
+    # digest or independent decoding of the remote bytes can be inferred.
+    tail = report["suffix"]
+    request, = report["audit"]
+    require(report["url"] == file_url and report["length"] == 2953732921
+            and request["ETag"] is None and request["Last-Modified"] is None
+            and report["requests"] == request["attempt"] == 1 and request["status"] == 206
+            and request["content_range"] == "bytes 2953470777-2953732920/2953732921"
+            and request["start"] == tail["start"] == 2953470777
+            and request["end"] == tail["end_inclusive"] == 2953732920
+            and report["bytes_read"] == request["bytes"] == tail["bytes"] == 262144
+            and request["sha256"] == request["range_sha256"] == tail["sha256"]
+            and tail["sha256"] in notes, "I-0020 S-0191 suffix range or budget")
+    meta = report["metadata"]
+    api, = meta["audit"]
+    require(meta["url"] == "https://zenodo.org/api/records/13318553"
+            and api["attempt"] == 1 and api["status"] == 200 and 0 < api["bytes"] <= 1 << 20
+            and meta["record_id"] == 13318553 and meta["version"] == "1.0.0"
+            and meta["license_id"] == "cc-by-4.0" and len(meta["matches"]) == 1
+            and meta["matches"][0]["key"] == name and meta["matches"][0]["size"] == report["length"],
+            "I-0020 catalogue identity or budget")
+    footer = report["footer"]
+    fields = {"test_id", "step_id", "Time [datetime]", "Voltage [V]", "Current [A]",
+              "Power [W]", "Temperature [degC]"}
+    groups = footer["groups"]
+    require(footer["group_count"] == len(groups) == 2 and footer["possible_groups"] == [0, 1]
+            and len(footer["fields"]) == 17 and [g["rows"] for g in groups] == [67108864, 29923893]
+            and not footer["missing_or_nonunique_projection"] and footer["footer_bytes"] == 11449
+            and sum(g["rows"] for g in groups) == footer["rows"] == 97032757
+            and sum(g["compressed_bytes"] for g in groups) == footer["possible_compressed_bytes"]
+            == 913881560, "I-0020 footer coverage or projection total")
+    for i, g in enumerate(groups):
+        test, step = (g["statistics"][key] for key in ("test_id", "step_id"))
+        chunks = g["projection"]
+        require(g["index"] == i and not g["excluded_by"] and not g["uncertain_predicates"]
+                and test["min_raw"] == test["max_raw"] == report["test"]
+                and step["min_raw"] == 1 and step["max_raw"] == 32 and chunks.keys() == fields
+                and sum(c["compressed_bytes"] for c in chunks.values()) == g["compressed_bytes"],
+                f"I-0020 candidate group {i}")
+    print("I-0018 partial lineage and I-0020 bounded footer logs verified. Two candidate groups only.")
+
+
 def check_run(stage, protocol_revision, sealed_revision, files):
     folder = ROOT / "experiments" / stage / f"I-{int(stage[1:]) + 1:04d}"
     manifest = read(folder / "runs/manifest.json")
@@ -393,6 +585,10 @@ if __name__ == "__main__":
     check_discharge_retry()
     check_m1b_screen()
     check_current_transfer()
+    check_observation_choice()
+    check_passive_retry()
+    check_architecture()
+    check_hydra()
     for script in ("research/simulation_plan.py", "experiments/R00/I-0001/assemble.py"):
         subprocess.run([sys.executable, "-B", script], cwd=ROOT, check=True)
     check_run("R01", "1019bcf", "486f193", ["check"])
