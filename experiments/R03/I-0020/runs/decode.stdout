@@ -1,0 +1,289 @@
+{
+  "audit": [
+    {
+      "ETag": null,
+      "Last-Modified": null,
+      "attempt": 1,
+      "bytes": 262144,
+      "content_range": "bytes 2953470777-2953732920/2953732921",
+      "end": 2953732920,
+      "range_sha256": "c893ebaaf6e81c17311730260853e6f556bd8711b942d07811c727b2b4b96f68",
+      "request": 1,
+      "sha256": "c893ebaaf6e81c17311730260853e6f556bd8711b942d07811c727b2b4b96f68",
+      "start": 2953470777,
+      "status": 206
+    }
+  ],
+  "bytes_read": 262144,
+  "channel": 4,
+  "command": [
+    "decode.py"
+  ],
+  "device": 240022,
+  "failures": [],
+  "footer": {
+    "created_by": "parquet-cpp-arrow version 10.0.0",
+    "fields": [
+      {
+        "name": "dev_uid",
+        "type": "int64"
+      },
+      {
+        "name": "unit_id",
+        "type": "int64"
+      },
+      {
+        "name": "chl_id",
+        "type": "int64"
+      },
+      {
+        "name": "test_id",
+        "type": "int64"
+      },
+      {
+        "name": "seq_id",
+        "type": "int64"
+      },
+      {
+        "name": "step_type",
+        "type": "int32"
+      },
+      {
+        "name": "step_changecount",
+        "type": "int64"
+      },
+      {
+        "name": "Cycle [#]",
+        "type": "int32"
+      },
+      {
+        "name": "step_id",
+        "type": "int32"
+      },
+      {
+        "name": "Time [datetime]",
+        "type": "timestamp[ms, tz=UTC]"
+      },
+      {
+        "name": "StepTime [s]",
+        "type": "double"
+      },
+      {
+        "name": "Current [A]",
+        "type": "double"
+      },
+      {
+        "name": "Voltage [V]",
+        "type": "double"
+      },
+      {
+        "name": "Power [W]",
+        "type": "double"
+      },
+      {
+        "name": "Capacity [Ah]",
+        "type": "double"
+      },
+      {
+        "name": "Energy [Wh]",
+        "type": "double"
+      },
+      {
+        "name": "Temperature [degC]",
+        "type": "double"
+      }
+    ],
+    "footer_bytes": 11449,
+    "group_count": 2,
+    "groups": [
+      {
+        "compressed_bytes": 633607475,
+        "excluded_by": [],
+        "index": 0,
+        "projection": {
+          "Current [A]": {
+            "codec": "SNAPPY",
+            "compressed_bytes": 79006412
+          },
+          "Power [W]": {
+            "codec": "SNAPPY",
+            "compressed_bytes": 118056194
+          },
+          "Temperature [degC]": {
+            "codec": "SNAPPY",
+            "compressed_bytes": 35069555
+          },
+          "Time [datetime]": {
+            "codec": "SNAPPY",
+            "compressed_bytes": 336885164
+          },
+          "Voltage [V]": {
+            "codec": "SNAPPY",
+            "compressed_bytes": 64556114
+          },
+          "step_id": {
+            "codec": "SNAPPY",
+            "compressed_bytes": 32716
+          },
+          "test_id": {
+            "codec": "SNAPPY",
+            "compressed_bytes": 1320
+          }
+        },
+        "rows": 67108864,
+        "statistics": {
+          "StepTime [s]": {
+            "max_raw": 124255.0,
+            "min_raw": -0.0,
+            "null_count": 0,
+            "physical": "DOUBLE"
+          },
+          "Time [datetime]": {
+            "max_raw": 1678737436000,
+            "min_raw": 1610958119000,
+            "null_count": 0,
+            "physical": "INT64"
+          },
+          "step_id": {
+            "max_raw": 32,
+            "min_raw": 1,
+            "null_count": 0,
+            "physical": "INT32"
+          },
+          "test_id": {
+            "max_raw": 2818574758,
+            "min_raw": 2818574758,
+            "null_count": 0,
+            "physical": "INT64"
+          }
+        },
+        "uncertain_predicates": []
+      },
+      {
+        "compressed_bytes": 280274085,
+        "excluded_by": [],
+        "index": 1,
+        "projection": {
+          "Current [A]": {
+            "codec": "SNAPPY",
+            "compressed_bytes": 35821171
+          },
+          "Power [W]": {
+            "codec": "SNAPPY",
+            "compressed_bytes": 52837328
+          },
+          "Temperature [degC]": {
+            "codec": "SNAPPY",
+            "compressed_bytes": 15218902
+          },
+          "Time [datetime]": {
+            "codec": "SNAPPY",
+            "compressed_bytes": 150373777
+          },
+          "Voltage [V]": {
+            "codec": "SNAPPY",
+            "compressed_bytes": 26007748
+          },
+          "step_id": {
+            "codec": "SNAPPY",
+            "compressed_bytes": 14490
+          },
+          "test_id": {
+            "codec": "SNAPPY",
+            "compressed_bytes": 669
+          }
+        },
+        "rows": 29923893,
+        "statistics": {
+          "StepTime [s]": {
+            "max_raw": 118849.0,
+            "min_raw": -0.0,
+            "null_count": 0,
+            "physical": "DOUBLE"
+          },
+          "Time [datetime]": {
+            "max_raw": 1708651784000,
+            "min_raw": 1678737437000,
+            "null_count": 0,
+            "physical": "INT64"
+          },
+          "step_id": {
+            "max_raw": 32,
+            "min_raw": 1,
+            "null_count": 0,
+            "physical": "INT32"
+          },
+          "test_id": {
+            "max_raw": 2818574758,
+            "min_raw": 2818574758,
+            "null_count": 0,
+            "physical": "INT64"
+          }
+        },
+        "uncertain_predicates": []
+      }
+    ],
+    "missing_or_nonunique_projection": [],
+    "possible_compressed_bytes": 913881560,
+    "possible_groups": [
+      0,
+      1
+    ],
+    "projection_scope": "Named columns only, excluding request overhead. Ranges can overlap without a joint match. Units from labels only.",
+    "rows": 97032757
+  },
+  "length": 2953732921,
+  "machine": "AMD64",
+  "metadata": {
+    "audit": [
+      {
+        "attempt": 1,
+        "bytes": 13372,
+        "etag": "\"4\"",
+        "last_modified": null,
+        "sha256": "26589914ad6314aaa0fa50a10af2680c2c668a2013a70100754c96006e385c13",
+        "status": 200,
+        "utc": "2026-12-12T11:19:37.938580+00:00"
+      }
+    ],
+    "checks": {
+      "file": true,
+      "license": true,
+      "record": true,
+      "version": true
+    },
+    "doi": "10.5281/zenodo.13318553",
+    "files_count": 34,
+    "license_id": "cc-by-4.0",
+    "matches": [
+      {
+        "checksum": "md5:74387c917b531d40abf3bce3ab008429",
+        "key": "INR18650_MJ1_12.parquet",
+        "size": 2953732921
+      }
+    ],
+    "record_id": 13318553,
+    "status": "read",
+    "url": "https://zenodo.org/api/records/13318553",
+    "version": "1.0.0"
+  },
+  "pyarrow": "23.0.1",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "requests": 1,
+  "specimen": "MJ1-028",
+  "status": "potential",
+  "steps": [
+    29,
+    32
+  ],
+  "suffix": {
+    "bytes": 262144,
+    "end_inclusive": 2953732920,
+    "sha256": "c893ebaaf6e81c17311730260853e6f556bd8711b942d07811c727b2b4b96f68",
+    "start": 2953470777
+  },
+  "test": 2818574758,
+  "unit": 6,
+  "url": "https://zenodo.org/records/13318553/files/INR18650_MJ1_12.parquet?download=1",
+  "utc": "2026-12-12T11:19:37.519830+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "args": [
+    "-B",
+    "decode.py"
+  ],
+  "exit": 0,
+  "streams": {
+    "decode.stdout": "8d4e992d96c77ad57261852e13adfe5343dc9c3e6ee081cd8bf2907f6ad4a531",
+    "decode.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
