@@ -20,6 +20,7 @@ Progress is accepted stages / 12, separate from document coverage and branch act
 ## Decision graph
 
 The [agent workflow](docs/AGENT_WORKFLOW.md) assigns parallel tasks, independent checks and decisions for each iteration, starting with the R03 evidence gap.
+The [next research decisions](docs/NEXT_RESEARCH_DECISIONS.md) link the completed controls to choices about simulation, inference and adaptive measurement.
 
 The [simulation work graph](research/SIMULATION_PLAN.md) expands these dependencies into proposed tasks. The [method guide](docs/SIMULATION.md) explains the physical cycle, inverse problem and optional feedback test. The acceptance gates and denominator stay unchanged.
 ```mermaid
