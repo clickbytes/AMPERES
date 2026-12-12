@@ -1,3 +1,3 @@
 # Outstanding work
 
-T-0003 is active. Verify physics before evaluating real curves or selecting materials.
+T-0004 is active. Reconstruct controls before R04 or any candidate ranking.

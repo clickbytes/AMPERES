@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="510" viewBox="0 0 950 510" role="img">
+<title>Minimum discharge to leakage rate ratio for 80% net recovery</title>
+<desc>First-order model. Required rate ratios scale linearly with hold duration for each cost. Both axes are logarithmic.</desc>
+<rect width="950" height="510" rx="8" fill="#f8fafc"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#142d45" font-size="16">
+<text x="34" y="40" font-weight="700" font-size="24">How fast must discharge be relative to leakage?</text>
+<text x="34" y="70">80% net recovery in one hour · ideal collection · first-order model</text>
+<text x="34" y="111" font-weight="600">Minimum rate ratio</text>
+<path d="M119 418.0H653" stroke="#cdd8e1"/>
+<text x="103" y="423.0" text-anchor="end">10×</text>
+<path d="M119 347.0H653" stroke="#cdd8e1"/>
+<text x="103" y="352.0" text-anchor="end">100×</text>
+<path d="M119 276.0H653" stroke="#cdd8e1"/>
+<text x="103" y="281.0" text-anchor="end">1,000×</text>
+<path d="M119 205.0H653" stroke="#cdd8e1"/>
+<text x="103" y="210.0" text-anchor="end">10,000×</text>
+<path d="M119 134.0H653" stroke="#cdd8e1"/>
+<text x="103" y="139.0" text-anchor="end">100,000×</text>
+<path d="M119.0 134V418" stroke="#cdd8e1"/>
+<text x="119.0" y="446" text-anchor="middle">1 h</text>
+<path d="M376.9443603411685 134V418" stroke="#cdd8e1"/>
+<text x="376.9443603411685" y="446" text-anchor="middle">24 h</text>
+<path d="M534.8827010597417 134V418" stroke="#cdd8e1"/>
+<text x="534.8827010597417" y="446" text-anchor="middle">7 days</text>
+<path d="M653.0 134V418" stroke="#cdd8e1"/>
+<text x="653.0" y="446" text-anchor="middle">30 days</text>
+<text x="386" y="483" text-anchor="middle">Hold time · both axes logarithmic</text>
+<text x="698" y="111" font-weight="600">Cost / initial work</text>
+<polyline points="119.00,343.65 376.94,245.65 534.88,185.65 653.00,140.78" stroke="#9d3d11" stroke-width="3" stroke-dasharray="9 4" fill="none"/>
+<circle cx="119.00" cy="343.65" r="5" fill="#9d3d11"/>
+<circle cx="376.94" cy="245.65" r="5" fill="#9d3d11"/>
+<circle cx="534.88" cy="185.65" r="5" fill="#9d3d11"/>
+<circle cx="653.00" cy="140.78" r="5" fill="#9d3d11"/>
+<path d="M659 140.78L690 140.78" stroke="#9d3d11"/>
+<text fill="#9d3d11" x="698" y="145.78" font-weight="600">15% · 80,268× at 30 days</text>
+<polyline points="119.00,388.05 376.94,290.06 534.88,230.05 653.00,185.18" stroke="#4e489c" stroke-width="3" stroke-dasharray="4 3" fill="none"/>
+<circle cx="119.00" cy="388.05" r="5" fill="#4e489c"/>
+<circle cx="376.94" cy="290.06" r="5" fill="#4e489c"/>
+<circle cx="534.88" cy="230.05" r="5" fill="#4e489c"/>
+<circle cx="653.00" cy="185.18" r="5" fill="#4e489c"/>
+<path d="M659 185.18L690 180.18" stroke="#4e489c"/>
+<text fill="#4e489c" x="698" y="185.18" font-weight="600">5% · 19,017× at 30 days</text>
+<polyline points="119.00,400.90 376.94,302.91 534.88,242.90 653.00,198.03" stroke="#006755" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<circle cx="119.00" cy="400.90" r="5" fill="#006755"/>
+<circle cx="376.94" cy="302.91" r="5" fill="#006755"/>
+<circle cx="534.88" cy="242.90" r="5" fill="#006755"/>
+<circle cx="653.00" cy="198.03" r="5" fill="#006755"/>
+<path d="M659 198.03L690 211.03" stroke="#006755"/>
+<text fill="#006755" x="698" y="216.03" font-weight="600">0% · 12,536× at 30 days</text>
+</g>
+</svg>

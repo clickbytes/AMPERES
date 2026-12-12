@@ -29,7 +29,9 @@
         "R01"
       ],
       "acceptance": "Independent dimensional, stoichiometric, charge, thermodynamic and kinetic checks; counterexample suite and uncertainty rules.",
-      "status": "planned"
+      "status": "accepted",
+      "decision": "D-0005",
+      "iteration": "I-0003"
     },
     {
       "id": "R03",
