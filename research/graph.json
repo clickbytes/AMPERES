@@ -31,7 +31,9 @@
       "acceptance": "Independent dimensional, stoichiometric, charge, thermodynamic and kinetic checks; counterexample suite and uncertainty rules.",
       "status": "accepted",
       "decision": "D-0005",
-      "iteration": "I-0003"
+      "iteration": "I-0003",
+      "supporting_claims": ["C-0005", "C-0006"],
+      "supporting_iterations": ["I-0008", "I-0016", "I-0017", "I-0019"]
     },
     {
       "id": "R03",
@@ -43,7 +45,9 @@
       "status": "blocked",
       "decision": "D-0006",
       "iteration": "I-0004",
-      "follow_up": {"iteration": "I-0005", "decision": "D-0007"}
+      "follow_up": {"iteration": "I-0005", "decision": "D-0007"},
+      "supporting_claims": ["C-0004"],
+      "supporting_iterations": ["I-0006", "I-0009", "I-0011", "I-0012", "I-0013", "I-0014", "I-0018"]
     },
     {
       "id": "R04",
