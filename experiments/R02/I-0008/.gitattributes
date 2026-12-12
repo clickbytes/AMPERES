@@ -1,0 +1,5 @@
+PROTOCOL.md text eol=crlf whitespace=cr-at-eol
+*.py text eol=lf
+sealed.json text eol=lf
+runs/*.stdout -text whitespace=cr-at-eol
+runs/*.stderr -text whitespace=cr-at-eol

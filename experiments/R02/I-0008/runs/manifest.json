@@ -1,0 +1,23 @@
+{
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "executions": {
+    "primary": {
+      "args": [
+        "-B",
+        "primary.py"
+      ],
+      "status": 0
+    },
+    "repeat": {
+      "args": [
+        "-B",
+        "repeat.py"
+      ],
+      "status": 0
+    }
+  },
+  "max_error_duration_s": 6.548361852765083e-09,
+  "max_error_delivered_J": 1.414446160197258e-08,
+  "max_error_residual_J": 1.414446160197258e-08,
+  "passed": true
+}
