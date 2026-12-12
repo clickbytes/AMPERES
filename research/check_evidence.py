@@ -297,11 +297,13 @@ def check_discharge_retry():
     print("I-0010 archived TypeError verified. I-0011 fixture correction and eight case pairs verified.")
 
 
-def lineage_screen(root, archived):
+def lineage_screen(root, archived, *, repeat_log=False):
     result = archived_file(root / "RESULT.md", archived, text=True).decode("utf-8")
     seals = re.findall(r"^\| \[[^]]+\]\(([^)]+)\) \| ([0-9a-f]{64}) \|$", result, re.MULTILINE)
-    require([name for name, _ in seals] == ["primary/hits.csv", "primary/sources.md",
-                                             "repeat/sources.md"], f"{root.name} report set")
+    expected = ["primary/hits.csv", "primary/sources.md"]
+    if repeat_log:
+        expected.append("repeat/hits.csv")
+    require([name for name, _ in seals] == expected + ["repeat/sources.md"], f"{root.name} report set")
     for name, sha in seals:
         require(digest(archived_file(root / name, archived, text=True)) == sha,
                 f"{root.name} report hash: {name}")
@@ -740,6 +742,59 @@ def check_sequential():
     print("I-0025 projections and contingent decisions verified. No gain in the five synthetic cases.")
 
 
+def check_branching():
+    manifest, a, b = paired_reports("I-0026", "78eaddb", "874c898", "91a9c13")
+    cases = {"nominal", "touching", "held_out"}
+    require(manifest["agreement"] and a["passed"] and b["passed"]
+            and manifest["cases"] == dict.fromkeys(cases, True)
+            and set(a["cases"]) == set(b["cases"]) == cases, "I-0026 manifest")
+    ids = ("H00", "H01", "H10", "H11")
+    full = ",".join(ids)
+    for name in cases:
+        p, q = a["cases"][name], b["cases"][name]
+        nominal = name == "nominal"
+        parts = {"X": ["H00,H01", "H10,H11"], "Y": ["H00,H10,H11", "H01"],
+                 "Z": ["H00,H01,H10", "H11"]}
+        for action in ("XYZ" if name == "touching" else "" if nominal else "Z"):
+            parts[action] = sorted(parts[action] + [full])
+        # Restrict the full support sets to each nonempty prior and discard empty cells.
+        conditional = {}
+        for mask in range(1, 16):
+            prior = [h for i, h in enumerate(ids) if mask & (1 << i)]
+            conditional[",".join(prior)] = {
+                action: sorted({",".join(h for h in prior if h in cell.split(",")) for cell in cells} - {""})
+                for action, cells in parts.items()}
+        require(p["partitions"] == q["partitions"] == parts and
+                p["conditional_partitions"] == q["conditional"] == conditional, f"I-0026 supports {name}")
+        for r in (p, q):
+            require(r["fixed"] == {s: nominal and s == "XYZ" for s in ("X", "Y", "Z", "XY", "XZ", "YZ", "XYZ")}
+                    and r["adaptive_depth"] == (2 if nominal else None)
+                    and r["adaptive_root"] == ("X" if nominal else None)
+                    and r["adaptive_feasible"] == [False, False, nominal, nominal], f"I-0026 budgets {name}")
+        tree = {"action": "X", "branches": {
+            pair: {"action": action, "branches": {h: h for h in pair.split(",")}}
+            for pair, action in zip(parts["X"], "YZ")}} if nominal else None
+        require(p["adaptive_policy"] == tree and q["roots_by_budget"] ==
+                ([[], [], ["X"], list("XYZ")] if nominal else [[], [], [], []]), f"I-0026 tree {name}")
+    print("I-0026 nominal depth two verified. Both ambiguity controls remain unresolved.")
+
+
+def check_m1b_editions():
+    root = ROOT / "experiments/R03/I-0027"
+    protocol = archived_protocol("R03", "I-0027", "PROTOCOL.md", "484a15f")
+    result, urls = lineage_screen(root, "67ae8e4", repeat_log=True)
+    with (root / "repeat/hits.csv").open(encoding="utf-8", newline="") as src:
+        repeat = [row["url"] for row in csv.DictReader(src)]
+    require(urls[:3] == repeat[:3] and urls[0] in protocol and len(set(urls[:3])) == 3
+            and all(len(set(log)) <= 5 and all(log.count(u) <= 2 for u in log)
+                    for log in (urls, repeat)), "I-0027 anchors or retry bounds")
+    require("June 2021" in result and "18.50 × 65.15 mm and typical 1.2 Ah" in result
+            and "August 2018" in result and "18.40 × 65.15 mm and nominal 1.1 Ah" in result
+            and "300749-006" in result and "prevent transferring either dimensions or capacity to the UConn cohort" in result
+            and "R03 remains blocked" in result, "I-0027 edition or cohort scope")
+    print("I-0027 four report hashes and two bare-cell editions verified. No cohort transfer.")
+
+
 def check_run(stage, protocol_revision, sealed_revision, files):
     folder = ROOT / "experiments" / stage / f"I-{int(stage[1:]) + 1:04d}"
     manifest = read(folder / "runs/manifest.json")
@@ -786,6 +841,8 @@ if __name__ == "__main__":
     check_hydra_codebook()
     check_work_bounds()
     check_sequential()
+    check_branching()
+    check_m1b_editions()
     for script in ("research/simulation_plan.py", "experiments/R00/I-0001/assemble.py"):
         subprocess.run([sys.executable, "-B", script], cwd=ROOT, check=True)
     check_run("R01", "1019bcf", "486f193", ["check"])
