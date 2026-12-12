@@ -10,7 +10,7 @@ Version 0.1.0-draft. Scientific progress **3/12 accepted stages**. [R00](experim
 
 [I-0012](experiments/R03/I-0012/RESULT.md) found an M1B archive lineage and specimen paths. Raw traces, matching conditions and maximum dimensions remain unverified.
 
-[I-0021](experiments/R03/I-0021/RESULT.md) decoded and cross-checked a bounded HYDRA-MJ1 sample. Two step-31 plateaus are close to −3.19 W. Setpoint normalization and comparable service remain unverified.
+[I-0021](experiments/R03/I-0021/RESULT.md) decoded two HYDRA-MJ1 step-31 plateaus close to −3.19 W. [I-0022](experiments/R03/I-0022/RESULT.md) verified the normalized power programme. Its numeric energy denominator and comparable service remain unverified. [I-0024](experiments/R03/I-0024/RESULT.md) checked internal clock and energy-channel consistency under shared-recorder provenance.
 
 [I-0016](experiments/R02/I-0016/RESULT.md) showed that an independent-rate passive control can complete a synthetic duty missed by two switched designs. Any physical exclusion requires sourced joint constraints.
 
