@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0010\repeat.py", line 102, in <module>
+    report[name] = solve(*params)
+                   ~~~~~^^^^^^^^^
+TypeError: solve() missing 1 required positional argument: 'aux'

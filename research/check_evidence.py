@@ -68,25 +68,42 @@ def check_screening():
     print("R03 screening logs verified against the two frozen protocols")
 
 
-def check_repository_screen():
-    root = ROOT / "experiments/R03/I-0006"
-    protocol = archived_protocol("R03", "I-0006", "PROTOCOL.md", "cb3b811")
+def sealed_screen(iteration, frozen, archived, query_count):
+    root = ROOT / "experiments/R03" / iteration
+    protocol = archived_protocol("R03", iteration, "PROTOCOL.md", frozen)
     queries = re.findall(r"^- `([^`]+)`$", protocol, re.MULTILINE)
-    require(len(queries) == len(set(queries)) == 4, "I-0006 frozen queries")
-    result = archived_file(root / "RESULT.md", "09f08d8", text=True).decode("utf-8")
-    reports = {}
+    require(len(queries) == len(set(queries)) == query_count, f"{iteration} frozen queries")
+    result = archived_file(root / "RESULT.md", archived, text=True).decode("utf-8")
+    lanes = {}
     for lane in ("primary", "repeat"):
         folder = root / lane
         seal = re.search(rf"^\| \[\w+\]\({lane}/sources\.md\) \| ([0-9a-f]{{64}}) "
                          r"\| ([0-9a-f]{64}) \|$", result, re.MULTILINE)
-        require(seal, f"Missing I-0006 report digests for {lane}")
+        require(seal, f"Missing {iteration} report digests for {lane}")
         for name, expected in zip(("hits.csv", "sources.md"), seal.groups()):
-            raw = archived_file(folder / name, "09f08d8", text=True)
-            require(digest(raw) == expected, f"I-0006 report hash: {lane}/{name}")
+            raw = archived_file(folder / name, archived, text=True)
+            require(digest(raw) == expected, f"{iteration} report hash: {lane}/{name}")
+        notes = (folder / "sources.md").read_text(encoding="utf-8")
+        with (folder / "hits.csv").open(encoding="utf-8-sig", newline="") as src:
+            reader = csv.DictReader(src)
+            require(reader.fieldnames == "query utc rank title url disposition source_id".split(),
+                    f"{iteration} CSV fields: {lane}")
+            rows = list(reader)
+        for row in rows:
+            require(row["title"].strip() and row["url"].startswith("https://")
+                    and row["disposition"].strip() and row["source_id"]
+                    and re.search(rf"\b{re.escape(row['source_id'])}\b", notes),
+                    f"{iteration} source record: {lane} {row['rank']}")
+        lanes[lane] = (notes, rows)
+    return queries, lanes
 
+
+def check_repository_screen():
+    queries, lanes = sealed_screen("I-0006", "cb3b811", "09f08d8", 4)
+    reports = {}
+    for lane, (notes, rows) in lanes.items():
         # Empty queries have no CSV row. Check the two archived ledger formats
         # explicitly rather than treating an omitted search as exhaustion.
-        notes = (folder / "sources.md").read_text(encoding="utf-8")
         ledger = re.findall(r"^\| (?:Q\d+ )?`([^`]+)` \| (\d\d:\d\d:\d\d) \| ([^|]+) \|$",
                             notes, re.MULTILINE)
         empty, full = (("0", "5") if lane == "primary" else
@@ -96,20 +113,45 @@ def check_repository_screen():
                 f"I-0006 query coverage or exhaustion: {lane}")
         expected_hits = [(q, f"2026-12-12T{utc}Z", str(rank))
                          for q, utc, count in ledger if count == full for rank in range(1, 6)]
-        with (folder / "hits.csv").open(encoding="utf-8-sig", newline="") as src:
-            reader = csv.DictReader(src)
-            require(reader.fieldnames == "query utc rank title url disposition source_id".split(),
-                    f"I-0006 CSV fields: {lane}")
-            rows = list(reader)
         require([(row["query"], row["utc"], row["rank"]) for row in rows] == expected_hits,
                 f"I-0006 ordered hits: {lane}")
-        for row in rows:
-            require(row["title"].strip() and row["url"].startswith("https://")
-                    and re.search(rf"\b{re.escape(row['source_id'])}\b", notes),
-                    f"I-0006 source record: {lane} {row['rank']}")
         reports[lane] = [(row["url"], row["disposition"].split()[0]) for row in rows]
     require(reports["primary"] == reports["repeat"], "I-0006 ranked URL or outcome disagreement")
     print("I-0006 report hashes, explicit exhaustion and ordered 0/0/5/5 screens verified")
+
+
+def check_nasa_screen():
+    queries, lanes = sealed_screen("I-0009", "d9c5859", "39b1c38", 2)
+    catalogue = "https://ntrs.nasa.gov/citations/20210024704"
+    reports = {}
+    for lane, (notes, rows) in lanes.items():
+        ledger = re.findall(r"^\| (\d\d:\d\d:\d\d) \| `([^`]+)` \| ([^|]+) \|$",
+                            notes, re.MULTILINE)
+        counts = (["5", "0, exhausted"] if lane == "primary" else
+                  ["First five URL hits opened, two distinct PDFs.",
+                   "Exhausted at zero, explicit empty result."])
+        require([(q, count) for _, q, count in ledger] == list(zip(queries, counts)),
+                f"I-0009 query coverage or exhaustion: {lane}")
+        expected = [(queries[0], f"2026-12-12T{ledger[0][0]}Z", str(rank))
+                    for rank in range(1, 6)]
+        require([(r["query"], r["utc"], r["rank"]) for r in rows] == expected,
+                f"I-0009 ordered hits: {lane}")
+
+        # Four page fragments share one PDF. Agreement on ranked attachments
+        # does not mean that both reviewers accessed the catalogue listing.
+        ids = ("S-0166", "S-0167") if lane == "primary" else ("Y1", "Y2")
+        require([r["source_id"] for r in rows] == [ids[i] for i in (0, 1, 0, 0, 0)],
+                f"I-0009 PDF grouping: {lane}")
+        hashes = re.findall(r"`([0-9a-f]{64})`", notes)
+        require(len(hashes) == len(set(hashes)) == 2 and "#06T05" in notes,
+                f"I-0009 recorded PDF digests or run ID: {lane}")
+        reports[lane] = ([(r["url"], r["disposition"].split()[0]) for r in rows], hashes)
+        access = ("record lists one STI file" if lane == "primary" else
+                  "Repository attachment listing unknown.")
+        require(catalogue in notes and access in notes, f"I-0009 catalogue access: {lane}")
+    require(reports["primary"] == reports["repeat"], "I-0009 ranked hits or PDF hashes differ")
+    print("I-0009 report hashes, 5/0 screens and recorded PDF digests agree. "
+          "Catalogue listing inspected by primary only.")
 
 
 def original_bytes(path, revision, expected, windows_text=False):
@@ -206,6 +248,7 @@ def check_run(stage, protocol_revision, sealed_revision, files):
 if __name__ == "__main__":
     check_screening()
     check_repository_screen()
+    check_nasa_screen()
     check_two_load()
     for script in ("research/simulation_plan.py", "experiments/R00/I-0001/assemble.py"):
         subprocess.run([sys.executable, "-B", script], cwd=ROOT, check=True)
