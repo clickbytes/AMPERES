@@ -1,0 +1,14 @@
+{"budget_bytes": 16777216, "python": "3.14.7"}
+{"request": "bytes=-65557"}
+{"content_range": "bytes 850324430-850389986/850389987", "etag": null, "last_modified": null, "status": 206, "url": "https://zenodo.org/records/7235858/files/Battery%20Degradation%20Data.zip"}
+{"body_bytes": 65557, "sha256": "40f2d63ec8ece6dd5914f927c2c0b2f67766885f137f3ca7ff9c8eee98c23d9c"}
+{"request": "bytes=850155640-850389964"}
+{"content_range": "bytes 850155640-850389964/850389987", "etag": null, "last_modified": null, "status": 206, "url": "https://zenodo.org/records/7235858/files/Battery%20Degradation%20Data.zip"}
+{"body_bytes": 234325, "sha256": "4c3be3831eda99e98e5a85344a9dea37e4aab7fd31f4a120c0fb76f351fd51d2"}
+{"request": "bytes=461615402-461615431"}
+{"content_range": "bytes 461615402-461615431/850389987", "etag": null, "last_modified": null, "status": 206, "url": "https://zenodo.org/records/7235858/files/Battery%20Degradation%20Data.zip"}
+{"body_bytes": 30, "sha256": "4dd8546c2572f4ea9457814b15f0d77918abb7e4ca3254a159f7cbf2a600095b"}
+{"request": "bytes=461615432-462296262"}
+{"content_range": "bytes 461615432-462296262/850389987", "etag": null, "last_modified": null, "status": 206, "url": "https://zenodo.org/records/7235858/files/Battery%20Degradation%20Data.zip"}
+{"body_bytes": 680831, "sha256": "1b08412f7de29fe13981fb35933f27de183a74e795e8012ce85c4c66859b12a0"}
+{"bytes": 2757757, "path": "Battery Degradation Data/Timeseries Data from RPTs/0-30% SoC/0.1C Voltage Curves/cell D/Expt 1 - cell D - RPT0 - 0.1C discharge data.csv", "sha256": "c4bbeef4d25f29ca83d67eb6061fc79e63867b7d72069b73d9bc0a86c6628b73"}

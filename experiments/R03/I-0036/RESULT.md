@@ -1,0 +1,3 @@
+# I-0036 · Preserved intake failure
+
+The [protocol](PROTOCOL.md) was frozen in 7485014. The primary run exited 1 when the selected CSV hash did not match the GITT export. The wrapper received the customised selection in its own globals while the underlying frozen function retained its original selection. The captured path therefore names the C/10 discharge for cell D. The retrieval remained within the transfer budget, but accessed the wrong entry. No fitting was executed. Preserve [stdout](runs/primary.stdout) and [stderr](runs/primary.stderr) and correct selection binding in a new iteration without altering the frozen scientific rules.

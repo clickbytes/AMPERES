@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0036\fit_rest.py", line 157, in <module>
+    main()
+    ~~~~^^
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0036\fit_rest.py", line 153, in main
+    intake()
+    ~~~~~~^^
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0035\relaxation.py", line 113, in main
+    intake()
+    ~~~~~~^^
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0036\fit_rest.py", line 146, in with_model
+    frozen()
+    ~~~~~~^^
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0032\intake.py", line 152, in main
+    emit(path=path, **summarize(result))
+                      ~~~~~~~~~^^^^^^^^
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0036\fit_rest.py", line 141, in both
+    result = compare(data, compare_rows)
+  File "D:\Git\physics\AMPERES\experiments\R03\I-0036\fit_rest.py", line 75, in compare
+    raise ValueError("Pulse CSV hash differs from I-0035")
+ValueError: Pulse CSV hash differs from I-0035
