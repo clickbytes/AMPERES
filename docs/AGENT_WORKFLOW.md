@@ -62,6 +62,8 @@ Use [MATTER and SEED-G](DEPENDENCIES.md) as references for provenance and depend
 - A and C submit their findings separately to the coordinator. Resolve disagreements against the frozen criteria and primary records. If unresolved, preserve both reports and block the affected claim. A changed threshold, dataset or hypothesis requires a new protocol.
 - Only the coordinator edits shared registers, status and graph after review. Preserve nulls and failed runs. Verify links, units, unique IDs, dependency pins and the DAG. Run `python -B research/check_evidence.py` and `git diff --check`. Check repository identity before commits and push. Publish reviewed commits to main without force.
 
+Run `python -B research/replay_synthetic.py` for an offline replay of the listed sealed computational controls from Git. It uses a fresh temporary directory per invocation and compares both output streams. The expected failed runs remain failures. For the archived traceback in I-0010, compare the exception line because checkout paths differ.
+
 ## How assignments evolve
 
 | Ready stage | A | B | C |
