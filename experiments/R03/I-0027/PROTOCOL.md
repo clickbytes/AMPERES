@@ -1,0 +1,7 @@
+# R03 · I-0027 · Frozen M1B companion publication screen
+
+2026-12-12 UTC. Parent fc0b2e8. T-0004 and Q-0006. Follow [I-0012](../I-0012/RESULT.md). Question. Does the companion article resolve programme or temperature, or link a manageable specimen-run supplement? Can a pre-existing manufacturer-sheet copy verify exact M1B maxima? Predict catalogue identity corroborated, no matched trace and at least one of temperature, trace reuse or revision-matched envelope still unresolved.
+
+Open `https://doi.org/10.1016/j.jpowsour.2024.235813` and the existing S-0122 and S-0127 sheet locators recorded in [the REF-03 screen](../I-0004/REF-03/sources.md). Follow at most two publicly linked original article or supplementary metadata links from the DOI result. One retry per unique URL across transports. No broad search, entire archive, raw-data read, contact or fit. If a sheet locator is ambiguous, record it as unknown. Do not equate M1-A and M1B or transfer dimensions between revisions.
+
+Primary and repeat independently log exact source locators, UTC, access, edition, reading scope, sample genealogy, thermal setpoint or measurement, load types, cutoff and dimensional maxima when explicit. Record reading-level limits and SHA-256 if bytes retrieved under a 10 MiB overall cap per lane. Reserve S-0207 through S-0211 and local Y labels. Seal separately before comparison. No gate change without matched time-series validation.
