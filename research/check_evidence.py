@@ -215,6 +215,146 @@ def check_two_load():
     print("I-0008 sealed inputs, paired streams, 16 interior cases and 4 no-start controls verified")
 
 
+def discharge_archive(iteration, frozen, sealed, archived, failed=False):
+    root = ROOT / "experiments/R03" / iteration
+    hashes = json.loads(archived_file(root / "sealed.json", sealed))
+    require(set(hashes) == {"PROTOCOL.md", "capture.py", "primary.py", "repeat.py"},
+            f"{iteration} seal incomplete")
+    # All four inputs were sealed as LF, including the I-0013 protocol.
+    original_bytes(root / "PROTOCOL.md", frozen, hashes["PROTOCOL.md"])
+    inputs = {name: original_bytes(root / name, sealed, sha) for name, sha in hashes.items()}
+    runs = root / "runs"
+    manifest = json.loads(archived_file(runs / "manifest.json", archived, text=True))
+    require(manifest["passed"] is (not failed) and manifest["python"]
+            and set(manifest["runs"]) == {"primary", "repeat"}, f"{iteration} manifest")
+    if not failed:
+        require(manifest["checks"] and all(row and all(v is True for v in row.values())
+                                           for row in manifest["checks"].values()),
+                f"{iteration} manifest checks")
+    reports = {}
+    for lane, record in manifest["runs"].items():
+        failure = failed and lane == "repeat"
+        status = "exit" if iteration == "I-0013" else "status"
+        require(record == {"args": ["-B", f"{lane}.py"], status: int(failure)},
+                f"{iteration} process record: {lane}")
+        stdout = archived_file(runs / f"{lane}.stdout", archived)
+        stderr = archived_file(runs / f"{lane}.stderr", archived)
+        if failure:
+            require(not stdout and stderr.rstrip().endswith(
+                b"TypeError: solve() missing 1 required positional argument: 'aux'"),
+                "I-0010 missing original failure")
+        else:
+            require(not stderr, f"{iteration} unexpected stderr: {lane}")
+            reports[lane] = json.loads(stdout)
+    return inputs, reports
+
+
+def check_discharge_retry():
+    old, failed = discharge_archive("I-0010", "3e3a601", "7b709af", "57b45dc", failed=True)
+    new, runs = discharge_archive("I-0011", "57b45dc", "425d0f3", "1380c10")
+    require(old["capture.py"] == new["capture.py"] and old["primary.py"] == new["primary.py"]
+            and failed["primary"] == runs["primary"]
+            and old["repeat.py"].replace(b'"infeasible": (2.5, 0, 1, 1, 0)',
+                                         b'"infeasible": (2.5, 0, 1, 1, 1, 0)', 1) == new["repeat.py"],
+            "I-0011 retry changed more than the infeasible fixture")
+    events = {"ideal": "empty", "resistive": "empty", "voltage": "voltage cutoff",
+              "fold": "fold", "onset": "voltage cutoff", "infeasible": "infeasible",
+              "device": "empty", "invalid": "invalid"}
+    energies = "cell_J out_J source_J heat_J aux_J conversion_J".split()
+    limits = {"duration_s": 0.1, "z_end": 1e-5, "charge_C": 0.01, **dict.fromkeys(energies, 0.5)}
+    for lane, cases in runs.items():
+        require({name: row["event"] for name, row in cases.items()} == events,
+                f"I-0011 case coverage and events: {lane}")
+    for name in events:
+        a, b = runs["primary"][name], runs["repeat"][name]
+        require(a["passed"] and [r["max_step_s"] for r in a["refinements"]] == [4, 1, 0.25],
+                f"I-0011 primary refinements: {name}")
+        if name == "invalid":
+            require(all(r[k] is None for r in (a, b) for k in limits), "I-0011 invalid credited")
+            continue
+        require(all(abs(a[k] - b[k]) <= tol for k, tol in limits.items()),
+                f"I-0011 paired metrics: {name}")
+        initial = name in ("infeasible", "onset")
+        if not initial:
+            require(b["coarse"]["intervals"] < b["intervals"], f"I-0011 repeat refinement: {name}")
+        for r in (a, b):
+            t = r["duration_s"]
+            require((t == r["out_J"] == 0 if initial else t > 0)
+                    and abs(r["charge_C"] - 10800 * (1 - r["z_end"])) <= 0.01
+                    and abs(r["source_J"] - r["cell_J"] - r["heat_J"]) <= 0.5
+                    and abs(r["cell_J"] - r["out_J"] - r["aux_J"] - r["conversion_J"]) <= 0.5
+                    and abs(r["out_J"] - 2.16 * t) <= 0.5
+                    and abs(r["aux_J"] - (0.12 * t if name == "device" else 0)) <= 0.5
+                    and abs(r["conversion_J"] - (0.24 * t if name == "device" else 0)) <= 0.5,
+                    f"I-0011 charge or work accounting: {name}")
+    print("I-0010 archived TypeError verified. I-0011 fixture correction and eight case pairs verified.")
+
+
+def check_m1b_screen():
+    root = ROOT / "experiments/R03/I-0012"
+    protocol = archived_protocol("R03", "I-0012", "PROTOCOL.md", "17a8fcd")
+    anchors = re.findall(r"^- `(https://[^`]+)`$", protocol, re.MULTILINE)
+    result = archived_file(root / "RESULT.md", "2b3a0e3", text=True).decode("utf-8")
+    seals = re.findall(r"^\| \[[^]]+\]\(([^)]+)\) \| ([0-9a-f]{64}) \|$", result, re.MULTILINE)
+    require([name for name, _ in seals] == ["primary/hits.csv", "primary/sources.md",
+                                             "repeat/sources.md"], "I-0012 report set")
+    for name, sha in seals:
+        require(digest(archived_file(root / name, "2b3a0e3", text=True)) == sha,
+                f"I-0012 report hash: {name}")
+    with (root / "primary/hits.csv").open(encoding="utf-8", newline="") as src:
+        rows = list(csv.DictReader(src))
+    urls = [row["url"] for row in rows]
+    require(len(urls) == 9 and urls[:2] == anchors and urls[2] == anchors[1]
+            and urls[5:7] == urls[7:] and len(set(urls)) == 6, "I-0012 primary access log")
+    repeat = (root / "repeat/sources.md").read_text(encoding="utf-8")
+    require("exceeded the one-retry limit" in result and "All extra attempts failed" in result
+            and "Direct HTTPS twice" in repeat and "HTTPS 403 twice" in repeat,
+            "I-0012 repeat access deviation missing")
+    print("I-0012 report hashes verified. Repeat exceeded retry limit. Extra attempts failed.")
+
+
+def check_current_transfer():
+    _, runs = discharge_archive("I-0013", "1a8ae4b", "48b42fc", "d8e92ba")
+    a, b = runs["primary"], runs["repeat"]
+    grid = a["current_grid"]
+    require(len(grid) == b["grid"]["count"] == 101 and b["grid"]["max_error_V"] <= 1e-12
+            and b["grid"]["max_error_s"] <= 1e-8, "I-0013 grid coverage")
+    for i, row in enumerate(grid):
+        z = i / 100
+        require(row["z"] == z and abs(row["duration_s"] - 18000 * (1 - z)) <= 1e-8
+                and all(abs(row["voltage_V"][r] - (3 + 0.9 * z)) <= 1e-12 for r in ("A", "B")),
+                f"I-0013 current grid: {i}")
+    for report in runs.values():
+        routes = report["routes"]
+        require(report["passed"] and not report["failures"] and set(routes) == {"A", "B"}
+                and all(routes["A"][k] > routes["B"][k] for k in ("duration_s", "out_J")),
+                "I-0013 route ordering")
+    for route, end, u, resistance in (("A", 1 / 75, 3.51, 0.1), ("B", 2 / 75, 3.57, 0.2)):
+        x, y = a["routes"][route], b["routes"][route]
+        require(all(row["event"] == "voltage cutoff" and abs(row["z_end"] - end) <= 1e-5
+                    and row["duration_s"] > 0 and abs(row["out_J"] - 2.16 * row["duration_s"]) <= 0.5
+                    for row in (x, y)) and abs(x["duration_s"] - y["duration_s"]) <= 0.1
+                and abs(x["out_J"] - y["out_J"]) <= 0.5 and x["bracket_z"][0] <= end <= x["bracket_z"][1]
+                and [r["intervals"] for r in x["refinements"]] == [64, 128, 256],
+                f"I-0013 power comparison: {route}")
+        p, q = a["recovery"][route], b["identification"][route]
+        require(all(abs(fit["U_V"] - u) <= 1e-10 and abs(fit["R_ohm"] - resistance) <= 1e-10
+                    for fit in (p["matched"], q["recovered"]))
+                and all(p[k]["status"] == "abstain" and q[k] is None for k in ("repeated", "unmatched")),
+                f"I-0013 recovery or abstention: {route}")
+    require(abs(a["gap_V"] - 0.06) <= 1e-12
+            and abs(b["second_V"]["A"] - b["second_V"]["B"] - 0.06) <= 1e-12,
+            "I-0013 second-current voltage gap")
+    for row, radius, admitted, overlap in zip(a["admissibility"], (0.01, 0.04),
+                                               ([], ["A", "B"]), (None, [3.35, 3.37]), strict=True):
+        other = b["bands"][str(radius)]
+        require(row["radius_V"] == radius and row["candidates"] == other["midpoint_admits"] == admitted
+                and row["overlap_V"] == other["overlap_V"] == overlap
+                and row["status"] == "abstain" and other["selected"] is None,
+                f"I-0013 midpoint evidence: {radius}")
+    print("I-0013 sealed streams, current grid, power comparison, recovery and abstentions verified")
+
+
 def check_run(stage, protocol_revision, sealed_revision, files):
     folder = ROOT / "experiments" / stage / f"I-{int(stage[1:]) + 1:04d}"
     manifest = read(folder / "runs/manifest.json")
@@ -250,6 +390,9 @@ if __name__ == "__main__":
     check_repository_screen()
     check_nasa_screen()
     check_two_load()
+    check_discharge_retry()
+    check_m1b_screen()
+    check_current_transfer()
     for script in ("research/simulation_plan.py", "experiments/R00/I-0001/assemble.py"):
         subprocess.run([sys.executable, "-B", script], cwd=ROOT, check=True)
     check_run("R01", "1019bcf", "486f193", ["check"])
