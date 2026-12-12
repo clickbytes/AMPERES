@@ -1,0 +1,26 @@
+{
+  "revision": "486f193a321e177a6a9038f7eb3704769e3cd9b4",
+  "input_manifest_sha256": "6b2df760a60c4e7bf0750526058c8525f4f78eb40c8d787565481ee76a0b6358",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "system": "Windows",
+  "release": "10",
+  "machine": "AMD64",
+  "command": "python check.py",
+  "runs": [
+    {
+      "run": "first",
+      "utc": "2026-12-12T10:07:28.303439+00:00",
+      "exit": 0,
+      "stdout": "0c250ec172999a11d4e67dc1ce67430a63fe3013ac9eb399b142df8a266480b6",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "run": "repeat",
+      "utc": "2026-12-12T10:07:28.336805+00:00",
+      "exit": 0,
+      "stdout": "0c250ec172999a11d4e67dc1ce67430a63fe3013ac9eb399b142df8a266480b6",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "identical": true
+}

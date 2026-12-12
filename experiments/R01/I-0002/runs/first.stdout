@@ -1,0 +1,930 @@
+{
+  "atlas_errors": [],
+  "cases": [
+    {
+      "actual": {
+        "attribution": "config",
+        "observation": [
+          [
+            "charge",
+            1,
+            10,
+            0,
+            0
+          ],
+          [
+            "hold",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "discharge",
+            0,
+            0,
+            5,
+            5
+          ],
+          [
+            "reset",
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "status": "closed"
+      },
+      "expected": {
+        "attribution": "config",
+        "observation": [
+          [
+            "charge",
+            1,
+            10,
+            0,
+            0
+          ],
+          [
+            "hold",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "discharge",
+            0,
+            0,
+            5,
+            5
+          ],
+          [
+            "reset",
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "status": "closed"
+      },
+      "id": "F01",
+      "mismatch": [],
+      "observation_only": "unknown",
+      "pooled_attributions": [
+        "config",
+        "mediator"
+      ],
+      "reason": "restored"
+    },
+    {
+      "actual": {
+        "attribution": "mediator",
+        "observation": [
+          [
+            "charge",
+            1,
+            10,
+            0,
+            0
+          ],
+          [
+            "hold",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "discharge",
+            0,
+            0,
+            5,
+            5
+          ],
+          [
+            "reset",
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "status": "closed"
+      },
+      "expected": {
+        "attribution": "mediator",
+        "observation": [
+          [
+            "charge",
+            1,
+            10,
+            0,
+            0
+          ],
+          [
+            "hold",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "discharge",
+            0,
+            0,
+            5,
+            5
+          ],
+          [
+            "reset",
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "status": "closed"
+      },
+      "id": "F02",
+      "mismatch": [],
+      "observation_only": "unknown",
+      "pooled_attributions": [
+        "config",
+        "mediator"
+      ],
+      "reason": "restored"
+    },
+    {
+      "actual": {
+        "attribution": "none",
+        "observation": [
+          [
+            "charge",
+            1,
+            7,
+            0,
+            0
+          ],
+          [
+            "hold",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "discharge",
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            "reset",
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "status": "closed"
+      },
+      "expected": {
+        "attribution": "none",
+        "observation": [
+          [
+            "charge",
+            1,
+            7,
+            0,
+            0
+          ],
+          [
+            "hold",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "discharge",
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            "reset",
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "status": "closed"
+      },
+      "id": "F03",
+      "mismatch": [],
+      "observation_only": "none",
+      "reason": "restored"
+    },
+    {
+      "actual": {
+        "attribution": "config",
+        "observation": [
+          [
+            "charge",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "hold",
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            "discharge",
+            0,
+            0,
+            2,
+            5
+          ],
+          [
+            "reset",
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "status": "external"
+      },
+      "expected": {
+        "attribution": "config",
+        "observation": [
+          [
+            "charge",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "hold",
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            "discharge",
+            0,
+            0,
+            2,
+            5
+          ],
+          [
+            "reset",
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "status": "external"
+      },
+      "id": "F04",
+      "mismatch": [],
+      "observation_only": null,
+      "reason": "restored"
+    },
+    {
+      "actual": {
+        "attribution": "mediator",
+        "observation": [
+          [
+            "charge",
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            "hold",
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "discharge",
+            0,
+            0,
+            3,
+            2
+          ],
+          [
+            "reset",
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "status": "external"
+      },
+      "expected": {
+        "attribution": "mediator",
+        "observation": [
+          [
+            "charge",
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            "hold",
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "discharge",
+            0,
+            0,
+            3,
+            2
+          ],
+          [
+            "reset",
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "status": "external"
+      },
+      "id": "F05",
+      "mismatch": [],
+      "observation_only": null,
+      "reason": "restored"
+    },
+    {
+      "actual": {
+        "attribution": "config",
+        "observation": [
+          [
+            "charge",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "hold",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "discharge",
+            0,
+            0,
+            2,
+            7
+          ],
+          [
+            "reset",
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "status": "external"
+      },
+      "expected": {
+        "attribution": "config",
+        "observation": [
+          [
+            "charge",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "hold",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "discharge",
+            0,
+            0,
+            2,
+            7
+          ],
+          [
+            "reset",
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "status": "external"
+      },
+      "id": "F06",
+      "mismatch": [],
+      "observation_only": null,
+      "reason": "restored"
+    },
+    {
+      "actual": {
+        "attribution": "config+mediator",
+        "observation": [
+          [
+            "charge",
+            2,
+            12,
+            0,
+            0
+          ],
+          [
+            "hold",
+            2,
+            0,
+            0,
+            2
+          ],
+          [
+            "discharge",
+            0,
+            0,
+            9,
+            1
+          ],
+          [
+            "reset",
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "status": "closed"
+      },
+      "expected": {
+        "attribution": "config+mediator",
+        "observation": [
+          [
+            "charge",
+            2,
+            12,
+            0,
+            0
+          ],
+          [
+            "hold",
+            2,
+            0,
+            0,
+            2
+          ],
+          [
+            "discharge",
+            0,
+            0,
+            9,
+            1
+          ],
+          [
+            "reset",
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "status": "closed"
+      },
+      "id": "F07",
+      "mismatch": [],
+      "observation_only": "config+mediator",
+      "reason": "restored"
+    },
+    {
+      "actual": {
+        "attribution": "none",
+        "observation": [
+          [
+            "charge",
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "hold",
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "discharge",
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "reset",
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "status": "closed"
+      },
+      "expected": {
+        "attribution": "none",
+        "observation": [
+          [
+            "charge",
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "hold",
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "discharge",
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            "reset",
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "status": "closed"
+      },
+      "id": "F08",
+      "mismatch": [],
+      "observation_only": "none",
+      "reason": "restored"
+    },
+    {
+      "actual": {
+        "attribution": "unknown",
+        "observation": null,
+        "status": "unknown"
+      },
+      "expected": {
+        "attribution": "unknown",
+        "observation": null,
+        "status": "unknown"
+      },
+      "id": "F09",
+      "mismatch": [],
+      "observation_only": null,
+      "reason": "missing flows: hold"
+    },
+    {
+      "actual": {
+        "attribution": "unknown",
+        "observation": null,
+        "status": "open"
+      },
+      "expected": {
+        "attribution": "unknown",
+        "observation": null,
+        "status": "open"
+      },
+      "id": "F10",
+      "mismatch": [],
+      "observation_only": null,
+      "reason": "not restored: R, S"
+    },
+    {
+      "actual": {
+        "attribution": "unknown",
+        "observation": null,
+        "status": "open"
+      },
+      "expected": {
+        "attribution": "unknown",
+        "observation": null,
+        "status": "open"
+      },
+      "id": "F11",
+      "mismatch": [],
+      "observation_only": null,
+      "reason": "not restored: G, H"
+    },
+    {
+      "actual": {
+        "attribution": "unknown",
+        "observation": null,
+        "status": "invalid"
+      },
+      "expected": {
+        "attribution": "unknown",
+        "observation": null,
+        "status": "invalid"
+      },
+      "id": "F12",
+      "mismatch": [],
+      "observation_only": null,
+      "reason": "charge: insufficient B"
+    },
+    {
+      "actual": {
+        "attribution": "unknown",
+        "observation": null,
+        "status": "invalid"
+      },
+      "expected": {
+        "attribution": "unknown",
+        "observation": null,
+        "status": "invalid"
+      },
+      "id": "F13",
+      "mismatch": [],
+      "observation_only": null,
+      "reason": "discharge: flow 0 overdraws mediator"
+    },
+    {
+      "actual": {
+        "attribution": "unknown",
+        "observation": null,
+        "status": "invalid"
+      },
+      "expected": {
+        "attribution": "unknown",
+        "observation": null,
+        "status": "invalid"
+      },
+      "id": "F14",
+      "mismatch": [],
+      "observation_only": null,
+      "reason": "charge: unbalanced AB"
+    },
+    {
+      "actual": {
+        "attribution": "unknown",
+        "observation": null,
+        "status": "open"
+      },
+      "expected": {
+        "attribution": "unknown",
+        "observation": null,
+        "status": "open"
+      },
+      "id": "F15",
+      "mismatch": [],
+      "observation_only": null,
+      "reason": "not restored: config"
+    },
+    {
+      "actual": {
+        "attribution": "mediator",
+        "observation": [
+          [
+            "charge",
+            1,
+            4,
+            0,
+            0
+          ],
+          [
+            "hold",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "discharge",
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            "reset",
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "status": "closed"
+      },
+      "expected": {
+        "attribution": "mediator",
+        "observation": [
+          [
+            "charge",
+            1,
+            4,
+            0,
+            0
+          ],
+          [
+            "hold",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "discharge",
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            "reset",
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "status": "closed"
+      },
+      "id": "F16",
+      "mismatch": [],
+      "observation_only": "mediator",
+      "reason": "restored"
+    },
+    {
+      "actual": {
+        "attribution": "config",
+        "observation": [
+          [
+            "charge",
+            1,
+            6,
+            0,
+            0
+          ],
+          [
+            "hold",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "discharge",
+            0,
+            0,
+            5,
+            0
+          ],
+          [
+            "reset",
+            0,
+            1,
+            0,
+            2
+          ]
+        ],
+        "status": "closed"
+      },
+      "expected": {
+        "attribution": "config",
+        "observation": [
+          [
+            "charge",
+            1,
+            6,
+            0,
+            0
+          ],
+          [
+            "hold",
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            "discharge",
+            0,
+            0,
+            5,
+            0
+          ],
+          [
+            "reset",
+            0,
+            1,
+            0,
+            2
+          ]
+        ],
+        "status": "closed"
+      },
+      "id": "F17",
+      "mismatch": [],
+      "observation_only": "config",
+      "reason": "restored"
+    },
+    {
+      "actual": {
+        "attribution": "unknown",
+        "observation": null,
+        "status": "invalid"
+      },
+      "expected": {
+        "attribution": "unknown",
+        "observation": null,
+        "status": "invalid"
+      },
+      "id": "F18",
+      "mismatch": [],
+      "observation_only": null,
+      "reason": "charge: malformed transfer list"
+    }
+  ],
+  "checks_passed": true,
+  "coverage": {
+    "ambiguous_closed_pair": [
+      "F01",
+      "F02"
+    ],
+    "broken_pair_balance": [
+      "F14"
+    ],
+    "energy_overdraft": [
+      "F13"
+    ],
+    "external_input": [
+      "F04",
+      "F05",
+      "F06"
+    ],
+    "heat_only": [
+      "F03"
+    ],
+    "impossible_reactants": [
+      "F12"
+    ],
+    "known_zero_flow": [
+      "F08"
+    ],
+    "missing_counter_reset": [
+      "F10"
+    ],
+    "missing_flows": [
+      "F09"
+    ],
+    "missing_gate_reset": [
+      "F11"
+    ],
+    "valid_split": [
+      "F07"
+    ]
+  },
+  "distinct_ids": 18,
+  "errors": [],
+  "fixture_count": 18,
+  "input_errors": [],
+  "matched": 18,
+  "requires_review": [
+    "source locators, scope, declared units and scale",
+    "counter-reaction, signed port direction and storage or reset gaps",
+    "null values and reasons, limitations and independent review"
+  ]
+}
