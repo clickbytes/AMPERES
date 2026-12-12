@@ -1,0 +1,102 @@
+{
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "runs": {
+    "primary": {
+      "args": [
+        "-B",
+        "primary.py"
+      ],
+      "exit": 0
+    },
+    "repeat": {
+      "args": [
+        "-B",
+        "repeat.py"
+      ],
+      "exit": 0
+    }
+  },
+  "computational_agreement": true,
+  "comparisons": [
+    {
+      "key": [
+        0.25,
+        1,
+        1
+      ],
+      "agreement": true,
+      "gross_exclusion": true,
+      "single_module_witness": false
+    },
+    {
+      "key": [
+        0.25,
+        1,
+        2
+      ],
+      "agreement": true,
+      "gross_exclusion": false,
+      "single_module_witness": true
+    },
+    {
+      "key": [
+        0.25,
+        1,
+        4
+      ],
+      "agreement": true,
+      "gross_exclusion": false,
+      "single_module_witness": true
+    },
+    {
+      "key": [
+        0.25,
+        4,
+        4
+      ],
+      "agreement": true,
+      "gross_exclusion": true,
+      "single_module_witness": false
+    },
+    {
+      "key": [
+        0.5,
+        1,
+        1
+      ],
+      "agreement": true,
+      "gross_exclusion": true,
+      "single_module_witness": false
+    },
+    {
+      "key": [
+        0.5,
+        1,
+        2
+      ],
+      "agreement": true,
+      "gross_exclusion": false,
+      "single_module_witness": false
+    },
+    {
+      "key": [
+        0.5,
+        1,
+        4
+      ],
+      "agreement": true,
+      "gross_exclusion": false,
+      "single_module_witness": false
+    },
+    {
+      "key": [
+        0.5,
+        4,
+        4
+      ],
+      "agreement": true,
+      "gross_exclusion": true,
+      "single_module_witness": false
+    }
+  ]
+}
