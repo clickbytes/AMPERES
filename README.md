@@ -4,7 +4,20 @@
 
 *Do not assume the battery. Deduce the energy-storage cycle, the matter that realizes it, and the complete device that can deliver useful electricity within a fixed physical envelope.*
 
-**Status** · [R00 narrowed the question](experiments/R00/I-0001/RESULT.md). See [current progress](STATUS.md). No prototype, scientific priority or performance advantage established.
+**[3/12 stages accepted](STATUS.md)** · The first physical bound applies to a single first-order model. Measured reference reconstruction is blocked. No prototype, scientific priority or device advantage has been established.
+
+## What the first checks established
+
+| Question | Finding | Evidence |
+| --- | --- | --- |
+| What has already been proposed or measured? | Redox-mediated recovery and concepts for extracting isomer energy have precedents. The remaining comparison concerns timed access versus continuous access at equal inventory and cost accounting. | [R00 review](experiments/R00/I-0001/RESULT.md) |
+| Can terminal work identify its internal source? | Two synthetic histories each deliver 5 J electrically and 5 J as heat, with the configuration and mediator exchanging roles. | [R01 counterexample](experiments/R01/I-0002/RESULT.md) |
+| Can one common rate provide retention and rapid release? | When the hold is at least as long as discharge, a tied first-order rate recovers at most 25% of initial reversible work. Separate rates escape that premise. | [R02 proof and calculations](experiments/R02/I-0003/RESULT.md) |
+| How much does REF-01 actually deliver at the specified load? | The nominal arithmetic agrees. The M35A alternative fits the bare-cell dimensions. Matched delivered Wh remain unknown. | [R03 screen](experiments/R03/I-0004/RESULT.md) · [M35A follow-up](experiments/R03/I-0005/RESULT.md) |
+
+![First-order model with ideal collection and different overhead costs](experiments/R02/I-0003/rate-ratios.svg)
+
+Run `python -B research/check_evidence.py` from a full Git checkout to verify the [archived inputs and outputs](research/README.md). No submodule checkout is needed.
 
 ## Research question
 

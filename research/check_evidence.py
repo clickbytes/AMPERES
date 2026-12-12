@@ -1,5 +1,6 @@
 """Check the archived R00–R03 evidence from Git and disk without rerunning solvers."""
 
+import csv
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -20,6 +21,45 @@ def digest(data):
 
 def read(path):
     return json.loads(path.read_bytes())
+
+
+def archived_protocol(stage, iteration, name, revision):
+    path = ROOT / "experiments" / stage / iteration / name
+    rel = path.relative_to(ROOT).as_posix()
+    original = subprocess.check_output(["git", "show", f"{revision}:{rel}"], cwd=ROOT)
+    text = path.read_text(encoding="utf-8")
+    require(original.decode("utf-8") == text, f"Changed protocol: {rel}")
+    return text
+
+
+def check_screening():
+    archived_protocol("R00", "I-0001", "FROZEN.md", "744dd02")
+    first = archived_protocol("R03", "I-0004", "PROTOCOL.md", "52e2a5a")
+    followup = archived_protocol("R03", "I-0005", "PROTOCOL.md", "9471296")
+    root = ROOT / "experiments" / "R03"
+    searches = {}
+    for line in first.splitlines():
+        if line.startswith("| REF-"):
+            ref, one, two, _ = line.strip("| ").split(" | ")
+            searches[root / "I-0004" / ref] = [one, two]
+    for lane in ("primary", "repeat"):
+        searches[root / "I-0005" / lane] = [
+            line[2:] for line in followup.splitlines() if line.startswith("- ")
+        ]
+    require(len(searches) == 5, "Missing R03 screening lane")
+    for folder, queries in searches.items():
+        with (folder / "hits.csv").open(encoding="utf-8-sig", newline="") as src:
+            rows = list(csv.DictReader(src))
+        require(len(queries) == 2, f"Check query count for {folder}")
+        expected = [(query, str(rank)) for query in queries for rank in range(1, 6)]
+        require([(row["query"], row["rank"]) for row in rows] == expected,
+                f"Ranks or query differ from archived screen in {folder}")
+        notes = (folder / "sources.md").read_text(encoding="utf-8")
+        for row in rows:
+            require(row["url"].startswith("https://") and row["disposition"].strip()
+                    and row["source_id"] and row["source_id"] in notes
+                    and row["utc"].startswith("2026-12-12"), f"Incomplete hit in {folder}")
+    print("R03 screening logs verified against the two frozen protocols")
 
 
 def original_bytes(path, revision, expected, windows_text=False):
@@ -70,6 +110,7 @@ def check_run(stage, protocol_revision, sealed_revision, files):
 
 
 if __name__ == "__main__":
+    check_screening()
     for script in ("research/simulation_plan.py", "experiments/R00/I-0001/assemble.py"):
         subprocess.run([sys.executable, "-B", script], cwd=ROOT, check=True)
     check_run("R01", "1019bcf", "486f193", ["check"])
