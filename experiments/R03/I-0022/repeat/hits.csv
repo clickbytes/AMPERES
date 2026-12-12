@@ -1,0 +1,4 @@
+query,utc,rank,title,url,disposition,source_id
+"""HYDRA"" ""Thorbjørnsen"" ""0.25P"" ""MJ1"" battery",2026-12-12T11:25:15Z,1,HYDRA ageing data: 32 LG MJ1 18650 cells under ship-like cycling | Lemonergy Data,https://lemonergy.com/data/ageing/hydra-mj1-2024/,secondary type mapping,Y1
+"""HYDRA"" ""13318553"" ""constant power"" nominal energy Thorbjørnsen Bakdi",2026-12-12T11:25:16Z,1,HYDRA ageing data: 32 LG MJ1 18650 cells under ship-like cycling | Lemonergy Data,https://lemonergy.com/data/ageing/hydra-mj1-2024/,duplicate of Q1 rank 1,Y1
+"""HYDRA"" ""13318553"" ""constant power"" nominal energy Thorbjørnsen Bakdi",2026-12-12T11:25:16Z,2,Open Battery Ageing Datasets: 24 sets | Lemonergy Wiki,https://lemonergy.com/wiki/open-battery-datasets/,secondary programme description,Y2
