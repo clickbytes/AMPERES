@@ -13,3 +13,5 @@ The [roadmap](../ROADMAP.md) remains at 3/12 accepted stages. The reference reco
 Use the pinned [dependency references](DEPENDENCIES.md) as methods. PRISM supports identifying observable parameter combinations. SEED-G and MATTER support source-linked reasoning and measurement context. TRUTH informs reference and falsification controls. ASAP informs adaptive measurement design. The remaining pins inform later scale, device and research-workflow questions. The comparisons above were implemented in AMPERES. No interfaces from those pins were integrated or validated.
 
 The immediate blocking dependency is a measured matched control set. The [reference evidence handoff](REFERENCE_EVIDENCE_HANDOFF.md) lists the specific records to seek and the information needed to qualify them.
+
+The [candidate review](CANDIDATE_REVIEW.md) identifies source cases for the state graph and gives criteria for proceeding with timed mediation and passive module sharing. It records preparation that can proceed while reference data are sought and links each later modeling task to its acceptance gate.
