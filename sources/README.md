@@ -13,3 +13,13 @@ Initial scoping only. Reading levels refer to material actually inspected, not t
 - [S-0009](S-0009.md): Argonne BatPaC — extract
 - [S-0010](S-0010.md): USGS Mineral Commodity Summaries 2026 — extract
 - [S-0011](S-0011.md): IEA Global Critical Minerals Outlook 2026 — extract
+
+## Simulation and inference methods
+
+These leads inform the [draft simulation plan](../docs/SIMULATION.md). Formal R00 screening and independent review remain open.
+
+- [S-0012](S-0012.md) — Stoichiometric reaction graph, Blau et al. (2021), abstract
+- [S-0013](S-0013.md) — PyBaMM v25.12.1 comparison of Li-ion models, extract
+- [S-0014](S-0014.md) — Bayesian selection of charging protocols, Attia et al. (2020), extract
+- [S-0015](S-0015.md) — Optimal control and reinforcement learning, Rauh et al. (2022), extract
+- [S-0016](S-0016.md) — Cantera 3.2 open-circuit voltage example, extract

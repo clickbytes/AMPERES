@@ -1,5 +1,22 @@
 # Dependency contracts and cross-project reuse
 
+## What the simulation plan still needs
+
+The [19 proposed tasks](../research/SIMULATION_PLAN.md) require no extra Git submodule for planning or R00. The nine direct gitlinks match [the lock file](../submodules.lock.json). This assessment uses their pinned README extracts and the contracts below. No implementation or interoperability was tested.
+
+| Need | First use | Proposed owner or input | When to add a dependency |
+| --- | --- | --- | --- |
+| State transitions, inventories, port accounting and small exhaustive oracle | R01–R04 | AMPERES owns the physical rules and an independent checker. Use MATTER and SEED-G as representation references. | Begin with standard Python and exact small cases. Add graph or optimization packages only for a specified scaling problem after the oracle works. |
+| Calibrated reference curves and observation uncertainty | R03 | Versioned measured datasets for REF-01, a high-energy REF-02 and an appropriate REF-03, with permissions, conditions, raw hashes and held-out traces | This is a data gap. A software checkout cannot fill it. PRISM can inform measurement design. |
+| Reference dynamics and an equilibrium cross-check | R03 | Evaluate [PyBaMM](../sources/S-0013.md) for Li-ion traces and optionally [Cantera](../sources/S-0016.md) for an open-circuit check on compatible inputs | Use locked environment packages after a reference case and validation tolerances are specified. The examples share no guaranteed parameterization. |
+| Inverse search and uncertainty | R04–R05 | AMPERES defines joint constraints and the objective. Compare small exhaustive cases with a numerical optimizer such as SciPy. | Add a solver for an explicit formulation. Require replay, bounds and failure reporting. A local optimizer alone cannot exclude a class. |
+| Material properties and spatial transport | R06–R07 | Source matched phase, interface and kinetic data. FRACTALS and origins-of-organization offer scale and transport concepts. | Select an atomistic or continuum solver only for a named missing quantity with an independent test and a validity domain. |
+| Adaptive control | R07, conditional | AMPERES defines the simulator, observation limits and admissible actions. Compare a fixed schedule and model predictive control first. | Consider an RL library only if a feedback problem survives the [control test design](SIMULATION.md#optional-r07-feedback-test). No agent framework is required to enumerate cycles. |
+
+Prefer a versioned package for a released solver and a separate manifest for data. A new source submodule needs a specific interface that requires source access, a reviewed license, an immutable revision, a reproducible control and an owner for updates. No dependency is evidence that a physical model works.
+
+## Pinned references
+
 AMPERES owns energy storage cycles, device evaluation, manufacturing and safety gates. It does not own general relational representation, fundamental physics, astronomy or common research tooling. Existing projects are references at pinned commits, not proof of electrochemical findings. No changes to sibling projects.
 
 | Repository | Pin | Intended reuse and limitation | First stage |

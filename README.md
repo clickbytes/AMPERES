@@ -43,6 +43,8 @@ Every necessary internal component occupies volume and mass. External heat, ligh
 | --- | --- |
 | [HYPOTHESIS.md](HYPOTHESIS.md) | Competing hypotheses and falsifiers |
 | [Research specification](docs/MASTER_SPEC.md) | Scope, cycle families, search and constraints |
+| [Simulation work graph](research/SIMULATION_PLAN.md) | Dependencies, outputs and stopping rules for 19 proposed tasks |
+| [Simulation and inference](docs/SIMULATION.md) | Work backwards from a load, simulate a cycle and decide when 3D or learning is useful |
 | [Physics and state graph](docs/PHYSICS.md) | Conservation, energy, kinetics and cycle accounting |
 | [Fixed geometry benchmark](docs/BENCHMARK.md) | Measurement, normalization and controls |
 | [Materials and economics](docs/MATERIALS_ECONOMICS.md) | Production graph, availability, cost, environment |

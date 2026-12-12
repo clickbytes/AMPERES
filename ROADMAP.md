@@ -18,6 +18,8 @@ Progress is accepted stages / 12, separate from document coverage and branch act
 | R11 | Laboratory validation proposal or closure | R10 | Qualified-lab review and high-level measurement plan with stop conditions, or documented negative result; no physical work implied. |
 
 ## Decision graph
+
+The [simulation work graph](research/SIMULATION_PLAN.md) expands these dependencies into proposed tasks. The [method guide](docs/SIMULATION.md) explains the physical cycle, inverse problem and optional feedback test. The acceptance gates and denominator stay unchanged.
 ```mermaid
 flowchart TD
   R00["R00: Prior-art and patent audit"]

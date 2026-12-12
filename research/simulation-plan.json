@@ -1,0 +1,120 @@
+{
+  "schema": "amperes-simulation-plan/1",
+  "status": "draft",
+  "nodes": [
+    {
+      "id": "scope", "stage": "R00", "title": "Audit the proposed distinction",
+      "needs": [],
+      "output": "Reviewed literature and patent comparison, bounded question and strongest competing explanation.",
+      "check": "Stop duplicates, narrow partial overlaps and block unresolved access gaps."
+    },
+    {
+      "id": "service", "stage": "R01", "title": "Define the service",
+      "needs": ["scope"],
+      "output": "Envelope, ports, duty, cutoffs, reset, reference IDs and target definitions.",
+      "check": "Separate external resources and nominal examples from matched comparisons."
+    },
+    {
+      "id": "atlas", "stage": "R01", "title": "Encode transitions and sources",
+      "needs": ["scope"],
+      "output": "Sourced states, joint property ranges, transition stoichiometry, controls and observation lineage.",
+      "check": "Keep missing values explicit. Require a sourced example per admitted family."
+    },
+    {
+      "id": "balance", "stage": "R02", "title": "Verify the physical ledger",
+      "needs": ["service", "atlas"],
+      "output": "Unit, inventory, charge, work, heat, entropy and rate checks with independent counterexamples.",
+      "check": "Reject violations. Separate missing inputs from demonstrated failures."
+    },
+    {
+      "id": "bounds", "stage": "R02", "title": "Derive necessary conditions",
+      "needs": ["balance"],
+      "output": "Outer bounds on available work, retention and power with assumptions and uncertainty.",
+      "check": "Prove coverage of the proposed class before using a bound to exclude it."
+    },
+    {
+      "id": "curves", "stage": "R03", "title": "Reconstruct reference curves",
+      "needs": ["balance", "bounds"],
+      "output": "Analytic controls and calibrated trajectories for matched conventional and alternative controls.",
+      "check": "Require held-out measurements, calibration limits and convergence under refinement."
+    },
+    {
+      "id": "identify", "stage": "R03", "title": "Test what the data resolve",
+      "needs": ["curves"],
+      "output": "Observable parameter combinations, uncertainty sets, matched reference Wh and unresolved measurements.",
+      "check": "Carry indistinguishable models forward together. Block unsupported denominators."
+    },
+    {
+      "id": "cycles", "stage": "R04", "title": "Enumerate closed cycles",
+      "needs": ["bounds", "identify"],
+      "output": "Canonical ordered cycles and rejection traces compared with an exhaustive small-instance oracle.",
+      "check": "Check every prefix, full reset and duplicate handling. Preserve path-dependent distinctions."
+    },
+    {
+      "id": "inverse", "stage": "R04", "title": "Solve for required changes",
+      "needs": ["cycles"],
+      "output": "Minimum joint property shifts, active constraints, alternate solutions and reported solver gaps.",
+      "check": "Compare against direct optimization and stratified search on held-out families at matched cost."
+    },
+    {
+      "id": "screen", "stage": "R05", "title": "Classify each bounded case",
+      "needs": ["inverse"],
+      "output": "Verified exclusion, unresolved case or model witness with sensitivity and a forward replay.",
+      "check": "Archive exclusions. Request missing evidence for unknowns. Only surviving hypotheses proceed."
+    },
+    {
+      "id": "realize", "stage": "R06", "title": "Find a joint realization",
+      "needs": ["screen"],
+      "output": "Material, phase, interfaces and process evidence for the same property tuple.",
+      "check": "Block combinations assembled from incompatible samples, states or conditions."
+    },
+    {
+      "id": "dynamics", "stage": "R07", "title": "Validate rates and transport",
+      "needs": ["realize"],
+      "output": "Reduced dynamic model with loss, retention, degradation and uncertainty traces.",
+      "check": "Require independent reference cases and validity limits for each scale transfer."
+    },
+    {
+      "id": "resolution", "stage": "R07", "title": "Check spatial resolution",
+      "needs": ["dynamics"],
+      "output": "Resolution decision and error budget, including local 2D or 3D results if justified.",
+      "check": "Refine only for an unresolved spatial effect. Report residuals and mesh and time convergence."
+    },
+    {
+      "id": "control", "stage": "R07", "title": "Compare admissible controls",
+      "needs": ["resolution"],
+      "output": "Fixed or optimized baseline and decision on feedback. Optional RL comparison for adaptive control.",
+      "check": "Require independent replay, equal observations and control costs. Retain the baseline if learning adds no robust gain."
+    },
+    {
+      "id": "device", "stage": "R08", "title": "Close the complete device",
+      "needs": ["control"],
+      "output": "Terminal traces and mass, volume, conversion, sensing, control and parasitic loss ledgers.",
+      "check": "Re-evaluate the control with the actual overheads. Reject envelope or service violations."
+    },
+    {
+      "id": "production", "stage": "R08", "title": "Account for production and life",
+      "needs": ["device"],
+      "output": "Supply, yield, life, cost and impact intervals on the same bill of materials.",
+      "check": "Record missing process evidence and avoid double counting intermediate operations."
+    },
+    {
+      "id": "compare", "stage": "R09", "title": "Apply gates and compare",
+      "needs": ["production"],
+      "output": "Safety disposition and separate evidence classes for the matched Pareto comparison.",
+      "check": "Exclude unsafe designs and segregate unqualified or external-resource cases."
+    },
+    {
+      "id": "replicate", "stage": "R10", "title": "Replicate and recheck prior art",
+      "needs": ["compare"],
+      "output": "Independent reconstruction, discrepancy log and updated novelty comparison.",
+      "check": "Reopen unsupported conclusions in a new iteration with preserved inputs."
+    },
+    {
+      "id": "decision", "stage": "R11", "title": "Propose validation or close",
+      "needs": ["replicate"],
+      "output": "Qualified-lab review proposal or documented bounded negative outcome.",
+      "check": "No physical work is authorized. Early stops never mark later gates accepted."
+    }
+  ]
+}
