@@ -25,6 +25,14 @@ W rodzinie syntetycznej maksymalne obciążenie idealne $q_*$ wyznacza dopuszcza
 
 Spośród 48 sprawdzonych zestawów strat tylko siedem pozwoliło wykonać zadanie jednemu z trzech badanych układów mieszanych. Przewidywanie, że wystarczy 95% sprawności przy 5% narzutu objętości i poborze 0,01, nie sprawdziło się. Kolejny test wykluczył dla tego zestawu strat wszystkie proporcje w przedziale od zera do jednego na podstawie warunku mocy końcowej. Dalsza ocena wymaga danych o wspólnie osiągalnych parametrach i rzeczywistym budżecie integracji. [Próba strat I-0041](../experiments/R02/I-0041/RESULT.md) · [Ciągły zakres proporcji I-0042](../experiments/R02/I-0042/RESULT.md)
 
+W I-0057 układ z udziałem 0,75 modułu o niższej mocy miał syntetyczną gwarancję mocy 0,413016 przy zadanej zależności sprawności od objętości. Przy niezależnych przedziałach tych samych wielkości gwarancja spadła do 0,404717. Wymaganie wynosiło 0,410. Różnica dotyczy doboru dopuszczalnych kombinacji parametrów, przy sterowaniu korzystającym ze zrealizowanej zdolności modułów. To uzasadnia zbieranie wspólnych obserwacji zamiast składania pojedynczych wartości katalogowych. [Wynik I-0057](../experiments/R02/I-0057/RESULT.md)
+
+| Obszar | Dane z tego samego przypadku | Decyzja dla modelu |
+|---|---|---|
+| Moduły | Zapas pracy po tym samym czasie przechowania oraz osiągalna moc w funkcji pozostałego zapasu. Zachować identyfikator egzemplarza i warunki. | Sprawdzić zapas i moc na całej trajektorii i odsiać przypadki, których górna granica wypada poniżej wymagania. |
+| Wspólny tor elektryczny | Sprawność przy faktycznym obciążeniu razem z objętością przetwornicy i zużyciem sterowania. Zaznaczyć stronę granicy, po której pobierana jest każda moc pomocnicza. | Bezpośrednio przeliczyć wymaganie terminalne na obciążenie modułów i sprawdzić, czy kombinacje strat występują jednocześnie. |
+| Sterowanie i dozór | Sygnały dostępne przed przydziałem obciążenia, rozdzielczość i opóźnienie oraz pobór dodatkowego pomiaru. | Rozróżnić margines przy pełnej informacji od wykonalności przy dostępnych obserwacjach. |
+
 ## Pierwsze porównanie mechanizmu
 
 Rozważyć cztery ramiona: zoptymalizowany układ bez mediatora, sam mediator jako kontrolę jego wkładu, układ z mediatorem stale dostępnym oraz układ z mediatorem czasowo odseparowanym. W ostatnich dwóch ramionach zachować tę samą całkowitą ilość substancji i granicę urządzenia. Dla całego porównania uzgodnić budżet ładowania, czas przechowania, profil obciążenia, odcięcie i warunki końcowe.
