@@ -1,0 +1,4 @@
+*.json text eol=lf
+*.py text eol=lf
+*.stdout -text whitespace=cr-at-eol
+*.stderr -text whitespace=cr-at-eol

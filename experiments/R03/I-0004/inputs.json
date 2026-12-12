@@ -1,0 +1,9 @@
+{
+  "PROTOCOL.md": "108b49b08537a1d4316b786714de3977475d45c1baa29be66d98d98830d39391",
+  "arithmetic.py": "e88824d74bbf6a5cc029440adf57cac7afa8c5c57abda7ce545bfab612d6640f",
+  "capture.py": "53bfda62662ae910277218fb3c522e22b4e705c88088d331654755cb7fe8e522",
+  "../../../data/reference.json": "94989ba9fde08e9bd56817389afabbc71582ba1ac7c4f5804a26b314e96f35a8",
+  "../../../docs/BENCHMARK.md": "6b3cfad4a80e6bc0ae07922fbd4a7cf333555a342e53c27097e480ae641ea61b",
+  "../../../docs/DATA_MODEL.md": "624f5c375c856b0cf102702667559bd1e82ff744eef07c8d426099c7f6b8e5de",
+  "../../../docs/PHYSICS.md": "7cecdc70fa19aeebdfac22ba740bf36c623e2294fcbfacc80bf5afa73712ce62"
+}
