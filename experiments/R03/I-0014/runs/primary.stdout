@@ -1,0 +1,5898 @@
+{
+  "checks": {
+    "coverage": true,
+    "high_cost_abstention": true,
+    "high_uncertainty_abstention": true,
+    "identical": true,
+    "inconsistent": true,
+    "infeasible_boundary": true,
+    "optional_dominated_or_tied": true,
+    "separated": true,
+    "strict_improvement": true,
+    "touching": true
+  },
+  "failures": [],
+  "passed": true,
+  "scenarios": [
+    {
+      "actions": [
+        {
+          "action": "abstain",
+          "cost": "0",
+          "feasible": true,
+          "guarantee": 0,
+          "score": "0"
+        },
+        {
+          "action": "1/4,3/5",
+          "bands_V": {
+            "A": [
+              "161/50",
+              "323/100"
+            ],
+            "B": [
+              "161/50",
+              "323/100"
+            ]
+          },
+          "cost": "1/8",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "129/40",
+          "score": "-1/8",
+          "signed_gap_V": "-1/100",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/5",
+          "bands_V": {
+            "A": [
+              "689/200",
+              "691/200"
+            ],
+            "B": [
+              "689/200",
+              "691/200"
+            ]
+          },
+          "cost": "3/20",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "69/20",
+          "score": "-3/20",
+          "signed_gap_V": "-1/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/5",
+          "bands_V": {
+            "A": [
+              "367/100",
+              "92/25"
+            ],
+            "B": [
+              "367/100",
+              "92/25"
+            ]
+          },
+          "cost": "7/40",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "147/40",
+          "score": "-7/40",
+          "signed_gap_V": "-1/100",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/10",
+          "bands_V": {
+            "A": [
+              "319/100",
+              "16/5"
+            ],
+            "B": [
+              "79/25",
+              "317/100"
+            ]
+          },
+          "cost": "37/200",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "633/200",
+          "score": "163/200",
+          "signed_gap_V": "1/50",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/10",
+          "bands_V": {
+            "A": [
+              "683/200",
+              "137/40"
+            ],
+            "B": [
+              "677/200",
+              "679/200"
+            ]
+          },
+          "cost": "21/100",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "339/100",
+          "score": "79/100",
+          "signed_gap_V": "1/50",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/10",
+          "bands_V": {
+            "A": [
+              "91/25",
+              "73/20"
+            ],
+            "B": [
+              "361/100",
+              "181/50"
+            ]
+          },
+          "cost": "47/200",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "723/200",
+          "score": "153/200",
+          "signed_gap_V": "1/50",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,6/5",
+          "bands_V": {
+            "A": [
+              "79/25",
+              "317/100"
+            ],
+            "B": [
+              "31/10",
+              "311/100"
+            ]
+          },
+          "cost": "49/200",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "621/200",
+          "score": "151/200",
+          "signed_gap_V": "1/20",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,6/5",
+          "bands_V": {
+            "A": [
+              "677/200",
+              "679/200"
+            ],
+            "B": [
+              "133/40",
+              "667/200"
+            ]
+          },
+          "cost": "27/100",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "333/100",
+          "score": "73/100",
+          "signed_gap_V": "1/20",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,6/5",
+          "bands_V": {
+            "A": [
+              "361/100",
+              "181/50"
+            ],
+            "B": [
+              "71/20",
+              "89/25"
+            ]
+          },
+          "cost": "59/200",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "711/200",
+          "score": "141/200",
+          "signed_gap_V": "1/20",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,3/2",
+          "bands_V": {
+            "A": [
+              "313/100",
+              "157/50"
+            ],
+            "B": [
+              "76/25",
+              "61/20"
+            ]
+          },
+          "cost": "61/200",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "609/200",
+          "score": "139/200",
+          "signed_gap_V": "2/25",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/2",
+          "bands_V": {
+            "A": [
+              "671/200",
+              "673/200"
+            ],
+            "B": [
+              "653/200",
+              "131/40"
+            ]
+          },
+          "cost": "33/100",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "327/100",
+          "score": "67/100",
+          "signed_gap_V": "2/25",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/2",
+          "bands_V": {
+            "A": [
+              "179/50",
+              "359/100"
+            ],
+            "B": [
+              "349/100",
+              "7/2"
+            ]
+          },
+          "cost": "71/200",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "699/200",
+          "score": "129/200",
+          "signed_gap_V": "2/25",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/5",
+          "cost": "73/200",
+          "current_A": "9/5",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "597/200",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/5",
+          "bands_V": {
+            "A": [
+              "133/40",
+              "667/200"
+            ],
+            "B": [
+              "641/200",
+              "643/200"
+            ]
+          },
+          "cost": "39/100",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "321/100",
+          "score": "61/100",
+          "signed_gap_V": "11/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/5",
+          "bands_V": {
+            "A": [
+              "71/20",
+              "89/25"
+            ],
+            "B": [
+              "343/100",
+              "86/25"
+            ]
+          },
+          "cost": "83/200",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "687/200",
+          "score": "117/200",
+          "signed_gap_V": "11/100",
+          "z": "3/4"
+        }
+      ],
+      "epsilon": "0",
+      "fixed_feasible": true,
+      "fixed_regret": "17/200",
+      "fixed_score": "73/100",
+      "lambda": "1",
+      "optional_score": "73/100",
+      "optional_winner": "1/2,6/5",
+      "regret": "17/200",
+      "score": "163/200",
+      "sigma": "1/200",
+      "ties": [
+        "1/4,9/10"
+      ],
+      "winner": "1/4,9/10"
+    },
+    {
+      "actions": [
+        {
+          "action": "abstain",
+          "cost": "0",
+          "feasible": true,
+          "guarantee": 0,
+          "score": "0"
+        },
+        {
+          "action": "1/4,3/5",
+          "bands_V": {
+            "A": [
+              "161/50",
+              "323/100"
+            ],
+            "B": [
+              "161/50",
+              "323/100"
+            ]
+          },
+          "cost": "1",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "129/40",
+          "score": "-1",
+          "signed_gap_V": "-1/100",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/5",
+          "bands_V": {
+            "A": [
+              "689/200",
+              "691/200"
+            ],
+            "B": [
+              "689/200",
+              "691/200"
+            ]
+          },
+          "cost": "6/5",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "69/20",
+          "score": "-6/5",
+          "signed_gap_V": "-1/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/5",
+          "bands_V": {
+            "A": [
+              "367/100",
+              "92/25"
+            ],
+            "B": [
+              "367/100",
+              "92/25"
+            ]
+          },
+          "cost": "7/5",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "147/40",
+          "score": "-7/5",
+          "signed_gap_V": "-1/100",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/10",
+          "bands_V": {
+            "A": [
+              "319/100",
+              "16/5"
+            ],
+            "B": [
+              "79/25",
+              "317/100"
+            ]
+          },
+          "cost": "37/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "633/200",
+          "score": "-12/25",
+          "signed_gap_V": "1/50",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/10",
+          "bands_V": {
+            "A": [
+              "683/200",
+              "137/40"
+            ],
+            "B": [
+              "677/200",
+              "679/200"
+            ]
+          },
+          "cost": "42/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "339/100",
+          "score": "-17/25",
+          "signed_gap_V": "1/50",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/10",
+          "bands_V": {
+            "A": [
+              "91/25",
+              "73/20"
+            ],
+            "B": [
+              "361/100",
+              "181/50"
+            ]
+          },
+          "cost": "47/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "723/200",
+          "score": "-22/25",
+          "signed_gap_V": "1/50",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,6/5",
+          "bands_V": {
+            "A": [
+              "79/25",
+              "317/100"
+            ],
+            "B": [
+              "31/10",
+              "311/100"
+            ]
+          },
+          "cost": "49/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "621/200",
+          "score": "-24/25",
+          "signed_gap_V": "1/20",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,6/5",
+          "bands_V": {
+            "A": [
+              "677/200",
+              "679/200"
+            ],
+            "B": [
+              "133/40",
+              "667/200"
+            ]
+          },
+          "cost": "54/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "333/100",
+          "score": "-29/25",
+          "signed_gap_V": "1/20",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,6/5",
+          "bands_V": {
+            "A": [
+              "361/100",
+              "181/50"
+            ],
+            "B": [
+              "71/20",
+              "89/25"
+            ]
+          },
+          "cost": "59/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "711/200",
+          "score": "-34/25",
+          "signed_gap_V": "1/20",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,3/2",
+          "bands_V": {
+            "A": [
+              "313/100",
+              "157/50"
+            ],
+            "B": [
+              "76/25",
+              "61/20"
+            ]
+          },
+          "cost": "61/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "609/200",
+          "score": "-36/25",
+          "signed_gap_V": "2/25",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/2",
+          "bands_V": {
+            "A": [
+              "671/200",
+              "673/200"
+            ],
+            "B": [
+              "653/200",
+              "131/40"
+            ]
+          },
+          "cost": "66/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "327/100",
+          "score": "-41/25",
+          "signed_gap_V": "2/25",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/2",
+          "bands_V": {
+            "A": [
+              "179/50",
+              "359/100"
+            ],
+            "B": [
+              "349/100",
+              "7/2"
+            ]
+          },
+          "cost": "71/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "699/200",
+          "score": "-46/25",
+          "signed_gap_V": "2/25",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/5",
+          "cost": "73/25",
+          "current_A": "9/5",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "597/200",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/5",
+          "bands_V": {
+            "A": [
+              "133/40",
+              "667/200"
+            ],
+            "B": [
+              "641/200",
+              "643/200"
+            ]
+          },
+          "cost": "78/25",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "321/100",
+          "score": "-53/25",
+          "signed_gap_V": "11/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/5",
+          "bands_V": {
+            "A": [
+              "71/20",
+              "89/25"
+            ],
+            "B": [
+              "343/100",
+              "86/25"
+            ]
+          },
+          "cost": "83/25",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "687/200",
+          "score": "-58/25",
+          "signed_gap_V": "11/100",
+          "z": "3/4"
+        }
+      ],
+      "epsilon": "0",
+      "fixed_feasible": true,
+      "fixed_regret": "29/25",
+      "fixed_score": "-29/25",
+      "lambda": "8",
+      "optional_score": "0",
+      "optional_winner": "abstain",
+      "regret": "0",
+      "score": "0",
+      "sigma": "1/200",
+      "ties": [
+        "abstain"
+      ],
+      "winner": "abstain"
+    },
+    {
+      "actions": [
+        {
+          "action": "abstain",
+          "cost": "0",
+          "feasible": true,
+          "guarantee": 0,
+          "score": "0"
+        },
+        {
+          "action": "1/4,3/5",
+          "bands_V": {
+            "A": [
+              "1279/400",
+              "1301/400"
+            ],
+            "B": [
+              "1279/400",
+              "1301/400"
+            ]
+          },
+          "cost": "1/8",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1281/400",
+          "score": "-1/8",
+          "signed_gap_V": "-11/200",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/5",
+          "bands_V": {
+            "A": [
+              "1369/400",
+              "1391/400"
+            ],
+            "B": [
+              "1369/400",
+              "1391/400"
+            ]
+          },
+          "cost": "3/20",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1371/400",
+          "score": "-3/20",
+          "signed_gap_V": "-11/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/5",
+          "bands_V": {
+            "A": [
+              "1459/400",
+              "1481/400"
+            ],
+            "B": [
+              "1459/400",
+              "1481/400"
+            ]
+          },
+          "cost": "7/40",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1461/400",
+          "score": "-7/40",
+          "signed_gap_V": "-11/200",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/10",
+          "bands_V": {
+            "A": [
+              "1267/400",
+              "1289/400"
+            ],
+            "B": [
+              "251/80",
+              "1277/400"
+            ]
+          },
+          "cost": "37/200",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1257/400",
+          "score": "-37/200",
+          "signed_gap_V": "-1/40",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/10",
+          "bands_V": {
+            "A": [
+              "1357/400",
+              "1379/400"
+            ],
+            "B": [
+              "269/80",
+              "1367/400"
+            ]
+          },
+          "cost": "21/100",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1347/400",
+          "score": "-21/100",
+          "signed_gap_V": "-1/40",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/10",
+          "bands_V": {
+            "A": [
+              "1447/400",
+              "1469/400"
+            ],
+            "B": [
+              "287/80",
+              "1457/400"
+            ]
+          },
+          "cost": "47/200",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1437/400",
+          "score": "-47/200",
+          "signed_gap_V": "-1/40",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,6/5",
+          "bands_V": {
+            "A": [
+              "251/80",
+              "1277/400"
+            ],
+            "B": [
+              "1231/400",
+              "1253/400"
+            ]
+          },
+          "cost": "49/200",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "1233/400",
+          "score": "151/200",
+          "signed_gap_V": "1/200",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,6/5",
+          "bands_V": {
+            "A": [
+              "269/80",
+              "1367/400"
+            ],
+            "B": [
+              "1321/400",
+              "1343/400"
+            ]
+          },
+          "cost": "27/100",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "1323/400",
+          "score": "73/100",
+          "signed_gap_V": "1/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,6/5",
+          "bands_V": {
+            "A": [
+              "287/80",
+              "1457/400"
+            ],
+            "B": [
+              "1411/400",
+              "1433/400"
+            ]
+          },
+          "cost": "59/200",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "1413/400",
+          "score": "141/200",
+          "signed_gap_V": "1/200",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,3/2",
+          "bands_V": {
+            "A": [
+              "1243/400",
+              "253/80"
+            ],
+            "B": [
+              "1207/400",
+              "1229/400"
+            ]
+          },
+          "cost": "61/200",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "1209/400",
+          "score": "139/200",
+          "signed_gap_V": "7/200",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/2",
+          "bands_V": {
+            "A": [
+              "1333/400",
+              "271/80"
+            ],
+            "B": [
+              "1297/400",
+              "1319/400"
+            ]
+          },
+          "cost": "33/100",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "1299/400",
+          "score": "67/100",
+          "signed_gap_V": "7/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/2",
+          "bands_V": {
+            "A": [
+              "1423/400",
+              "289/80"
+            ],
+            "B": [
+              "1387/400",
+              "1409/400"
+            ]
+          },
+          "cost": "71/200",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "1389/400",
+          "score": "129/200",
+          "signed_gap_V": "7/200",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/5",
+          "cost": "73/200",
+          "current_A": "9/5",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "237/80",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/5",
+          "bands_V": {
+            "A": [
+              "1321/400",
+              "1343/400"
+            ],
+            "B": [
+              "1273/400",
+              "259/80"
+            ]
+          },
+          "cost": "39/100",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "51/16",
+          "score": "61/100",
+          "signed_gap_V": "13/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/5",
+          "bands_V": {
+            "A": [
+              "1411/400",
+              "1433/400"
+            ],
+            "B": [
+              "1363/400",
+              "277/80"
+            ]
+          },
+          "cost": "83/200",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "273/80",
+          "score": "117/200",
+          "signed_gap_V": "13/200",
+          "z": "3/4"
+        }
+      ],
+      "epsilon": "1/40",
+      "fixed_feasible": true,
+      "fixed_regret": "1/40",
+      "fixed_score": "73/100",
+      "lambda": "1",
+      "optional_score": "73/100",
+      "optional_winner": "1/2,6/5",
+      "regret": "1/40",
+      "score": "151/200",
+      "sigma": "1/200",
+      "ties": [
+        "1/4,6/5"
+      ],
+      "winner": "1/4,6/5"
+    },
+    {
+      "actions": [
+        {
+          "action": "abstain",
+          "cost": "0",
+          "feasible": true,
+          "guarantee": 0,
+          "score": "0"
+        },
+        {
+          "action": "1/4,3/5",
+          "bands_V": {
+            "A": [
+              "1279/400",
+              "1301/400"
+            ],
+            "B": [
+              "1279/400",
+              "1301/400"
+            ]
+          },
+          "cost": "1",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1281/400",
+          "score": "-1",
+          "signed_gap_V": "-11/200",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/5",
+          "bands_V": {
+            "A": [
+              "1369/400",
+              "1391/400"
+            ],
+            "B": [
+              "1369/400",
+              "1391/400"
+            ]
+          },
+          "cost": "6/5",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1371/400",
+          "score": "-6/5",
+          "signed_gap_V": "-11/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/5",
+          "bands_V": {
+            "A": [
+              "1459/400",
+              "1481/400"
+            ],
+            "B": [
+              "1459/400",
+              "1481/400"
+            ]
+          },
+          "cost": "7/5",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1461/400",
+          "score": "-7/5",
+          "signed_gap_V": "-11/200",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/10",
+          "bands_V": {
+            "A": [
+              "1267/400",
+              "1289/400"
+            ],
+            "B": [
+              "251/80",
+              "1277/400"
+            ]
+          },
+          "cost": "37/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1257/400",
+          "score": "-37/25",
+          "signed_gap_V": "-1/40",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/10",
+          "bands_V": {
+            "A": [
+              "1357/400",
+              "1379/400"
+            ],
+            "B": [
+              "269/80",
+              "1367/400"
+            ]
+          },
+          "cost": "42/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1347/400",
+          "score": "-42/25",
+          "signed_gap_V": "-1/40",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/10",
+          "bands_V": {
+            "A": [
+              "1447/400",
+              "1469/400"
+            ],
+            "B": [
+              "287/80",
+              "1457/400"
+            ]
+          },
+          "cost": "47/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1437/400",
+          "score": "-47/25",
+          "signed_gap_V": "-1/40",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,6/5",
+          "bands_V": {
+            "A": [
+              "251/80",
+              "1277/400"
+            ],
+            "B": [
+              "1231/400",
+              "1253/400"
+            ]
+          },
+          "cost": "49/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "1233/400",
+          "score": "-24/25",
+          "signed_gap_V": "1/200",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,6/5",
+          "bands_V": {
+            "A": [
+              "269/80",
+              "1367/400"
+            ],
+            "B": [
+              "1321/400",
+              "1343/400"
+            ]
+          },
+          "cost": "54/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "1323/400",
+          "score": "-29/25",
+          "signed_gap_V": "1/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,6/5",
+          "bands_V": {
+            "A": [
+              "287/80",
+              "1457/400"
+            ],
+            "B": [
+              "1411/400",
+              "1433/400"
+            ]
+          },
+          "cost": "59/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "1413/400",
+          "score": "-34/25",
+          "signed_gap_V": "1/200",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,3/2",
+          "bands_V": {
+            "A": [
+              "1243/400",
+              "253/80"
+            ],
+            "B": [
+              "1207/400",
+              "1229/400"
+            ]
+          },
+          "cost": "61/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "1209/400",
+          "score": "-36/25",
+          "signed_gap_V": "7/200",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/2",
+          "bands_V": {
+            "A": [
+              "1333/400",
+              "271/80"
+            ],
+            "B": [
+              "1297/400",
+              "1319/400"
+            ]
+          },
+          "cost": "66/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "1299/400",
+          "score": "-41/25",
+          "signed_gap_V": "7/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/2",
+          "bands_V": {
+            "A": [
+              "1423/400",
+              "289/80"
+            ],
+            "B": [
+              "1387/400",
+              "1409/400"
+            ]
+          },
+          "cost": "71/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "1389/400",
+          "score": "-46/25",
+          "signed_gap_V": "7/200",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/5",
+          "cost": "73/25",
+          "current_A": "9/5",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "237/80",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/5",
+          "bands_V": {
+            "A": [
+              "1321/400",
+              "1343/400"
+            ],
+            "B": [
+              "1273/400",
+              "259/80"
+            ]
+          },
+          "cost": "78/25",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "51/16",
+          "score": "-53/25",
+          "signed_gap_V": "13/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/5",
+          "bands_V": {
+            "A": [
+              "1411/400",
+              "1433/400"
+            ],
+            "B": [
+              "1363/400",
+              "277/80"
+            ]
+          },
+          "cost": "83/25",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "273/80",
+          "score": "-58/25",
+          "signed_gap_V": "13/200",
+          "z": "3/4"
+        }
+      ],
+      "epsilon": "1/40",
+      "fixed_feasible": true,
+      "fixed_regret": "29/25",
+      "fixed_score": "-29/25",
+      "lambda": "8",
+      "optional_score": "0",
+      "optional_winner": "abstain",
+      "regret": "0",
+      "score": "0",
+      "sigma": "1/200",
+      "ties": [
+        "abstain"
+      ],
+      "winner": "abstain"
+    },
+    {
+      "actions": [
+        {
+          "action": "abstain",
+          "cost": "0",
+          "feasible": true,
+          "guarantee": 0,
+          "score": "0"
+        },
+        {
+          "action": "1/4,3/5",
+          "bands_V": {
+            "A": [
+              "313/100",
+              "83/25"
+            ],
+            "B": [
+              "313/100",
+              "83/25"
+            ]
+          },
+          "cost": "1/8",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "627/200",
+          "score": "-1/8",
+          "signed_gap_V": "-19/100",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/5",
+          "bands_V": {
+            "A": [
+              "671/200",
+              "709/200"
+            ],
+            "B": [
+              "671/200",
+              "709/200"
+            ]
+          },
+          "cost": "3/20",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "84/25",
+          "score": "-3/20",
+          "signed_gap_V": "-19/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/5",
+          "bands_V": {
+            "A": [
+              "179/50",
+              "377/100"
+            ],
+            "B": [
+              "179/50",
+              "377/100"
+            ]
+          },
+          "cost": "7/40",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "717/200",
+          "score": "-7/40",
+          "signed_gap_V": "-19/100",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/10",
+          "bands_V": {
+            "A": [
+              "31/10",
+              "329/100"
+            ],
+            "B": [
+              "307/100",
+              "163/50"
+            ]
+          },
+          "cost": "37/200",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "123/40",
+          "score": "-37/200",
+          "signed_gap_V": "-4/25",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/10",
+          "bands_V": {
+            "A": [
+              "133/40",
+              "703/200"
+            ],
+            "B": [
+              "659/200",
+              "697/200"
+            ]
+          },
+          "cost": "21/100",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "33/10",
+          "score": "-21/100",
+          "signed_gap_V": "-4/25",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/10",
+          "bands_V": {
+            "A": [
+              "71/20",
+              "187/50"
+            ],
+            "B": [
+              "88/25",
+              "371/100"
+            ]
+          },
+          "cost": "47/200",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "141/40",
+          "score": "-47/200",
+          "signed_gap_V": "-4/25",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,6/5",
+          "bands_V": {
+            "A": [
+              "307/100",
+              "163/50"
+            ],
+            "B": [
+              "301/100",
+              "16/5"
+            ]
+          },
+          "cost": "49/200",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "603/200",
+          "score": "-49/200",
+          "signed_gap_V": "-13/100",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,6/5",
+          "bands_V": {
+            "A": [
+              "659/200",
+              "697/200"
+            ],
+            "B": [
+              "647/200",
+              "137/40"
+            ]
+          },
+          "cost": "27/100",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "81/25",
+          "score": "-27/100",
+          "signed_gap_V": "-13/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,6/5",
+          "bands_V": {
+            "A": [
+              "88/25",
+              "371/100"
+            ],
+            "B": [
+              "173/50",
+              "73/20"
+            ]
+          },
+          "cost": "59/200",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "693/200",
+          "score": "-59/200",
+          "signed_gap_V": "-13/100",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,3/2",
+          "cost": "61/200",
+          "current_A": "3/2",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "591/200",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/2",
+          "bands_V": {
+            "A": [
+              "653/200",
+              "691/200"
+            ],
+            "B": [
+              "127/40",
+              "673/200"
+            ]
+          },
+          "cost": "33/100",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "159/50",
+          "score": "-33/100",
+          "signed_gap_V": "-1/10",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/2",
+          "bands_V": {
+            "A": [
+              "349/100",
+              "92/25"
+            ],
+            "B": [
+              "17/5",
+              "359/100"
+            ]
+          },
+          "cost": "71/200",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "681/200",
+          "score": "-71/200",
+          "signed_gap_V": "-1/10",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/5",
+          "cost": "73/200",
+          "current_A": "9/5",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "579/200",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/5",
+          "bands_V": {
+            "A": [
+              "647/200",
+              "137/40"
+            ],
+            "B": [
+              "623/200",
+              "661/200"
+            ]
+          },
+          "cost": "39/100",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "78/25",
+          "score": "-39/100",
+          "signed_gap_V": "-7/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/5",
+          "bands_V": {
+            "A": [
+              "173/50",
+              "73/20"
+            ],
+            "B": [
+              "167/50",
+              "353/100"
+            ]
+          },
+          "cost": "83/200",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "669/200",
+          "score": "-83/200",
+          "signed_gap_V": "-7/100",
+          "z": "3/4"
+        }
+      ],
+      "epsilon": "1/10",
+      "fixed_feasible": true,
+      "fixed_regret": "27/100",
+      "fixed_score": "-27/100",
+      "lambda": "1",
+      "optional_score": "0",
+      "optional_winner": "abstain",
+      "regret": "0",
+      "score": "0",
+      "sigma": "1/200",
+      "ties": [
+        "abstain"
+      ],
+      "winner": "abstain"
+    },
+    {
+      "actions": [
+        {
+          "action": "abstain",
+          "cost": "0",
+          "feasible": true,
+          "guarantee": 0,
+          "score": "0"
+        },
+        {
+          "action": "1/4,3/5",
+          "bands_V": {
+            "A": [
+              "313/100",
+              "83/25"
+            ],
+            "B": [
+              "313/100",
+              "83/25"
+            ]
+          },
+          "cost": "1",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "627/200",
+          "score": "-1",
+          "signed_gap_V": "-19/100",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/5",
+          "bands_V": {
+            "A": [
+              "671/200",
+              "709/200"
+            ],
+            "B": [
+              "671/200",
+              "709/200"
+            ]
+          },
+          "cost": "6/5",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "84/25",
+          "score": "-6/5",
+          "signed_gap_V": "-19/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/5",
+          "bands_V": {
+            "A": [
+              "179/50",
+              "377/100"
+            ],
+            "B": [
+              "179/50",
+              "377/100"
+            ]
+          },
+          "cost": "7/5",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "717/200",
+          "score": "-7/5",
+          "signed_gap_V": "-19/100",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/10",
+          "bands_V": {
+            "A": [
+              "31/10",
+              "329/100"
+            ],
+            "B": [
+              "307/100",
+              "163/50"
+            ]
+          },
+          "cost": "37/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "123/40",
+          "score": "-37/25",
+          "signed_gap_V": "-4/25",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/10",
+          "bands_V": {
+            "A": [
+              "133/40",
+              "703/200"
+            ],
+            "B": [
+              "659/200",
+              "697/200"
+            ]
+          },
+          "cost": "42/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "33/10",
+          "score": "-42/25",
+          "signed_gap_V": "-4/25",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/10",
+          "bands_V": {
+            "A": [
+              "71/20",
+              "187/50"
+            ],
+            "B": [
+              "88/25",
+              "371/100"
+            ]
+          },
+          "cost": "47/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "141/40",
+          "score": "-47/25",
+          "signed_gap_V": "-4/25",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,6/5",
+          "bands_V": {
+            "A": [
+              "307/100",
+              "163/50"
+            ],
+            "B": [
+              "301/100",
+              "16/5"
+            ]
+          },
+          "cost": "49/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "603/200",
+          "score": "-49/25",
+          "signed_gap_V": "-13/100",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,6/5",
+          "bands_V": {
+            "A": [
+              "659/200",
+              "697/200"
+            ],
+            "B": [
+              "647/200",
+              "137/40"
+            ]
+          },
+          "cost": "54/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "81/25",
+          "score": "-54/25",
+          "signed_gap_V": "-13/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,6/5",
+          "bands_V": {
+            "A": [
+              "88/25",
+              "371/100"
+            ],
+            "B": [
+              "173/50",
+              "73/20"
+            ]
+          },
+          "cost": "59/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "693/200",
+          "score": "-59/25",
+          "signed_gap_V": "-13/100",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,3/2",
+          "cost": "61/25",
+          "current_A": "3/2",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "591/200",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/2",
+          "bands_V": {
+            "A": [
+              "653/200",
+              "691/200"
+            ],
+            "B": [
+              "127/40",
+              "673/200"
+            ]
+          },
+          "cost": "66/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "159/50",
+          "score": "-66/25",
+          "signed_gap_V": "-1/10",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/2",
+          "bands_V": {
+            "A": [
+              "349/100",
+              "92/25"
+            ],
+            "B": [
+              "17/5",
+              "359/100"
+            ]
+          },
+          "cost": "71/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "681/200",
+          "score": "-71/25",
+          "signed_gap_V": "-1/10",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/5",
+          "cost": "73/25",
+          "current_A": "9/5",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "579/200",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/5",
+          "bands_V": {
+            "A": [
+              "647/200",
+              "137/40"
+            ],
+            "B": [
+              "623/200",
+              "661/200"
+            ]
+          },
+          "cost": "78/25",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "78/25",
+          "score": "-78/25",
+          "signed_gap_V": "-7/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/5",
+          "bands_V": {
+            "A": [
+              "173/50",
+              "73/20"
+            ],
+            "B": [
+              "167/50",
+              "353/100"
+            ]
+          },
+          "cost": "83/25",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "669/200",
+          "score": "-83/25",
+          "signed_gap_V": "-7/100",
+          "z": "3/4"
+        }
+      ],
+      "epsilon": "1/10",
+      "fixed_feasible": true,
+      "fixed_regret": "54/25",
+      "fixed_score": "-54/25",
+      "lambda": "8",
+      "optional_score": "0",
+      "optional_winner": "abstain",
+      "regret": "0",
+      "score": "0",
+      "sigma": "1/200",
+      "ties": [
+        "abstain"
+      ],
+      "winner": "abstain"
+    },
+    {
+      "actions": [
+        {
+          "action": "abstain",
+          "cost": "0",
+          "feasible": true,
+          "guarantee": 0,
+          "score": "0"
+        },
+        {
+          "action": "1/4,3/5",
+          "bands_V": {
+            "A": [
+              "639/200",
+              "651/200"
+            ],
+            "B": [
+              "639/200",
+              "651/200"
+            ]
+          },
+          "cost": "1/8",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "129/40",
+          "score": "-1/8",
+          "signed_gap_V": "-3/50",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/5",
+          "bands_V": {
+            "A": [
+              "171/50",
+              "87/25"
+            ],
+            "B": [
+              "171/50",
+              "87/25"
+            ]
+          },
+          "cost": "3/20",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "69/20",
+          "score": "-3/20",
+          "signed_gap_V": "-3/50",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/5",
+          "bands_V": {
+            "A": [
+              "729/200",
+              "741/200"
+            ],
+            "B": [
+              "729/200",
+              "741/200"
+            ]
+          },
+          "cost": "7/40",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "147/40",
+          "score": "-7/40",
+          "signed_gap_V": "-3/50",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/10",
+          "bands_V": {
+            "A": [
+              "633/200",
+              "129/40"
+            ],
+            "B": [
+              "627/200",
+              "639/200"
+            ]
+          },
+          "cost": "37/200",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "633/200",
+          "score": "-37/200",
+          "signed_gap_V": "-3/100",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/10",
+          "bands_V": {
+            "A": [
+              "339/100",
+              "69/20"
+            ],
+            "B": [
+              "84/25",
+              "171/50"
+            ]
+          },
+          "cost": "21/100",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "339/100",
+          "score": "-21/100",
+          "signed_gap_V": "-3/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/10",
+          "bands_V": {
+            "A": [
+              "723/200",
+              "147/40"
+            ],
+            "B": [
+              "717/200",
+              "729/200"
+            ]
+          },
+          "cost": "47/200",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "723/200",
+          "score": "-47/200",
+          "signed_gap_V": "-3/100",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,6/5",
+          "bands_V": {
+            "A": [
+              "627/200",
+              "639/200"
+            ],
+            "B": [
+              "123/40",
+              "627/200"
+            ]
+          },
+          "cost": "49/200",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "621/200",
+          "score": "-49/200",
+          "signed_gap_V": "0",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,6/5",
+          "bands_V": {
+            "A": [
+              "84/25",
+              "171/50"
+            ],
+            "B": [
+              "33/10",
+              "84/25"
+            ]
+          },
+          "cost": "27/100",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "333/100",
+          "score": "-27/100",
+          "signed_gap_V": "0",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,6/5",
+          "bands_V": {
+            "A": [
+              "717/200",
+              "729/200"
+            ],
+            "B": [
+              "141/40",
+              "717/200"
+            ]
+          },
+          "cost": "59/200",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "711/200",
+          "score": "-59/200",
+          "signed_gap_V": "0",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,3/2",
+          "bands_V": {
+            "A": [
+              "621/200",
+              "633/200"
+            ],
+            "B": [
+              "603/200",
+              "123/40"
+            ]
+          },
+          "cost": "61/200",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "609/200",
+          "score": "139/200",
+          "signed_gap_V": "3/100",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/2",
+          "bands_V": {
+            "A": [
+              "333/100",
+              "339/100"
+            ],
+            "B": [
+              "81/25",
+              "33/10"
+            ]
+          },
+          "cost": "33/100",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "327/100",
+          "score": "67/100",
+          "signed_gap_V": "3/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/2",
+          "bands_V": {
+            "A": [
+              "711/200",
+              "723/200"
+            ],
+            "B": [
+              "693/200",
+              "141/40"
+            ]
+          },
+          "cost": "71/200",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "699/200",
+          "score": "129/200",
+          "signed_gap_V": "3/100",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/5",
+          "cost": "73/200",
+          "current_A": "9/5",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "597/200",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/5",
+          "bands_V": {
+            "A": [
+              "33/10",
+              "84/25"
+            ],
+            "B": [
+              "159/50",
+              "81/25"
+            ]
+          },
+          "cost": "39/100",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "321/100",
+          "score": "61/100",
+          "signed_gap_V": "3/50",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/5",
+          "bands_V": {
+            "A": [
+              "141/40",
+              "717/200"
+            ],
+            "B": [
+              "681/200",
+              "693/200"
+            ]
+          },
+          "cost": "83/200",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "687/200",
+          "score": "117/200",
+          "signed_gap_V": "3/50",
+          "z": "3/4"
+        }
+      ],
+      "epsilon": "0",
+      "fixed_feasible": true,
+      "fixed_regret": "193/200",
+      "fixed_score": "-27/100",
+      "lambda": "1",
+      "optional_score": "0",
+      "optional_winner": "abstain",
+      "regret": "139/200",
+      "score": "139/200",
+      "sigma": "3/100",
+      "ties": [
+        "1/4,3/2"
+      ],
+      "winner": "1/4,3/2"
+    },
+    {
+      "actions": [
+        {
+          "action": "abstain",
+          "cost": "0",
+          "feasible": true,
+          "guarantee": 0,
+          "score": "0"
+        },
+        {
+          "action": "1/4,3/5",
+          "bands_V": {
+            "A": [
+              "639/200",
+              "651/200"
+            ],
+            "B": [
+              "639/200",
+              "651/200"
+            ]
+          },
+          "cost": "1",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "129/40",
+          "score": "-1",
+          "signed_gap_V": "-3/50",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/5",
+          "bands_V": {
+            "A": [
+              "171/50",
+              "87/25"
+            ],
+            "B": [
+              "171/50",
+              "87/25"
+            ]
+          },
+          "cost": "6/5",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "69/20",
+          "score": "-6/5",
+          "signed_gap_V": "-3/50",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/5",
+          "bands_V": {
+            "A": [
+              "729/200",
+              "741/200"
+            ],
+            "B": [
+              "729/200",
+              "741/200"
+            ]
+          },
+          "cost": "7/5",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "147/40",
+          "score": "-7/5",
+          "signed_gap_V": "-3/50",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/10",
+          "bands_V": {
+            "A": [
+              "633/200",
+              "129/40"
+            ],
+            "B": [
+              "627/200",
+              "639/200"
+            ]
+          },
+          "cost": "37/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "633/200",
+          "score": "-37/25",
+          "signed_gap_V": "-3/100",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/10",
+          "bands_V": {
+            "A": [
+              "339/100",
+              "69/20"
+            ],
+            "B": [
+              "84/25",
+              "171/50"
+            ]
+          },
+          "cost": "42/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "339/100",
+          "score": "-42/25",
+          "signed_gap_V": "-3/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/10",
+          "bands_V": {
+            "A": [
+              "723/200",
+              "147/40"
+            ],
+            "B": [
+              "717/200",
+              "729/200"
+            ]
+          },
+          "cost": "47/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "723/200",
+          "score": "-47/25",
+          "signed_gap_V": "-3/100",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,6/5",
+          "bands_V": {
+            "A": [
+              "627/200",
+              "639/200"
+            ],
+            "B": [
+              "123/40",
+              "627/200"
+            ]
+          },
+          "cost": "49/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "621/200",
+          "score": "-49/25",
+          "signed_gap_V": "0",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,6/5",
+          "bands_V": {
+            "A": [
+              "84/25",
+              "171/50"
+            ],
+            "B": [
+              "33/10",
+              "84/25"
+            ]
+          },
+          "cost": "54/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "333/100",
+          "score": "-54/25",
+          "signed_gap_V": "0",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,6/5",
+          "bands_V": {
+            "A": [
+              "717/200",
+              "729/200"
+            ],
+            "B": [
+              "141/40",
+              "717/200"
+            ]
+          },
+          "cost": "59/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "711/200",
+          "score": "-59/25",
+          "signed_gap_V": "0",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,3/2",
+          "bands_V": {
+            "A": [
+              "621/200",
+              "633/200"
+            ],
+            "B": [
+              "603/200",
+              "123/40"
+            ]
+          },
+          "cost": "61/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "609/200",
+          "score": "-36/25",
+          "signed_gap_V": "3/100",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/2",
+          "bands_V": {
+            "A": [
+              "333/100",
+              "339/100"
+            ],
+            "B": [
+              "81/25",
+              "33/10"
+            ]
+          },
+          "cost": "66/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "327/100",
+          "score": "-41/25",
+          "signed_gap_V": "3/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/2",
+          "bands_V": {
+            "A": [
+              "711/200",
+              "723/200"
+            ],
+            "B": [
+              "693/200",
+              "141/40"
+            ]
+          },
+          "cost": "71/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "699/200",
+          "score": "-46/25",
+          "signed_gap_V": "3/100",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/5",
+          "cost": "73/25",
+          "current_A": "9/5",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "597/200",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/5",
+          "bands_V": {
+            "A": [
+              "33/10",
+              "84/25"
+            ],
+            "B": [
+              "159/50",
+              "81/25"
+            ]
+          },
+          "cost": "78/25",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "321/100",
+          "score": "-53/25",
+          "signed_gap_V": "3/50",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/5",
+          "bands_V": {
+            "A": [
+              "141/40",
+              "717/200"
+            ],
+            "B": [
+              "681/200",
+              "693/200"
+            ]
+          },
+          "cost": "83/25",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "687/200",
+          "score": "-58/25",
+          "signed_gap_V": "3/50",
+          "z": "3/4"
+        }
+      ],
+      "epsilon": "0",
+      "fixed_feasible": true,
+      "fixed_regret": "54/25",
+      "fixed_score": "-54/25",
+      "lambda": "8",
+      "optional_score": "0",
+      "optional_winner": "abstain",
+      "regret": "0",
+      "score": "0",
+      "sigma": "3/100",
+      "ties": [
+        "abstain"
+      ],
+      "winner": "abstain"
+    },
+    {
+      "actions": [
+        {
+          "action": "abstain",
+          "cost": "0",
+          "feasible": true,
+          "guarantee": 0,
+          "score": "0"
+        },
+        {
+          "action": "1/4,3/5",
+          "bands_V": {
+            "A": [
+              "1269/400",
+              "1311/400"
+            ],
+            "B": [
+              "1269/400",
+              "1311/400"
+            ]
+          },
+          "cost": "1/8",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1281/400",
+          "score": "-1/8",
+          "signed_gap_V": "-21/200",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/5",
+          "bands_V": {
+            "A": [
+              "1359/400",
+              "1401/400"
+            ],
+            "B": [
+              "1359/400",
+              "1401/400"
+            ]
+          },
+          "cost": "3/20",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1371/400",
+          "score": "-3/20",
+          "signed_gap_V": "-21/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/5",
+          "bands_V": {
+            "A": [
+              "1449/400",
+              "1491/400"
+            ],
+            "B": [
+              "1449/400",
+              "1491/400"
+            ]
+          },
+          "cost": "7/40",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1461/400",
+          "score": "-7/40",
+          "signed_gap_V": "-21/200",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/10",
+          "bands_V": {
+            "A": [
+              "1257/400",
+              "1299/400"
+            ],
+            "B": [
+              "249/80",
+              "1287/400"
+            ]
+          },
+          "cost": "37/200",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1257/400",
+          "score": "-37/200",
+          "signed_gap_V": "-3/40",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/10",
+          "bands_V": {
+            "A": [
+              "1347/400",
+              "1389/400"
+            ],
+            "B": [
+              "267/80",
+              "1377/400"
+            ]
+          },
+          "cost": "21/100",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1347/400",
+          "score": "-21/100",
+          "signed_gap_V": "-3/40",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/10",
+          "bands_V": {
+            "A": [
+              "1437/400",
+              "1479/400"
+            ],
+            "B": [
+              "57/16",
+              "1467/400"
+            ]
+          },
+          "cost": "47/200",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1437/400",
+          "score": "-47/200",
+          "signed_gap_V": "-3/40",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,6/5",
+          "bands_V": {
+            "A": [
+              "249/80",
+              "1287/400"
+            ],
+            "B": [
+              "1221/400",
+              "1263/400"
+            ]
+          },
+          "cost": "49/200",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1233/400",
+          "score": "-49/200",
+          "signed_gap_V": "-9/200",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,6/5",
+          "bands_V": {
+            "A": [
+              "267/80",
+              "1377/400"
+            ],
+            "B": [
+              "1311/400",
+              "1353/400"
+            ]
+          },
+          "cost": "27/100",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1323/400",
+          "score": "-27/100",
+          "signed_gap_V": "-9/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,6/5",
+          "bands_V": {
+            "A": [
+              "57/16",
+              "1467/400"
+            ],
+            "B": [
+              "1401/400",
+              "1443/400"
+            ]
+          },
+          "cost": "59/200",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1413/400",
+          "score": "-59/200",
+          "signed_gap_V": "-9/200",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,3/2",
+          "bands_V": {
+            "A": [
+              "1233/400",
+              "51/16"
+            ],
+            "B": [
+              "1197/400",
+              "1239/400"
+            ]
+          },
+          "cost": "61/200",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1209/400",
+          "score": "-61/200",
+          "signed_gap_V": "-3/200",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/2",
+          "bands_V": {
+            "A": [
+              "1323/400",
+              "273/80"
+            ],
+            "B": [
+              "1287/400",
+              "1329/400"
+            ]
+          },
+          "cost": "33/100",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1299/400",
+          "score": "-33/100",
+          "signed_gap_V": "-3/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/2",
+          "bands_V": {
+            "A": [
+              "1413/400",
+              "291/80"
+            ],
+            "B": [
+              "1377/400",
+              "1419/400"
+            ]
+          },
+          "cost": "71/200",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1389/400",
+          "score": "-71/200",
+          "signed_gap_V": "-3/200",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/5",
+          "cost": "73/200",
+          "current_A": "9/5",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "237/80",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/5",
+          "bands_V": {
+            "A": [
+              "1311/400",
+              "1353/400"
+            ],
+            "B": [
+              "1263/400",
+              "261/80"
+            ]
+          },
+          "cost": "39/100",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "51/16",
+          "score": "61/100",
+          "signed_gap_V": "3/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/5",
+          "bands_V": {
+            "A": [
+              "1401/400",
+              "1443/400"
+            ],
+            "B": [
+              "1353/400",
+              "279/80"
+            ]
+          },
+          "cost": "83/200",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "273/80",
+          "score": "117/200",
+          "signed_gap_V": "3/200",
+          "z": "3/4"
+        }
+      ],
+      "epsilon": "1/40",
+      "fixed_feasible": true,
+      "fixed_regret": "22/25",
+      "fixed_score": "-27/100",
+      "lambda": "1",
+      "optional_score": "0",
+      "optional_winner": "abstain",
+      "regret": "61/100",
+      "score": "61/100",
+      "sigma": "3/100",
+      "ties": [
+        "1/2,9/5"
+      ],
+      "winner": "1/2,9/5"
+    },
+    {
+      "actions": [
+        {
+          "action": "abstain",
+          "cost": "0",
+          "feasible": true,
+          "guarantee": 0,
+          "score": "0"
+        },
+        {
+          "action": "1/4,3/5",
+          "bands_V": {
+            "A": [
+              "1269/400",
+              "1311/400"
+            ],
+            "B": [
+              "1269/400",
+              "1311/400"
+            ]
+          },
+          "cost": "1",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1281/400",
+          "score": "-1",
+          "signed_gap_V": "-21/200",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/5",
+          "bands_V": {
+            "A": [
+              "1359/400",
+              "1401/400"
+            ],
+            "B": [
+              "1359/400",
+              "1401/400"
+            ]
+          },
+          "cost": "6/5",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1371/400",
+          "score": "-6/5",
+          "signed_gap_V": "-21/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/5",
+          "bands_V": {
+            "A": [
+              "1449/400",
+              "1491/400"
+            ],
+            "B": [
+              "1449/400",
+              "1491/400"
+            ]
+          },
+          "cost": "7/5",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1461/400",
+          "score": "-7/5",
+          "signed_gap_V": "-21/200",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/10",
+          "bands_V": {
+            "A": [
+              "1257/400",
+              "1299/400"
+            ],
+            "B": [
+              "249/80",
+              "1287/400"
+            ]
+          },
+          "cost": "37/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1257/400",
+          "score": "-37/25",
+          "signed_gap_V": "-3/40",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/10",
+          "bands_V": {
+            "A": [
+              "1347/400",
+              "1389/400"
+            ],
+            "B": [
+              "267/80",
+              "1377/400"
+            ]
+          },
+          "cost": "42/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1347/400",
+          "score": "-42/25",
+          "signed_gap_V": "-3/40",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/10",
+          "bands_V": {
+            "A": [
+              "1437/400",
+              "1479/400"
+            ],
+            "B": [
+              "57/16",
+              "1467/400"
+            ]
+          },
+          "cost": "47/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1437/400",
+          "score": "-47/25",
+          "signed_gap_V": "-3/40",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,6/5",
+          "bands_V": {
+            "A": [
+              "249/80",
+              "1287/400"
+            ],
+            "B": [
+              "1221/400",
+              "1263/400"
+            ]
+          },
+          "cost": "49/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1233/400",
+          "score": "-49/25",
+          "signed_gap_V": "-9/200",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,6/5",
+          "bands_V": {
+            "A": [
+              "267/80",
+              "1377/400"
+            ],
+            "B": [
+              "1311/400",
+              "1353/400"
+            ]
+          },
+          "cost": "54/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1323/400",
+          "score": "-54/25",
+          "signed_gap_V": "-9/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,6/5",
+          "bands_V": {
+            "A": [
+              "57/16",
+              "1467/400"
+            ],
+            "B": [
+              "1401/400",
+              "1443/400"
+            ]
+          },
+          "cost": "59/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1413/400",
+          "score": "-59/25",
+          "signed_gap_V": "-9/200",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,3/2",
+          "bands_V": {
+            "A": [
+              "1233/400",
+              "51/16"
+            ],
+            "B": [
+              "1197/400",
+              "1239/400"
+            ]
+          },
+          "cost": "61/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1209/400",
+          "score": "-61/25",
+          "signed_gap_V": "-3/200",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/2",
+          "bands_V": {
+            "A": [
+              "1323/400",
+              "273/80"
+            ],
+            "B": [
+              "1287/400",
+              "1329/400"
+            ]
+          },
+          "cost": "66/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1299/400",
+          "score": "-66/25",
+          "signed_gap_V": "-3/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/2",
+          "bands_V": {
+            "A": [
+              "1413/400",
+              "291/80"
+            ],
+            "B": [
+              "1377/400",
+              "1419/400"
+            ]
+          },
+          "cost": "71/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1389/400",
+          "score": "-71/25",
+          "signed_gap_V": "-3/200",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/5",
+          "cost": "73/25",
+          "current_A": "9/5",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "237/80",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/5",
+          "bands_V": {
+            "A": [
+              "1311/400",
+              "1353/400"
+            ],
+            "B": [
+              "1263/400",
+              "261/80"
+            ]
+          },
+          "cost": "78/25",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "51/16",
+          "score": "-53/25",
+          "signed_gap_V": "3/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/5",
+          "bands_V": {
+            "A": [
+              "1401/400",
+              "1443/400"
+            ],
+            "B": [
+              "1353/400",
+              "279/80"
+            ]
+          },
+          "cost": "83/25",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 1,
+          "min_true_V": "273/80",
+          "score": "-58/25",
+          "signed_gap_V": "3/200",
+          "z": "3/4"
+        }
+      ],
+      "epsilon": "1/40",
+      "fixed_feasible": true,
+      "fixed_regret": "54/25",
+      "fixed_score": "-54/25",
+      "lambda": "8",
+      "optional_score": "0",
+      "optional_winner": "abstain",
+      "regret": "0",
+      "score": "0",
+      "sigma": "3/100",
+      "ties": [
+        "abstain"
+      ],
+      "winner": "abstain"
+    },
+    {
+      "actions": [
+        {
+          "action": "abstain",
+          "cost": "0",
+          "feasible": true,
+          "guarantee": 0,
+          "score": "0"
+        },
+        {
+          "action": "1/4,3/5",
+          "bands_V": {
+            "A": [
+              "621/200",
+              "669/200"
+            ],
+            "B": [
+              "621/200",
+              "669/200"
+            ]
+          },
+          "cost": "1/8",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "627/200",
+          "score": "-1/8",
+          "signed_gap_V": "-6/25",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/5",
+          "bands_V": {
+            "A": [
+              "333/100",
+              "357/100"
+            ],
+            "B": [
+              "333/100",
+              "357/100"
+            ]
+          },
+          "cost": "3/20",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "84/25",
+          "score": "-3/20",
+          "signed_gap_V": "-6/25",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/5",
+          "bands_V": {
+            "A": [
+              "711/200",
+              "759/200"
+            ],
+            "B": [
+              "711/200",
+              "759/200"
+            ]
+          },
+          "cost": "7/40",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "717/200",
+          "score": "-7/40",
+          "signed_gap_V": "-6/25",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/10",
+          "bands_V": {
+            "A": [
+              "123/40",
+              "663/200"
+            ],
+            "B": [
+              "609/200",
+              "657/200"
+            ]
+          },
+          "cost": "37/200",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "123/40",
+          "score": "-37/200",
+          "signed_gap_V": "-21/100",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/10",
+          "bands_V": {
+            "A": [
+              "33/10",
+              "177/50"
+            ],
+            "B": [
+              "327/100",
+              "351/100"
+            ]
+          },
+          "cost": "21/100",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "33/10",
+          "score": "-21/100",
+          "signed_gap_V": "-21/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/10",
+          "bands_V": {
+            "A": [
+              "141/40",
+              "753/200"
+            ],
+            "B": [
+              "699/200",
+              "747/200"
+            ]
+          },
+          "cost": "47/200",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "141/40",
+          "score": "-47/200",
+          "signed_gap_V": "-21/100",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,6/5",
+          "bands_V": {
+            "A": [
+              "609/200",
+              "657/200"
+            ],
+            "B": [
+              "597/200",
+              "129/40"
+            ]
+          },
+          "cost": "49/200",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "603/200",
+          "score": "-49/200",
+          "signed_gap_V": "-9/50",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,6/5",
+          "bands_V": {
+            "A": [
+              "327/100",
+              "351/100"
+            ],
+            "B": [
+              "321/100",
+              "69/20"
+            ]
+          },
+          "cost": "27/100",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "81/25",
+          "score": "-27/100",
+          "signed_gap_V": "-9/50",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,6/5",
+          "bands_V": {
+            "A": [
+              "699/200",
+              "747/200"
+            ],
+            "B": [
+              "687/200",
+              "147/40"
+            ]
+          },
+          "cost": "59/200",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "693/200",
+          "score": "-59/200",
+          "signed_gap_V": "-9/50",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,3/2",
+          "cost": "61/200",
+          "current_A": "3/2",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "591/200",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/2",
+          "bands_V": {
+            "A": [
+              "81/25",
+              "87/25"
+            ],
+            "B": [
+              "63/20",
+              "339/100"
+            ]
+          },
+          "cost": "33/100",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "159/50",
+          "score": "-33/100",
+          "signed_gap_V": "-3/20",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/2",
+          "bands_V": {
+            "A": [
+              "693/200",
+              "741/200"
+            ],
+            "B": [
+              "27/8",
+              "723/200"
+            ]
+          },
+          "cost": "71/200",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "681/200",
+          "score": "-71/200",
+          "signed_gap_V": "-3/20",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/5",
+          "cost": "73/200",
+          "current_A": "9/5",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "579/200",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/5",
+          "bands_V": {
+            "A": [
+              "321/100",
+              "69/20"
+            ],
+            "B": [
+              "309/100",
+              "333/100"
+            ]
+          },
+          "cost": "39/100",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "78/25",
+          "score": "-39/100",
+          "signed_gap_V": "-3/25",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/5",
+          "bands_V": {
+            "A": [
+              "687/200",
+              "147/40"
+            ],
+            "B": [
+              "663/200",
+              "711/200"
+            ]
+          },
+          "cost": "83/200",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "669/200",
+          "score": "-83/200",
+          "signed_gap_V": "-3/25",
+          "z": "3/4"
+        }
+      ],
+      "epsilon": "1/10",
+      "fixed_feasible": true,
+      "fixed_regret": "27/100",
+      "fixed_score": "-27/100",
+      "lambda": "1",
+      "optional_score": "0",
+      "optional_winner": "abstain",
+      "regret": "0",
+      "score": "0",
+      "sigma": "3/100",
+      "ties": [
+        "abstain"
+      ],
+      "winner": "abstain"
+    },
+    {
+      "actions": [
+        {
+          "action": "abstain",
+          "cost": "0",
+          "feasible": true,
+          "guarantee": 0,
+          "score": "0"
+        },
+        {
+          "action": "1/4,3/5",
+          "bands_V": {
+            "A": [
+              "621/200",
+              "669/200"
+            ],
+            "B": [
+              "621/200",
+              "669/200"
+            ]
+          },
+          "cost": "1",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "627/200",
+          "score": "-1",
+          "signed_gap_V": "-6/25",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/5",
+          "bands_V": {
+            "A": [
+              "333/100",
+              "357/100"
+            ],
+            "B": [
+              "333/100",
+              "357/100"
+            ]
+          },
+          "cost": "6/5",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "84/25",
+          "score": "-6/5",
+          "signed_gap_V": "-6/25",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/5",
+          "bands_V": {
+            "A": [
+              "711/200",
+              "759/200"
+            ],
+            "B": [
+              "711/200",
+              "759/200"
+            ]
+          },
+          "cost": "7/5",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "717/200",
+          "score": "-7/5",
+          "signed_gap_V": "-6/25",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/10",
+          "bands_V": {
+            "A": [
+              "123/40",
+              "663/200"
+            ],
+            "B": [
+              "609/200",
+              "657/200"
+            ]
+          },
+          "cost": "37/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "123/40",
+          "score": "-37/25",
+          "signed_gap_V": "-21/100",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/10",
+          "bands_V": {
+            "A": [
+              "33/10",
+              "177/50"
+            ],
+            "B": [
+              "327/100",
+              "351/100"
+            ]
+          },
+          "cost": "42/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "33/10",
+          "score": "-42/25",
+          "signed_gap_V": "-21/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/10",
+          "bands_V": {
+            "A": [
+              "141/40",
+              "753/200"
+            ],
+            "B": [
+              "699/200",
+              "747/200"
+            ]
+          },
+          "cost": "47/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "141/40",
+          "score": "-47/25",
+          "signed_gap_V": "-21/100",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,6/5",
+          "bands_V": {
+            "A": [
+              "609/200",
+              "657/200"
+            ],
+            "B": [
+              "597/200",
+              "129/40"
+            ]
+          },
+          "cost": "49/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "603/200",
+          "score": "-49/25",
+          "signed_gap_V": "-9/50",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,6/5",
+          "bands_V": {
+            "A": [
+              "327/100",
+              "351/100"
+            ],
+            "B": [
+              "321/100",
+              "69/20"
+            ]
+          },
+          "cost": "54/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "81/25",
+          "score": "-54/25",
+          "signed_gap_V": "-9/50",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,6/5",
+          "bands_V": {
+            "A": [
+              "699/200",
+              "747/200"
+            ],
+            "B": [
+              "687/200",
+              "147/40"
+            ]
+          },
+          "cost": "59/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "693/200",
+          "score": "-59/25",
+          "signed_gap_V": "-9/50",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,3/2",
+          "cost": "61/25",
+          "current_A": "3/2",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "591/200",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/2",
+          "bands_V": {
+            "A": [
+              "81/25",
+              "87/25"
+            ],
+            "B": [
+              "63/20",
+              "339/100"
+            ]
+          },
+          "cost": "66/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "159/50",
+          "score": "-66/25",
+          "signed_gap_V": "-3/20",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/2",
+          "bands_V": {
+            "A": [
+              "693/200",
+              "741/200"
+            ],
+            "B": [
+              "27/8",
+              "723/200"
+            ]
+          },
+          "cost": "71/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "681/200",
+          "score": "-71/25",
+          "signed_gap_V": "-3/20",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/5",
+          "cost": "73/25",
+          "current_A": "9/5",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "579/200",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/5",
+          "bands_V": {
+            "A": [
+              "321/100",
+              "69/20"
+            ],
+            "B": [
+              "309/100",
+              "333/100"
+            ]
+          },
+          "cost": "78/25",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "78/25",
+          "score": "-78/25",
+          "signed_gap_V": "-3/25",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/5",
+          "bands_V": {
+            "A": [
+              "687/200",
+              "147/40"
+            ],
+            "B": [
+              "663/200",
+              "711/200"
+            ]
+          },
+          "cost": "83/25",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "669/200",
+          "score": "-83/25",
+          "signed_gap_V": "-3/25",
+          "z": "3/4"
+        }
+      ],
+      "epsilon": "1/10",
+      "fixed_feasible": true,
+      "fixed_regret": "54/25",
+      "fixed_score": "-54/25",
+      "lambda": "8",
+      "optional_score": "0",
+      "optional_winner": "abstain",
+      "regret": "0",
+      "score": "0",
+      "sigma": "3/100",
+      "ties": [
+        "abstain"
+      ],
+      "winner": "abstain"
+    },
+    {
+      "actions": [
+        {
+          "action": "abstain",
+          "cost": "0",
+          "feasible": true,
+          "guarantee": 0,
+          "score": "0"
+        },
+        {
+          "action": "1/4,3/5",
+          "bands_V": {
+            "A": [
+              "629/200",
+              "661/200"
+            ],
+            "B": [
+              "629/200",
+              "661/200"
+            ]
+          },
+          "cost": "1/8",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "129/40",
+          "score": "-1/8",
+          "signed_gap_V": "-4/25",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/5",
+          "bands_V": {
+            "A": [
+              "337/100",
+              "353/100"
+            ],
+            "B": [
+              "337/100",
+              "353/100"
+            ]
+          },
+          "cost": "3/20",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "69/20",
+          "score": "-3/20",
+          "signed_gap_V": "-4/25",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/5",
+          "bands_V": {
+            "A": [
+              "719/200",
+              "751/200"
+            ],
+            "B": [
+              "719/200",
+              "751/200"
+            ]
+          },
+          "cost": "7/40",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "147/40",
+          "score": "-7/40",
+          "signed_gap_V": "-4/25",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/10",
+          "bands_V": {
+            "A": [
+              "623/200",
+              "131/40"
+            ],
+            "B": [
+              "617/200",
+              "649/200"
+            ]
+          },
+          "cost": "37/200",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "633/200",
+          "score": "-37/200",
+          "signed_gap_V": "-13/100",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/10",
+          "bands_V": {
+            "A": [
+              "167/50",
+              "7/2"
+            ],
+            "B": [
+              "331/100",
+              "347/100"
+            ]
+          },
+          "cost": "21/100",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "339/100",
+          "score": "-21/100",
+          "signed_gap_V": "-13/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/10",
+          "bands_V": {
+            "A": [
+              "713/200",
+              "149/40"
+            ],
+            "B": [
+              "707/200",
+              "739/200"
+            ]
+          },
+          "cost": "47/200",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "723/200",
+          "score": "-47/200",
+          "signed_gap_V": "-13/100",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,6/5",
+          "bands_V": {
+            "A": [
+              "617/200",
+              "649/200"
+            ],
+            "B": [
+              "121/40",
+              "637/200"
+            ]
+          },
+          "cost": "49/200",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "621/200",
+          "score": "-49/200",
+          "signed_gap_V": "-1/10",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,6/5",
+          "bands_V": {
+            "A": [
+              "331/100",
+              "347/100"
+            ],
+            "B": [
+              "13/4",
+              "341/100"
+            ]
+          },
+          "cost": "27/100",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "333/100",
+          "score": "-27/100",
+          "signed_gap_V": "-1/10",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,6/5",
+          "bands_V": {
+            "A": [
+              "707/200",
+              "739/200"
+            ],
+            "B": [
+              "139/40",
+              "727/200"
+            ]
+          },
+          "cost": "59/200",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "711/200",
+          "score": "-59/200",
+          "signed_gap_V": "-1/10",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,3/2",
+          "bands_V": {
+            "A": [
+              "611/200",
+              "643/200"
+            ],
+            "B": [
+              "593/200",
+              "25/8"
+            ]
+          },
+          "cost": "61/200",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "609/200",
+          "score": "-61/200",
+          "signed_gap_V": "-7/100",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/2",
+          "bands_V": {
+            "A": [
+              "82/25",
+              "86/25"
+            ],
+            "B": [
+              "319/100",
+              "67/20"
+            ]
+          },
+          "cost": "33/100",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "327/100",
+          "score": "-33/100",
+          "signed_gap_V": "-7/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/2",
+          "bands_V": {
+            "A": [
+              "701/200",
+              "733/200"
+            ],
+            "B": [
+              "683/200",
+              "143/40"
+            ]
+          },
+          "cost": "71/200",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "699/200",
+          "score": "-71/200",
+          "signed_gap_V": "-7/100",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/5",
+          "cost": "73/200",
+          "current_A": "9/5",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "597/200",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/5",
+          "bands_V": {
+            "A": [
+              "13/4",
+              "341/100"
+            ],
+            "B": [
+              "313/100",
+              "329/100"
+            ]
+          },
+          "cost": "39/100",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "321/100",
+          "score": "-39/100",
+          "signed_gap_V": "-1/25",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/5",
+          "bands_V": {
+            "A": [
+              "139/40",
+              "727/200"
+            ],
+            "B": [
+              "671/200",
+              "703/200"
+            ]
+          },
+          "cost": "83/200",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "687/200",
+          "score": "-83/200",
+          "signed_gap_V": "-1/25",
+          "z": "3/4"
+        }
+      ],
+      "epsilon": "0",
+      "fixed_feasible": true,
+      "fixed_regret": "27/100",
+      "fixed_score": "-27/100",
+      "lambda": "1",
+      "optional_score": "0",
+      "optional_winner": "abstain",
+      "regret": "0",
+      "score": "0",
+      "sigma": "2/25",
+      "ties": [
+        "abstain"
+      ],
+      "winner": "abstain"
+    },
+    {
+      "actions": [
+        {
+          "action": "abstain",
+          "cost": "0",
+          "feasible": true,
+          "guarantee": 0,
+          "score": "0"
+        },
+        {
+          "action": "1/4,3/5",
+          "bands_V": {
+            "A": [
+              "629/200",
+              "661/200"
+            ],
+            "B": [
+              "629/200",
+              "661/200"
+            ]
+          },
+          "cost": "1",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "129/40",
+          "score": "-1",
+          "signed_gap_V": "-4/25",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/5",
+          "bands_V": {
+            "A": [
+              "337/100",
+              "353/100"
+            ],
+            "B": [
+              "337/100",
+              "353/100"
+            ]
+          },
+          "cost": "6/5",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "69/20",
+          "score": "-6/5",
+          "signed_gap_V": "-4/25",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/5",
+          "bands_V": {
+            "A": [
+              "719/200",
+              "751/200"
+            ],
+            "B": [
+              "719/200",
+              "751/200"
+            ]
+          },
+          "cost": "7/5",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "147/40",
+          "score": "-7/5",
+          "signed_gap_V": "-4/25",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/10",
+          "bands_V": {
+            "A": [
+              "623/200",
+              "131/40"
+            ],
+            "B": [
+              "617/200",
+              "649/200"
+            ]
+          },
+          "cost": "37/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "633/200",
+          "score": "-37/25",
+          "signed_gap_V": "-13/100",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/10",
+          "bands_V": {
+            "A": [
+              "167/50",
+              "7/2"
+            ],
+            "B": [
+              "331/100",
+              "347/100"
+            ]
+          },
+          "cost": "42/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "339/100",
+          "score": "-42/25",
+          "signed_gap_V": "-13/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/10",
+          "bands_V": {
+            "A": [
+              "713/200",
+              "149/40"
+            ],
+            "B": [
+              "707/200",
+              "739/200"
+            ]
+          },
+          "cost": "47/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "723/200",
+          "score": "-47/25",
+          "signed_gap_V": "-13/100",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,6/5",
+          "bands_V": {
+            "A": [
+              "617/200",
+              "649/200"
+            ],
+            "B": [
+              "121/40",
+              "637/200"
+            ]
+          },
+          "cost": "49/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "621/200",
+          "score": "-49/25",
+          "signed_gap_V": "-1/10",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,6/5",
+          "bands_V": {
+            "A": [
+              "331/100",
+              "347/100"
+            ],
+            "B": [
+              "13/4",
+              "341/100"
+            ]
+          },
+          "cost": "54/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "333/100",
+          "score": "-54/25",
+          "signed_gap_V": "-1/10",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,6/5",
+          "bands_V": {
+            "A": [
+              "707/200",
+              "739/200"
+            ],
+            "B": [
+              "139/40",
+              "727/200"
+            ]
+          },
+          "cost": "59/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "711/200",
+          "score": "-59/25",
+          "signed_gap_V": "-1/10",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,3/2",
+          "bands_V": {
+            "A": [
+              "611/200",
+              "643/200"
+            ],
+            "B": [
+              "593/200",
+              "25/8"
+            ]
+          },
+          "cost": "61/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "609/200",
+          "score": "-61/25",
+          "signed_gap_V": "-7/100",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/2",
+          "bands_V": {
+            "A": [
+              "82/25",
+              "86/25"
+            ],
+            "B": [
+              "319/100",
+              "67/20"
+            ]
+          },
+          "cost": "66/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "327/100",
+          "score": "-66/25",
+          "signed_gap_V": "-7/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/2",
+          "bands_V": {
+            "A": [
+              "701/200",
+              "733/200"
+            ],
+            "B": [
+              "683/200",
+              "143/40"
+            ]
+          },
+          "cost": "71/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "699/200",
+          "score": "-71/25",
+          "signed_gap_V": "-7/100",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/5",
+          "cost": "73/25",
+          "current_A": "9/5",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "597/200",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/5",
+          "bands_V": {
+            "A": [
+              "13/4",
+              "341/100"
+            ],
+            "B": [
+              "313/100",
+              "329/100"
+            ]
+          },
+          "cost": "78/25",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "321/100",
+          "score": "-78/25",
+          "signed_gap_V": "-1/25",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/5",
+          "bands_V": {
+            "A": [
+              "139/40",
+              "727/200"
+            ],
+            "B": [
+              "671/200",
+              "703/200"
+            ]
+          },
+          "cost": "83/25",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "687/200",
+          "score": "-83/25",
+          "signed_gap_V": "-1/25",
+          "z": "3/4"
+        }
+      ],
+      "epsilon": "0",
+      "fixed_feasible": true,
+      "fixed_regret": "54/25",
+      "fixed_score": "-54/25",
+      "lambda": "8",
+      "optional_score": "0",
+      "optional_winner": "abstain",
+      "regret": "0",
+      "score": "0",
+      "sigma": "2/25",
+      "ties": [
+        "abstain"
+      ],
+      "winner": "abstain"
+    },
+    {
+      "actions": [
+        {
+          "action": "abstain",
+          "cost": "0",
+          "feasible": true,
+          "guarantee": 0,
+          "score": "0"
+        },
+        {
+          "action": "1/4,3/5",
+          "bands_V": {
+            "A": [
+              "1249/400",
+              "1331/400"
+            ],
+            "B": [
+              "1249/400",
+              "1331/400"
+            ]
+          },
+          "cost": "1/8",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1281/400",
+          "score": "-1/8",
+          "signed_gap_V": "-41/200",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/5",
+          "bands_V": {
+            "A": [
+              "1339/400",
+              "1421/400"
+            ],
+            "B": [
+              "1339/400",
+              "1421/400"
+            ]
+          },
+          "cost": "3/20",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1371/400",
+          "score": "-3/20",
+          "signed_gap_V": "-41/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/5",
+          "bands_V": {
+            "A": [
+              "1429/400",
+              "1511/400"
+            ],
+            "B": [
+              "1429/400",
+              "1511/400"
+            ]
+          },
+          "cost": "7/40",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1461/400",
+          "score": "-7/40",
+          "signed_gap_V": "-41/200",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/10",
+          "bands_V": {
+            "A": [
+              "1237/400",
+              "1319/400"
+            ],
+            "B": [
+              "49/16",
+              "1307/400"
+            ]
+          },
+          "cost": "37/200",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1257/400",
+          "score": "-37/200",
+          "signed_gap_V": "-7/40",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/10",
+          "bands_V": {
+            "A": [
+              "1327/400",
+              "1409/400"
+            ],
+            "B": [
+              "263/80",
+              "1397/400"
+            ]
+          },
+          "cost": "21/100",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1347/400",
+          "score": "-21/100",
+          "signed_gap_V": "-7/40",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/10",
+          "bands_V": {
+            "A": [
+              "1417/400",
+              "1499/400"
+            ],
+            "B": [
+              "281/80",
+              "1487/400"
+            ]
+          },
+          "cost": "47/200",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1437/400",
+          "score": "-47/200",
+          "signed_gap_V": "-7/40",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,6/5",
+          "bands_V": {
+            "A": [
+              "49/16",
+              "1307/400"
+            ],
+            "B": [
+              "1201/400",
+              "1283/400"
+            ]
+          },
+          "cost": "49/200",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1233/400",
+          "score": "-49/200",
+          "signed_gap_V": "-29/200",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,6/5",
+          "bands_V": {
+            "A": [
+              "263/80",
+              "1397/400"
+            ],
+            "B": [
+              "1291/400",
+              "1373/400"
+            ]
+          },
+          "cost": "27/100",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1323/400",
+          "score": "-27/100",
+          "signed_gap_V": "-29/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,6/5",
+          "bands_V": {
+            "A": [
+              "281/80",
+              "1487/400"
+            ],
+            "B": [
+              "1381/400",
+              "1463/400"
+            ]
+          },
+          "cost": "59/200",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1413/400",
+          "score": "-59/200",
+          "signed_gap_V": "-29/200",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,3/2",
+          "bands_V": {
+            "A": [
+              "1213/400",
+              "259/80"
+            ],
+            "B": [
+              "1177/400",
+              "1259/400"
+            ]
+          },
+          "cost": "61/200",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1209/400",
+          "score": "-61/200",
+          "signed_gap_V": "-23/200",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/2",
+          "bands_V": {
+            "A": [
+              "1303/400",
+              "277/80"
+            ],
+            "B": [
+              "1267/400",
+              "1349/400"
+            ]
+          },
+          "cost": "33/100",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1299/400",
+          "score": "-33/100",
+          "signed_gap_V": "-23/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/2",
+          "bands_V": {
+            "A": [
+              "1393/400",
+              "59/16"
+            ],
+            "B": [
+              "1357/400",
+              "1439/400"
+            ]
+          },
+          "cost": "71/200",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1389/400",
+          "score": "-71/200",
+          "signed_gap_V": "-23/200",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/5",
+          "cost": "73/200",
+          "current_A": "9/5",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "237/80",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/5",
+          "bands_V": {
+            "A": [
+              "1291/400",
+              "1373/400"
+            ],
+            "B": [
+              "1243/400",
+              "53/16"
+            ]
+          },
+          "cost": "39/100",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "51/16",
+          "score": "-39/100",
+          "signed_gap_V": "-17/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/5",
+          "bands_V": {
+            "A": [
+              "1381/400",
+              "1463/400"
+            ],
+            "B": [
+              "1333/400",
+              "283/80"
+            ]
+          },
+          "cost": "83/200",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "273/80",
+          "score": "-83/200",
+          "signed_gap_V": "-17/200",
+          "z": "3/4"
+        }
+      ],
+      "epsilon": "1/40",
+      "fixed_feasible": true,
+      "fixed_regret": "27/100",
+      "fixed_score": "-27/100",
+      "lambda": "1",
+      "optional_score": "0",
+      "optional_winner": "abstain",
+      "regret": "0",
+      "score": "0",
+      "sigma": "2/25",
+      "ties": [
+        "abstain"
+      ],
+      "winner": "abstain"
+    },
+    {
+      "actions": [
+        {
+          "action": "abstain",
+          "cost": "0",
+          "feasible": true,
+          "guarantee": 0,
+          "score": "0"
+        },
+        {
+          "action": "1/4,3/5",
+          "bands_V": {
+            "A": [
+              "1249/400",
+              "1331/400"
+            ],
+            "B": [
+              "1249/400",
+              "1331/400"
+            ]
+          },
+          "cost": "1",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1281/400",
+          "score": "-1",
+          "signed_gap_V": "-41/200",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/5",
+          "bands_V": {
+            "A": [
+              "1339/400",
+              "1421/400"
+            ],
+            "B": [
+              "1339/400",
+              "1421/400"
+            ]
+          },
+          "cost": "6/5",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1371/400",
+          "score": "-6/5",
+          "signed_gap_V": "-41/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/5",
+          "bands_V": {
+            "A": [
+              "1429/400",
+              "1511/400"
+            ],
+            "B": [
+              "1429/400",
+              "1511/400"
+            ]
+          },
+          "cost": "7/5",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1461/400",
+          "score": "-7/5",
+          "signed_gap_V": "-41/200",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/10",
+          "bands_V": {
+            "A": [
+              "1237/400",
+              "1319/400"
+            ],
+            "B": [
+              "49/16",
+              "1307/400"
+            ]
+          },
+          "cost": "37/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1257/400",
+          "score": "-37/25",
+          "signed_gap_V": "-7/40",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/10",
+          "bands_V": {
+            "A": [
+              "1327/400",
+              "1409/400"
+            ],
+            "B": [
+              "263/80",
+              "1397/400"
+            ]
+          },
+          "cost": "42/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1347/400",
+          "score": "-42/25",
+          "signed_gap_V": "-7/40",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/10",
+          "bands_V": {
+            "A": [
+              "1417/400",
+              "1499/400"
+            ],
+            "B": [
+              "281/80",
+              "1487/400"
+            ]
+          },
+          "cost": "47/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1437/400",
+          "score": "-47/25",
+          "signed_gap_V": "-7/40",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,6/5",
+          "bands_V": {
+            "A": [
+              "49/16",
+              "1307/400"
+            ],
+            "B": [
+              "1201/400",
+              "1283/400"
+            ]
+          },
+          "cost": "49/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1233/400",
+          "score": "-49/25",
+          "signed_gap_V": "-29/200",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,6/5",
+          "bands_V": {
+            "A": [
+              "263/80",
+              "1397/400"
+            ],
+            "B": [
+              "1291/400",
+              "1373/400"
+            ]
+          },
+          "cost": "54/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1323/400",
+          "score": "-54/25",
+          "signed_gap_V": "-29/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,6/5",
+          "bands_V": {
+            "A": [
+              "281/80",
+              "1487/400"
+            ],
+            "B": [
+              "1381/400",
+              "1463/400"
+            ]
+          },
+          "cost": "59/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1413/400",
+          "score": "-59/25",
+          "signed_gap_V": "-29/200",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,3/2",
+          "bands_V": {
+            "A": [
+              "1213/400",
+              "259/80"
+            ],
+            "B": [
+              "1177/400",
+              "1259/400"
+            ]
+          },
+          "cost": "61/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1209/400",
+          "score": "-61/25",
+          "signed_gap_V": "-23/200",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/2",
+          "bands_V": {
+            "A": [
+              "1303/400",
+              "277/80"
+            ],
+            "B": [
+              "1267/400",
+              "1349/400"
+            ]
+          },
+          "cost": "66/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1299/400",
+          "score": "-66/25",
+          "signed_gap_V": "-23/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/2",
+          "bands_V": {
+            "A": [
+              "1393/400",
+              "59/16"
+            ],
+            "B": [
+              "1357/400",
+              "1439/400"
+            ]
+          },
+          "cost": "71/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "1389/400",
+          "score": "-71/25",
+          "signed_gap_V": "-23/200",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/5",
+          "cost": "73/25",
+          "current_A": "9/5",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "237/80",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/5",
+          "bands_V": {
+            "A": [
+              "1291/400",
+              "1373/400"
+            ],
+            "B": [
+              "1243/400",
+              "53/16"
+            ]
+          },
+          "cost": "78/25",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "51/16",
+          "score": "-78/25",
+          "signed_gap_V": "-17/200",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/5",
+          "bands_V": {
+            "A": [
+              "1381/400",
+              "1463/400"
+            ],
+            "B": [
+              "1333/400",
+              "283/80"
+            ]
+          },
+          "cost": "83/25",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "273/80",
+          "score": "-83/25",
+          "signed_gap_V": "-17/200",
+          "z": "3/4"
+        }
+      ],
+      "epsilon": "1/40",
+      "fixed_feasible": true,
+      "fixed_regret": "54/25",
+      "fixed_score": "-54/25",
+      "lambda": "8",
+      "optional_score": "0",
+      "optional_winner": "abstain",
+      "regret": "0",
+      "score": "0",
+      "sigma": "2/25",
+      "ties": [
+        "abstain"
+      ],
+      "winner": "abstain"
+    },
+    {
+      "actions": [
+        {
+          "action": "abstain",
+          "cost": "0",
+          "feasible": true,
+          "guarantee": 0,
+          "score": "0"
+        },
+        {
+          "action": "1/4,3/5",
+          "bands_V": {
+            "A": [
+              "611/200",
+              "679/200"
+            ],
+            "B": [
+              "611/200",
+              "679/200"
+            ]
+          },
+          "cost": "1/8",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "627/200",
+          "score": "-1/8",
+          "signed_gap_V": "-17/50",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/5",
+          "bands_V": {
+            "A": [
+              "82/25",
+              "181/50"
+            ],
+            "B": [
+              "82/25",
+              "181/50"
+            ]
+          },
+          "cost": "3/20",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "84/25",
+          "score": "-3/20",
+          "signed_gap_V": "-17/50",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/5",
+          "bands_V": {
+            "A": [
+              "701/200",
+              "769/200"
+            ],
+            "B": [
+              "701/200",
+              "769/200"
+            ]
+          },
+          "cost": "7/40",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "717/200",
+          "score": "-7/40",
+          "signed_gap_V": "-17/50",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/10",
+          "bands_V": {
+            "A": [
+              "121/40",
+              "673/200"
+            ],
+            "B": [
+              "599/200",
+              "667/200"
+            ]
+          },
+          "cost": "37/200",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "123/40",
+          "score": "-37/200",
+          "signed_gap_V": "-31/100",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/10",
+          "bands_V": {
+            "A": [
+              "13/4",
+              "359/100"
+            ],
+            "B": [
+              "161/50",
+              "89/25"
+            ]
+          },
+          "cost": "21/100",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "33/10",
+          "score": "-21/100",
+          "signed_gap_V": "-31/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/10",
+          "bands_V": {
+            "A": [
+              "139/40",
+              "763/200"
+            ],
+            "B": [
+              "689/200",
+              "757/200"
+            ]
+          },
+          "cost": "47/200",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "141/40",
+          "score": "-47/200",
+          "signed_gap_V": "-31/100",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,6/5",
+          "bands_V": {
+            "A": [
+              "599/200",
+              "667/200"
+            ],
+            "B": [
+              "587/200",
+              "131/40"
+            ]
+          },
+          "cost": "49/200",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "603/200",
+          "score": "-49/200",
+          "signed_gap_V": "-7/25",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,6/5",
+          "bands_V": {
+            "A": [
+              "161/50",
+              "89/25"
+            ],
+            "B": [
+              "79/25",
+              "7/2"
+            ]
+          },
+          "cost": "27/100",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "81/25",
+          "score": "-27/100",
+          "signed_gap_V": "-7/25",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,6/5",
+          "bands_V": {
+            "A": [
+              "689/200",
+              "757/200"
+            ],
+            "B": [
+              "677/200",
+              "149/40"
+            ]
+          },
+          "cost": "59/200",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "693/200",
+          "score": "-59/200",
+          "signed_gap_V": "-7/25",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,3/2",
+          "cost": "61/200",
+          "current_A": "3/2",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "591/200",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/2",
+          "bands_V": {
+            "A": [
+              "319/100",
+              "353/100"
+            ],
+            "B": [
+              "31/10",
+              "86/25"
+            ]
+          },
+          "cost": "33/100",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "159/50",
+          "score": "-33/100",
+          "signed_gap_V": "-1/4",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/2",
+          "bands_V": {
+            "A": [
+              "683/200",
+              "751/200"
+            ],
+            "B": [
+              "133/40",
+              "733/200"
+            ]
+          },
+          "cost": "71/200",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "681/200",
+          "score": "-71/200",
+          "signed_gap_V": "-1/4",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/5",
+          "cost": "73/200",
+          "current_A": "9/5",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "579/200",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/5",
+          "bands_V": {
+            "A": [
+              "79/25",
+              "7/2"
+            ],
+            "B": [
+              "76/25",
+              "169/50"
+            ]
+          },
+          "cost": "39/100",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "78/25",
+          "score": "-39/100",
+          "signed_gap_V": "-11/50",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/5",
+          "bands_V": {
+            "A": [
+              "677/200",
+              "149/40"
+            ],
+            "B": [
+              "653/200",
+              "721/200"
+            ]
+          },
+          "cost": "83/200",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "669/200",
+          "score": "-83/200",
+          "signed_gap_V": "-11/50",
+          "z": "3/4"
+        }
+      ],
+      "epsilon": "1/10",
+      "fixed_feasible": true,
+      "fixed_regret": "27/100",
+      "fixed_score": "-27/100",
+      "lambda": "1",
+      "optional_score": "0",
+      "optional_winner": "abstain",
+      "regret": "0",
+      "score": "0",
+      "sigma": "2/25",
+      "ties": [
+        "abstain"
+      ],
+      "winner": "abstain"
+    },
+    {
+      "actions": [
+        {
+          "action": "abstain",
+          "cost": "0",
+          "feasible": true,
+          "guarantee": 0,
+          "score": "0"
+        },
+        {
+          "action": "1/4,3/5",
+          "bands_V": {
+            "A": [
+              "611/200",
+              "679/200"
+            ],
+            "B": [
+              "611/200",
+              "679/200"
+            ]
+          },
+          "cost": "1",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "627/200",
+          "score": "-1",
+          "signed_gap_V": "-17/50",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/5",
+          "bands_V": {
+            "A": [
+              "82/25",
+              "181/50"
+            ],
+            "B": [
+              "82/25",
+              "181/50"
+            ]
+          },
+          "cost": "6/5",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "84/25",
+          "score": "-6/5",
+          "signed_gap_V": "-17/50",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/5",
+          "bands_V": {
+            "A": [
+              "701/200",
+              "769/200"
+            ],
+            "B": [
+              "701/200",
+              "769/200"
+            ]
+          },
+          "cost": "7/5",
+          "current_A": "3/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "717/200",
+          "score": "-7/5",
+          "signed_gap_V": "-17/50",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/10",
+          "bands_V": {
+            "A": [
+              "121/40",
+              "673/200"
+            ],
+            "B": [
+              "599/200",
+              "667/200"
+            ]
+          },
+          "cost": "37/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "123/40",
+          "score": "-37/25",
+          "signed_gap_V": "-31/100",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/10",
+          "bands_V": {
+            "A": [
+              "13/4",
+              "359/100"
+            ],
+            "B": [
+              "161/50",
+              "89/25"
+            ]
+          },
+          "cost": "42/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "33/10",
+          "score": "-42/25",
+          "signed_gap_V": "-31/100",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/10",
+          "bands_V": {
+            "A": [
+              "139/40",
+              "763/200"
+            ],
+            "B": [
+              "689/200",
+              "757/200"
+            ]
+          },
+          "cost": "47/25",
+          "current_A": "9/10",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "141/40",
+          "score": "-47/25",
+          "signed_gap_V": "-31/100",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,6/5",
+          "bands_V": {
+            "A": [
+              "599/200",
+              "667/200"
+            ],
+            "B": [
+              "587/200",
+              "131/40"
+            ]
+          },
+          "cost": "49/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "603/200",
+          "score": "-49/25",
+          "signed_gap_V": "-7/25",
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,6/5",
+          "bands_V": {
+            "A": [
+              "161/50",
+              "89/25"
+            ],
+            "B": [
+              "79/25",
+              "7/2"
+            ]
+          },
+          "cost": "54/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "81/25",
+          "score": "-54/25",
+          "signed_gap_V": "-7/25",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,6/5",
+          "bands_V": {
+            "A": [
+              "689/200",
+              "757/200"
+            ],
+            "B": [
+              "677/200",
+              "149/40"
+            ]
+          },
+          "cost": "59/25",
+          "current_A": "6/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "693/200",
+          "score": "-59/25",
+          "signed_gap_V": "-7/25",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,3/2",
+          "cost": "61/25",
+          "current_A": "3/2",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "591/200",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,3/2",
+          "bands_V": {
+            "A": [
+              "319/100",
+              "353/100"
+            ],
+            "B": [
+              "31/10",
+              "86/25"
+            ]
+          },
+          "cost": "66/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "159/50",
+          "score": "-66/25",
+          "signed_gap_V": "-1/4",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,3/2",
+          "bands_V": {
+            "A": [
+              "683/200",
+              "751/200"
+            ],
+            "B": [
+              "133/40",
+              "733/200"
+            ]
+          },
+          "cost": "71/25",
+          "current_A": "3/2",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "681/200",
+          "score": "-71/25",
+          "signed_gap_V": "-1/4",
+          "z": "3/4"
+        },
+        {
+          "action": "1/4,9/5",
+          "cost": "73/25",
+          "current_A": "9/5",
+          "feasible": false,
+          "guarantee": null,
+          "min_true_V": "579/200",
+          "reason": "possible cutoff",
+          "score": null,
+          "z": "1/4"
+        },
+        {
+          "action": "1/2,9/5",
+          "bands_V": {
+            "A": [
+              "79/25",
+              "7/2"
+            ],
+            "B": [
+              "76/25",
+              "169/50"
+            ]
+          },
+          "cost": "78/25",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "78/25",
+          "score": "-78/25",
+          "signed_gap_V": "-11/50",
+          "z": "1/2"
+        },
+        {
+          "action": "3/4,9/5",
+          "bands_V": {
+            "A": [
+              "677/200",
+              "149/40"
+            ],
+            "B": [
+              "653/200",
+              "721/200"
+            ]
+          },
+          "cost": "83/25",
+          "current_A": "9/5",
+          "feasible": true,
+          "guarantee": 0,
+          "min_true_V": "669/200",
+          "score": "-83/25",
+          "signed_gap_V": "-11/50",
+          "z": "3/4"
+        }
+      ],
+      "epsilon": "1/10",
+      "fixed_feasible": true,
+      "fixed_regret": "54/25",
+      "fixed_score": "-54/25",
+      "lambda": "8",
+      "optional_score": "0",
+      "optional_winner": "abstain",
+      "regret": "0",
+      "score": "0",
+      "sigma": "2/25",
+      "ties": [
+        "abstain"
+      ],
+      "winner": "abstain"
+    }
+  ]
+}
