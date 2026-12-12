@@ -42,6 +42,28 @@ W porównaniu o zgodnym budżecie ładowania obliczyć całkę z mocy oddanej od
 
 ## Zadania agentów i zależności
 
+```mermaid
+flowchart TD
+    C["Koordynator · ustala pytanie, źródła i kryterium"] --> A["A · kwalifikacja danych referencyjnych"]
+    C --> B["B · model i kontrola rachunku"]
+    C --> V["C · niezależny odczyt i próba falsyfikacji"]
+    A --> R{"R03 · zgodne pomiary całej usługi?"}
+    B --> R
+    V --> R
+    R -->|Brak danych| M["Kontrole metod · LG M50T i NASA RW17"]
+    R -->|Kryteria spełnione| G["R04 · zamknięte cykle na grafie"]
+    C --> H["DHFL · bilans zapasu, ładunku i resetu"]
+    C --> P["Dwa moduły · wspólny budżet strat"]
+    G --> F["R05 · ograniczenia i warunki przewagi"]
+    H --> F
+    P --> F
+    F --> Q{"Czy istnieje wykonalny wariant?"}
+    Q -->|Tak w granicach danych| N["R06 · własności konkretnego materiału"]
+    Q -->|Wykluczony lub nierozstrzygnięty| S["Zachować wynik i wskazać brakujący pomiar"]
+```
+
+W gałęzi R03 najwyższy priorytet ma pozyskanie pomiarów dla wszystkich trzech kontroli przy 2,16 W i nominalnych 25°C. W gałęzi modelu najlepiej udokumentowany jest wpływ relaksacji na odpoczynek. W badanym krótkim obciążeniu prostszy model pozostaje punktem odniesienia. W gałęzi DHFL wolno przygotować bilans źródeł i wskazać brakujące obserwacje. Zamknięte cykle rozpatruje się po przejściu wymaganych etapów. [Próby modelu](REFERENCE_METHOD_LEADS.md)
+
 | Moment | Agent A · dane i źródła | Agent B · model | Agent C · niezależna weryfikacja |
 |---|---|---|---|
 | Przed zamknięciem R03 | Szuka porównywalnych śladów i przypisuje warunki każdemu przebiegowi DHFL w źródle. | Rozpisuje wymagane sygnały i jednostki dla bilansu DHFL. Wskazuje brakujące obserwacje i miejsca, w których dwa mechanizmy mogłyby dać podobny przebieg. | Sprawdza granice prób, zachowanie ładunku i przypisanie energii do zasobów na podstawie źródeł i bez korzystania z wyniku B. |
