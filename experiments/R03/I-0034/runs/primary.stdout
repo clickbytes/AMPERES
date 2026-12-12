@@ -1,0 +1,25 @@
+{"budget_bytes": 16777216, "python": "3.14.7"}
+{"request": "bytes=-65557"}
+{"content_range": "bytes 850324430-850389986/850389987", "etag": null, "last_modified": null, "status": 206, "url": "https://zenodo.org/records/7235858/files/Battery%20Degradation%20Data.zip"}
+{"body_bytes": 65557, "sha256": "40f2d63ec8ece6dd5914f927c2c0b2f67766885f137f3ca7ff9c8eee98c23d9c"}
+{"request": "bytes=850155640-850389964"}
+{"content_range": "bytes 850155640-850389964/850389987", "etag": null, "last_modified": null, "status": 206, "url": "https://zenodo.org/records/7235858/files/Battery%20Degradation%20Data.zip"}
+{"body_bytes": 234325, "sha256": "4c3be3831eda99e98e5a85344a9dea37e4aab7fd31f4a120c0fb76f351fd51d2"}
+{"request": "bytes=469689647-469689676"}
+{"content_range": "bytes 469689647-469689676/850389987", "etag": null, "last_modified": null, "status": 206, "url": "https://zenodo.org/records/7235858/files/Battery%20Degradation%20Data.zip"}
+{"body_bytes": 30, "sha256": "d60f605573646eaa084f2ba8c3854d3d7a50dbb625b8c67803cb3cfa36ae40fa"}
+{"request": "bytes=469689677-470369192"}
+{"content_range": "bytes 469689677-470369192/850389987", "etag": null, "last_modified": null, "status": 206, "url": "https://zenodo.org/records/7235858/files/Battery%20Degradation%20Data.zip"}
+{"body_bytes": 679516, "sha256": "73041514e55ab6c8cef2fb4a7e1e8836709a55de780b8ed00df9f97b23b6ffa2"}
+{"bytes": 2710593, "path": "Battery Degradation Data/Timeseries Data from RPTs/0-30% SoC/0.1C Voltage Curves/cell E/Expt 1 - cell E - RPT0 - 0.1C discharge data.csv", "sha256": "488135a32b895775e4a395ccd001b7821930d4933b458ff5533504b7aaad199a"}
+{"channel_headers": {"current": "Current (mA)", "temperature": "Temperature (degC)", "time": "Time (s)", "voltage": "Voltage (V)"}, "decreasing": 0, "duplicates": 0, "elapsed": 34960.04566051297, "extrema": {"current": [-500.17722000000003, -499.70617999999996], "temperature": [23.656048000000002, 26.959612], "time": [17204.450817167533, 52164.496477680506], "voltage": [2.4999599, 4.1705589]}, "header": ["Time (s)", "Voltage (V)", "Current (mA)", "Charge (mA.h)", "Temperature (degC)"], "invalid": {"current": 0, "temperature": 0, "time": 0, "voltage": 0}, "path": "Battery Degradation Data/Timeseries Data from RPTs/0-30% SoC/0.1C Voltage Curves/cell E/Expt 1 - cell E - RPT0 - 0.1C discharge data.csv", "rows": 34963}
+{"request": "bytes=514600298-514600327"}
+{"content_range": "bytes 514600298-514600327/850389987", "etag": null, "last_modified": null, "status": 206, "url": "https://zenodo.org/records/7235858/files/Battery%20Degradation%20Data.zip"}
+{"body_bytes": 30, "sha256": "acce247384aecd6c7b88888e3ca91eac5e4889a2cb58e4ffbc75e1c631a87c27"}
+{"request": "bytes=514600328-514749193"}
+{"content_range": "bytes 514600328-514749193/850389987", "etag": null, "last_modified": null, "status": 206, "url": "https://zenodo.org/records/7235858/files/Battery%20Degradation%20Data.zip"}
+{"body_bytes": 148866, "sha256": "db5887c83e1eb90b52ae5f8330e02c7dae3e26b0e7754d382d21e9eacf09bcba"}
+{"bytes": 523374, "path": "Battery Degradation Data/Timeseries Data from RPTs/0-30% SoC/0.5C Voltage Curves/cell E/Expt 1 - cell E - RPT0 - 0.5C discharge data.csv", "sha256": "d1cf963291078bff06b4dda754205ed3987ab5945282c76f13f441873b1d2a54"}
+{"channel_headers": {"current": "Current (mA)", "temperature": "Temperature (degC)", "time": "Time (s)", "voltage": "Voltage (V)"}, "decreasing": 0, "duplicates": 0, "elapsed": 6872.378345622608, "extrema": {"current": [-2501.8672, -2498.1274], "temperature": [23.577204000000002, 32.060821999999995], "time": [8897.44644746909, 15769.824793091699], "voltage": [2.4998812999999998, 4.116055]}, "header": ["Time (s)", "Voltage (V)", "Current (mA)", "Charge (mA.h)", "Temperature (degC)"], "invalid": {"current": 0, "temperature": 0, "time": 0, "voltage": 0}, "path": "Battery Degradation Data/Timeseries Data from RPTs/0-30% SoC/0.5C Voltage Curves/cell E/Expt 1 - cell E - RPT0 - 0.5C discharge data.csv", "rows": 6875}
+{"stage": "frozen_transfer", "offset_V": 0.08595685836205558, "baseline": {"bias_V": 0.10818221275197747, "mae_V": 0.10818221275197747, "rmse_V": 0.10842634400291573, "max_error_V": 0.12997519871485297}, "transferred": {"bias_V": 0.022225354389921893, "mae_V": 0.022225354389921893, "rmse_V": 0.023384766316602867, "max_error_V": 0.04401834035279739}, "reduction_V": 0.08595685836205558, "prediction_pass": true, "assessment_points": 376, "mean_temperature_C": [25.769117024636767, 29.159347433621743], "input_sha256": ["488135a32b895775e4a395ccd001b7821930d4933b458ff5533504b7aaad199a", "d1cf963291078bff06b4dda754205ed3987ab5945282c76f13f441873b1d2a54"]}
+{"stage": "secondary_refit", "offset_V": 0.08727233045471916, "adjusted": {"bias_V": 0.020909882297258306, "mae_V": 0.020909882297258306, "rmse_V": 0.022138294776465964, "max_error_V": 0.04270286826013381}}

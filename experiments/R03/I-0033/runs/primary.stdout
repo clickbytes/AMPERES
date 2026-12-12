@@ -1,0 +1,24 @@
+{"budget_bytes": 16777216, "python": "3.14.7"}
+{"request": "bytes=-65557"}
+{"content_range": "bytes 850324430-850389986/850389987", "etag": null, "last_modified": null, "status": 206, "url": "https://zenodo.org/records/7235858/files/Battery%20Degradation%20Data.zip"}
+{"body_bytes": 65557, "sha256": "40f2d63ec8ece6dd5914f927c2c0b2f67766885f137f3ca7ff9c8eee98c23d9c"}
+{"request": "bytes=850155640-850389964"}
+{"content_range": "bytes 850155640-850389964/850389987", "etag": null, "last_modified": null, "status": 206, "url": "https://zenodo.org/records/7235858/files/Battery%20Degradation%20Data.zip"}
+{"body_bytes": 234325, "sha256": "4c3be3831eda99e98e5a85344a9dea37e4aab7fd31f4a120c0fb76f351fd51d2"}
+{"request": "bytes=461615402-461615431"}
+{"content_range": "bytes 461615402-461615431/850389987", "etag": null, "last_modified": null, "status": 206, "url": "https://zenodo.org/records/7235858/files/Battery%20Degradation%20Data.zip"}
+{"body_bytes": 30, "sha256": "4dd8546c2572f4ea9457814b15f0d77918abb7e4ca3254a159f7cbf2a600095b"}
+{"request": "bytes=461615432-462296262"}
+{"content_range": "bytes 461615432-462296262/850389987", "etag": null, "last_modified": null, "status": 206, "url": "https://zenodo.org/records/7235858/files/Battery%20Degradation%20Data.zip"}
+{"body_bytes": 680831, "sha256": "1b08412f7de29fe13981fb35933f27de183a74e795e8012ce85c4c66859b12a0"}
+{"bytes": 2757757, "path": "Battery Degradation Data/Timeseries Data from RPTs/0-30% SoC/0.1C Voltage Curves/cell D/Expt 1 - cell D - RPT0 - 0.1C discharge data.csv", "sha256": "c4bbeef4d25f29ca83d67eb6061fc79e63867b7d72069b73d9bc0a86c6628b73"}
+{"collected_for_comparison": true, "path": "Battery Degradation Data/Timeseries Data from RPTs/0-30% SoC/0.1C Voltage Curves/cell D/Expt 1 - cell D - RPT0 - 0.1C discharge data.csv"}
+{"request": "bytes=513696866-513696895"}
+{"content_range": "bytes 513696866-513696895/850389987", "etag": null, "last_modified": null, "status": 206, "url": "https://zenodo.org/records/7235858/files/Battery%20Degradation%20Data.zip"}
+{"body_bytes": 30, "sha256": "457d97427d7e0023cbcb987b7981f9efaaff4837e34cdcfaa439c06c88354232"}
+{"request": "bytes=513696896-513851280"}
+{"content_range": "bytes 513696896-513851280/850389987", "etag": null, "last_modified": null, "status": 206, "url": "https://zenodo.org/records/7235858/files/Battery%20Degradation%20Data.zip"}
+{"body_bytes": 154385, "sha256": "d24dda2b0b6c9a6ad026d17cc100f75aca93e3de7e02da86da4076e2c1743b95"}
+{"bytes": 525508, "path": "Battery Degradation Data/Timeseries Data from RPTs/0-30% SoC/0.5C Voltage Curves/cell D/Expt 1 - cell D - RPT0 - 0.5C discharge data.csv", "sha256": "3b535a28a9596b228576958269941f1a29bad8314e014e8607eb29deeba8e7ec"}
+{"collected_for_comparison": true, "path": "Battery Degradation Data/Timeseries Data from RPTs/0-30% SoC/0.5C Voltage Curves/cell D/Expt 1 - cell D - RPT0 - 0.5C discharge data.csv"}
+{"adjusted": {"bias_V": 0.019843345767085376, "mae_V": 0.019843345767085376, "max_error_V": 0.04467720658658525, "rmse_V": 0.021124386219106134}, "bands": [{"adjusted": {"bias_V": 0.016752281408155045, "mae_V": 0.016752281408155045, "max_error_V": 0.01758944285575703, "rmse_V": 0.016768998660812433}, "baseline": {"bias_V": 0.10270913977021062, "mae_V": 0.10270913977021062, "max_error_V": 0.10354630121781261, "rmse_V": 0.10271186774684303}, "charge_range_Ah": [0.75, 1.49], "mean_temperature_C": [25.388238395640432, 27.78913945742173]}, {"adjusted": {"bias_V": 0.01801785377723493, "mae_V": 0.01801785377723493, "max_error_V": 0.03003956688524534, "rmse_V": 0.018899557922762204}, "baseline": {"bias_V": 0.1039747121392905, "mae_V": 0.1039747121392905, "max_error_V": 0.11599642524730092, "rmse_V": 0.10413112406666102}, "charge_range_Ah": [1.5, 2.99], "mean_temperature_C": [25.187095207245843, 28.00243772791715]}, {"adjusted": {"bias_V": 0.023192045273028036, "mae_V": 0.023192045273028036, "max_error_V": 0.04467720658658525, "rmse_V": 0.024832842819942864}, "baseline": {"bias_V": 0.1091489036350836, "mae_V": 0.1091489036350836, "max_error_V": 0.13063406494864083, "rmse_V": 0.10950927943929946}, "charge_range_Ah": [3.0, 4.5], "mean_temperature_C": [25.538446296527592, 28.752603962298775]}], "baseline": {"bias_V": 0.10580020412914096, "mae_V": 0.10580020412914096, "max_error_V": 0.13063406494864083, "rmse_V": 0.10604793499012487}, "charge_end_Ah": [4.891586913287557, 4.796245036038599], "estimate_points": 41, "initial_times_s": [17173.28481568722, 8832.670444209303], "mae_reduction_V": 0.08595685836205558, "offset_V": 0.08595685836205558, "prediction_pass": true, "test_points": 376}
